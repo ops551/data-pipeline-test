@@ -1,54 +1,4 @@
 company_number,company_name,date_of_creation,company_status,company_type,sic_codes,registered_office_address,agent_address
-17552902,FAST MECHANIC LTD,2026-10-30,active,ltd,45112;71129,"60 Meadow Lane, Wickford, SS11 7DX, United Kingdom",no
-17552995,MOTOR GROUP 360 LTD,2026-10-30,active,ltd,45112,"173 Agbrigg Road, Wakefield, WF1 5BU, England",no
-17553481,AEA MOTORS LTD,2026-10-30,active,ltd,45112,"8 Poplar Way, Ilford, IG6 1EL, England",no
-17552610,WILLMOTT MOTOR GROUP LTD,2026-10-30,active,ltd,45112,"6 Oaklands Court, Tiverton Way, Tiverton Business Park, Tiverton, EX16 6TG, United Kingdom",no
-17553056,CR-TUNING LTD,2026-10-30,active,ltd,45190,"10 Chelwood Gate, Weymouth, DT4 9UZ, United Kingdom",no
-17552267,HYGGEKYST LTD,2026-10-30,active,ltd,47510;47610;47781,"Mayland Cottage 8 Queens Terrace, North Road, Holme, Cumbria, LA6 1QG, United Kingdom",no
-17552299,TRE INTERIORS LIMITED,2026-10-30,active,ltd,47791,"First 1 Des Roches Square, Witan Way, Witney, Oxfordshire, OX28 4BE, United Kingdom",no
-17552554,PRIME MOTORS GROUP LTD,2026-10-30,active,ltd,45112,"27 Hawthorn View, Nottingham, NG2 1GA, England",no
-17553133,NORTH EAST GIVEAWAYS LTD,2026-10-30,active,ltd,45112;92000,"Unit 12 Hackworth Road, Blackhall Colliery, Hartlepool, TS27 4EL, England",no
-17553929,WESTGATE FLEET LTD,2026-10-30,active,ltd,45112,"18 Tavistock Gardens, Ilford, IG3 9BE, United Kingdom",no
-17552012,PARAS JEWELLERS ROTHERHAM LIMITED,2026-10-30,active,ltd,47770,"188 Fitzwilliam Road, Rotherham, S65 1QA, England",no
-17553255,PIVITOL GROUP LTD,2026-10-30,active,ltd,45112,"350-352 London Road, Portsmouth, PO2 9JY, England",no
-17551995,TIPTOP MOTORS LIMITED,2026-10-30,active,ltd,45112,"56 Havering Gardens, Romford, RM6 5AA, England",no
-17552989,E3 TRADING LTD,2026-10-30,active,ltd,45112,"Laxton House, 191 Lincoln Road, Peterborough, PE1 2PN, England",no
-17553218,HEORTH LTD,2026-10-30,active,ltd,47722;47750;47770;47781,"20 Wenlock Road, London, N1 7GU, England",yes
-SC907553,EDINBURGH VAN SALES LTD,2026-10-30,active,ltd,45112,"7 (Ponderosa) Old Hillend, Biggar Road, Edinburgh, Midlothian, EH10 7DY, United Kingdom",no
-17552529,TOKYO LONDON AUTOS LTD,2026-10-30,active,ltd,45112,"28 Donald Drive, Romford, RM6 5EB, England",no
-17552806,ALEEN STUDIO LTD,2026-10-30,active,ltd,32120;47910;74100;90040,"38 Kestrel Road, Chatham, ME5 8TH, England",no
-17551951,BRAMALL CARS LIMITED,2026-10-30,active,ltd,45112,"1 Portobello Street, Sheffield, S1 4ND, England",no
-17552277,HAPPY DAYS MOTORHOMES LTD,2026-10-30,active,ltd,45190,"64 Alma Street, Luton, LU1 2PL, England",no
-17553334,AUR VALE LTD,2026-10-30,active,ltd,32120;47770,"66 Paul Street, London, England, EC2A 4NA, United Kingdom",yes
-17552061,HARPER &CO (SW) LIMITED,2026-10-30,active,ltd,45112,"Sedgemoor Cottage, Chilton Polden Hill, Bridgwater, TA7 9AH, England",no
-17552555,ASHALI MODEST FASHION LTD,2026-10-30,active,ltd,46420;46450;46480;47910,"Unit 2 St. Modwen Road, Manchester, M32 0ZF, United Kingdom",no
-17553390,KYAUTODEALERS LTD,2026-10-30,active,ltd,45112,"5-7 First Avenue, Bradford, BD3 7JG, England",no
-17553570,JD JEWELLERS LTD,2026-10-30,active,ltd,32120;95250,"3 Duckworth Lane, Bradford, BD9 5ER, United Kingdom",no
-17554121,WORLD TRADE ZONE LIMITED,2026-10-30,active,ltd,45112;47910,"894 Dunstable Road, Luton, LU4 0HJ, England",no
-17552629,NEXORA AUTOMOTIVE LTD,2026-10-30,active,ltd,45112,"Flat C, 125 Abbey Road, Torquay, England, TQ2 5NP, England",no
-17552865,GLOBALMC LTD,2026-10-30,active,ltd,46410;46420;46480;46491,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-17553594,RK AUTOMOTIVE GROUP LTD,2026-10-30,active,ltd,45112;85530,"Flat 5 Lord Lyon House Ermin Street, Stockcross, Newbury, RG20 8LG, England",no
-17552814,DIME JEWELS LIMITED,2026-10-30,active,ltd,32120;46480,"7 Waxlow Way, Northolt, UB5 6FH, England",no
-17553039,NS SELECT LTD,2026-10-30,active,ltd,45112,"5 Harris Crescent, Chelmsford, CM1 6HT, England",no
-17553043,SHEWIIL JEWELRY LTD,2026-10-30,active,ltd,46480;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
-17553035,AURELIAN TIME LTD,2026-10-30,active,ltd,47770,"Flea Hall, Maynards Lane, Saffron Walden, CB10 2QP, United Kingdom",no
-17553901,JDMLUXCONCIERGERIE LTD,2026-10-30,active,ltd,45112,"Flamstead House River Hill, Flamstead, St. Albans, AL3 8BY, England",no
-17009100,DRIVARA LTD,2026-02-03,active,ltd,45112,"Flat 3 86 Alwyn Road, Maidenhead, SL6 5EL, England",no
-17010770,WUS (WATFORD) LTD,2026-02-03,active,ltd,45400,"2a Duke Street, Duke Street, Watford, WD17 2PB, England",no
-17010541,QUINCY JEWELLERS LTD,2026-02-03,dissolved,ltd,47770,"13 Glastonbury Road, Sully, Penarth, CF64 5PZ, Wales",no
-17010676,AMIN AUTOMOTIVE GROUP LTD,2026-02-03,active,ltd,45112,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17008902,J&F CAR SALES LTD,2026-02-03,active,ltd,45112,"Unit 409 Victory Business Centre, Somers Road North, Portsmouth, PO1 1PJ, England",no
-17008427,HEAVEN MOTORS LTD,2026-02-03,active,ltd,45112,"41 Cross Flatts Place, Leeds, LS11 7JN, England",no
-17009169,SIMPLY CHRONO LTD,2026-02-03,active,ltd,47770,"203 West Street, Fareham, PO16 0EN, England",no
-17009081,SOUTH COAST MOTORS LTD,2026-02-03,active,ltd,45112;45190,"Flat 4 17a Knole Road, Bournemouth, BH1 4DH, England",no
-17008578,FLINTON GROUP LTD,2026-02-03,active,ltd,45112;46439;46499;49320,"2 Carr Farm Cottages, Flinton, Hull, North Humberside, HU11 4NG, United Kingdom",no
-SC877637,J2E MOTORS CAR SALES LTD,2026-02-03,active,ltd,45111;45112,"18 Pinefield Parade, Elgin, IV30 6AG, Scotland",no
-17009567,UN GOLD LIMITED,2026-02-03,active,ltd,47770,"10-12 East Parade, Leeds, LS1 2BH, England",no
-17010705,IV CARS LTD,2026-02-03,active,ltd,45112,"62a Clapham Road, Bedford, MK41 7PW, England",no
-17010313,ELITE AUTOS 1 LIMITED,2026-02-03,active,ltd,45112,"2 Willow Drive, Nelson, BB9 0NB, England",no
-17009784,MC VALUE MOTORS LTD,2026-02-03,active,ltd,45112,"Balmoral House, Balmoral Court, Barry, CF62 8AU, Wales",no
-17010508,W AUTO CARE LTD,2026-02-03,active,ltd,45112,"Bankfield Mill, Greenfield Road, Colne, BB8 9PD, England",no
-17010804,HD3 CARS LTD,2026-02-03,active,ltd,45112,"Yard, End Of George Street, Huddersfield, West Yorkshire, HD3 4JD",no
 17008813,METRO GOLD BUYERS LTD,2026-02-03,active,ltd,46720;47770,"183 Angel Place, Fore Street, London, N18 2UD, England",no
 17008905,WILLIAMS AND PARFITT ANTIQUES AND INTERIORS LTD,2026-02-03,active,ltd,47791,"7 Middleton Street, Wymondham, NR18 0AB, England",no
 17009817,CHARLIE BORDEWICH ANTIQUES LIMITED,2026-02-03,active,ltd,47791,"26 The Chase, London, SW4 0NH, England",no
@@ -16424,7 +16374,7 @@ SC820811,LOCAL CARZ LTD,2024-08-27,dissolved,ltd,45112,"27 Hunters Lane, Whitbur
 15913483,DRIVE AND SMILE LTD,2024-08-23,active,ltd,45112,"Drive And Smile, Manchester Road, Baxenden, BB5 2RG, England",no
 15914431,HZY MOTORS LIMITED,2024-08-23,dissolved,ltd,45112;49410;53201,"169 Commercial Road, London, E1 2DA, England",no
 15913410,CAR-RIFIC LIMITED,2024-08-23,active,ltd,45112,"63 Upland Road, Leeds, LS8 2TQ, England",no
-15913703,BLOFIELD MOTOR COMPANY LIMITED,2024-08-23,active,ltd,45112,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+15913703,BLOFIELD MOTOR COMPANY LIMITED,2024-08-23,active,ltd,45112,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 15914282,EMITIMA LIMITED,2024-08-23,active,ltd,45112,"82 The Greenway, Gipsyville, Hull, HU4 6JJ, England",no
 15914308,ADE CARS LIMITED,2024-08-23,active,ltd,45112,"80 Chakeshill Drive, Bristol, BS10 6PD, England",no
 15914632,RRTG LTD,2024-08-23,active,ltd,47770,"Office One, Coldbath Square, London, EC1R 5HL, England",no
@@ -18231,6 +18181,10 @@ NI717304,PM TRADE SALES LTD,2024-06-21,active,ltd,45112,"Suite 5, Wallace House 
 15792760,RELIVE CAR SALES LTD,2024-06-21,active,ltd,45112,"64 Castle Boulevard, Nottingham, NG7 1FN, England",yes
 15792090,PAUL O'NIONS FINE ART LIMITED,2024-06-21,active,ltd,47781,"8 North Gate Chambers, St. Peter Street, Winchester, SO23 8BP, England",no
 15792380,BLUE TINY WHALE LIMITED,2024-06-21,dissolved,ltd,32120,"25 Wilton Road, London, SW1V 1LW, England",no
+15793106,KWOK GALLERY LIMITED,2024-06-21,dissolved,ltd,47781,"13 Trevor Street, London, SW7 1DX, England",no
+15793389,AMORAA & CO LTD,2024-06-21,dissolved,ltd,32120,"87 Charles Bennion Walk, Leicester, Leicestershire, LE4 5HU, United Kingdom",no
+15793748,JRM TIME PIECE LTD,2024-06-21,dissolved,ltd,46480,"3 Kings Villas, Fisher Street, Knottingley, WF11 8HU, England",no
+15793764,RPND ARTS HOUSE LTD,2024-06-21,active,ltd,47781;78109,"10 A Hampton House, Great Hampton Street, Birmingh 10 A Hampton House, Great Hampton Street, Birmingham, Birmingham, B18 6AQ, England",no
 15790404,SUNNY DEALERS LTD,2024-06-20,active,ltd,45112,"8 Cameron Street, Burnley, BB10 1PL, England",no
 15789823,UNI MOTORS LTD,2024-06-20,active,ltd,45111,"288 Longley Road, Chichester, PO19 6EB, England",no
 15789934,FASTER AUTOMOTIVE LTD,2024-06-20,active,ltd,45112,"C/O M J Crocker & Associates, Tayfield House, 38 Poole Road, Bournemouth, Dorset, BH4 9DW, United Kingdom",no
@@ -18248,6 +18202,8 @@ NI717304,PM TRADE SALES LTD,2024-06-21,active,ltd,45112,"Suite 5, Wallace House 
 SC814127,H.BLACK WATCH COMPANY LIMITED,2024-06-20,dissolved,ltd,47770,"9 Flat 2/4 James Watt Way, Flat 2/4, Greenock, Inverclyde, PA15 2AD, United Kingdom",no
 SC814144,VOTIVE GALLERY LTD,2024-06-20,dissolved,ltd,47781,"53 Montrose Terrace Montrose Terrace, Edinburgh, EH7 5DJ, Scotland",no
 15791382,ZERDOWN LTD,2024-06-20,dissolved,ltd,47791,"41a Balfern St, London, SW11 3EL, United Kingdom",no
+15790998,ETE PORTRAITS LTD,2024-06-20,active,ltd,47781,"3 The Mill, Stuart Works, High Street, Stourbridge, DY8 4FA, England",no
+15791406,JOLENE SALES LTD,2024-06-20,active,ltd,46480,"21 Wragby Road, London, E11 3LD, United Kingdom",no
 15787633,MINIMENTAL LIMITED,2024-06-19,active,ltd,45112,"9 Church Mews, Winston, Darlington, DL2 3RL, England",no
 15787995,DERBY MOTORS LIMITED,2024-06-19,active,ltd,45112,"Flat Etwall Garage Derby Road, Etwall, Derby, DE65 6LR, England",no
 15787669,HR CARS LONDON LIMITED,2024-06-19,dissolved,ltd,45112;77110,"Harrow Delivery Office, Elmgrove Road, Harrow, HA1 2ED, England",no
@@ -18287,6 +18243,7 @@ SC814144,VOTIVE GALLERY LTD,2024-06-20,dissolved,ltd,47781,"53 Montrose Terrace 
 15788628,SDAYO CREATIONS LIMITED,2024-06-19,dissolved,ltd,47781;47789;47910;90040,"68 Nile Street, London, N1 7SR, United Kingdom",no
 15789191,STARJEWE LTD,2024-06-19,dissolved,ltd,30120;33190,"128 City Road, London, EC1V 2NX, United Kingdom",yes
 15789521,AKHAN JEWELLERY LIMITED,2024-06-19,dissolved,ltd,32120,"Flat 20 Southwood Court, Wynyatt Street, London, EC1V 7HX, England",no
+NI717251,DANIEL MCAULEY LTD,2024-06-19,dissolved,ltd,46480,"72 Hesketh Park, Belfast, BT14 7JS, Northern Ireland",no
 15786924,AF MOTORS LIMITED,2024-06-18,active,ltd,45112,"171 Higher Antley Street, Accrington, BB5 0QB, England",no
 15787031,MADISONCARS LTD,2024-06-18,active,ltd,45112,"4 Keviliok Street, Coventry, CV3 5DZ, England",no
 15785734,PRIME AUTOMOTIVE ESSEX LTD,2024-06-18,dissolved,ltd,45112,"20a Vanguard Way, Shoeburyness, SS3 9QY, United Kingdom",no
@@ -18316,6 +18273,12 @@ SC814144,VOTIVE GALLERY LTD,2024-06-20,dissolved,ltd,47781,"53 Montrose Terrace 
 SC813979,COORIE GLASGOW LTD,2024-06-18,active,ltd,47770,"1/1, 4 Highburgh Road, Glasgow, G12 9YD, Scotland",no
 15786655,DIASTONES LIMITED,2024-06-18,active,ltd,46480,"10a Hatton Garden, London, EC1N 8AH, United Kingdom",no
 15786801,INTERNATIONAL THE STAR OF THE ART SUN LIMITED,2024-06-18,dissolved,ltd,47791,"35 Firs Avenue, London, N11 3NE, England",yes
+15785563,BROADWAY CONTEMPORARY (COTSWOLDS) LTD,2024-06-18,active,ltd,47781,"69 High Street, Broadway, WR12 7DP, United Kingdom",no
+15785368,HENLEY ACADEMY OF ART LTD,2024-06-18,dissolved,ltd,47781;47789;85520,"1 High Street, Nettlebed, Henley-On-Thames, RG9 5DA, England",no
+15785297,DIMARTINLINC LTD,2024-06-18,dissolved,ltd,47791,"54 Spring Lane, Olney, MK46 5BP, England",no
+15787177,JEWELLERY ISLAND LTD,2024-06-18,dissolved,ltd,32120,"Flat 204 Angela Court 315 Burdett Road, London, E14 7EL, England",no
+15786547,FUN PERSONALIZED GIFT LIMITED,2024-06-18,active,ltd,16290;32120;46160;46480,"37 Croydon Road, Beckenham, BR3 4AB, United Kingdom",yes
+15785050,RUBAL LTD,2024-06-18,active,ltd,46450;46480;46520;47640,"15785050 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15784878,BEAR PERFORMANCE LTD,2024-06-17,active,ltd,45112;45320;47820,"Flat 14 Densham House 9-25 Cochrane Street, London, NW8 7NT, England",no
 15784999,A&A CARS BEDFORD LTD,2024-06-17,active,ltd,45112,"52 Iddesleigh Road, Bedford, MK40 4LH, England",no
 NI717092,RB & AK AUTOS LIMITED,2024-06-17,active,ltd,45111,"Suite 4000 To 4025 6 Margaret Street, Newry, Co. Down, BT34 1DF, Northern Ireland",no
@@ -18337,6 +18300,8 @@ NI717128,HEYDI YERLINMIG LTD,2024-06-17,dissolved,ltd,45111,"NI717128 - COMPANIE
 15784661,ARLA JEWELS LTD,2024-06-17,dissolved,ltd,32120,"128 City Road, London, EC1V 2NX, United Kingdom",yes
 15784026,COLLECTABLES WANTED LIMITED,2024-06-17,dissolved,ltd,47791,"The Office Weston Hill, Bridge Lane, Weston On Trent, Derbyshire, DE72 2BU, United Kingdom",no
 SC813864,HAARJEWELLERY LTD,2024-06-17,dissolved,private-limited-guarant-nsc,32120,"14 Gurney Street, Stonehaven, AB39 2EB, Scotland",no
+15784048,SHAUN LEANE JEWELLERY LTD,2024-06-17,active,ltd,32120,"Low Meadow Farm, Windsor Road, Gerrards Cross, SL9 8SR, England",no
+15784373,SHAUN LEANE BEAUTY AND FRAGRANCE LTD,2024-06-17,active,ltd,32120,"Low Meadow Farm, Windsor Road, Gerrards Cross, SL9 8SR, England",no
 15783078,GATEWAYAUTOS LTD,2024-06-16,dissolved,ltd,45112,"59 Woodland Avenue, Burgess Hill, RH15 0PD, England",no
 15783279,29TH LONDON LIMITED,2024-06-16,dissolved,ltd,47770;47910,"63 Norwood Avenue, Wembley, HA0 1LX, England",no
 15781706,A1 VEHICLE SOLUTIONS NORTHEAST LIMITED,2024-06-16,active,ltd,45112,"Enterprise House C/O Beaumont Accountancy Services, 202 -206 Linthorpe Road, Middlesbrough, County, TS1 3QW, United Kingdom",no
@@ -18361,6 +18326,10 @@ SC813864,HAARJEWELLERY LTD,2024-06-17,dissolved,private-limited-guarant-nsc,3212
 15781971,15781971 LIMITED,2024-06-16,dissolved,ltd,31020;46420;46450;47770,"Adamson House, Wilmslow Road, Manchester, M20 2YY, England",yes
 15782045,COSMO WARDA LIMITED,2024-06-16,dissolved,ltd,46420;46450;46460;46480,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ",no
 15782191,PRECIOUS OVERSEAS LIMITED,2024-06-16,dissolved,ltd,46480,"Apartment 4, Cherry Trees Carr Lane, Bessacarr, Doncaster, DN4 7PG, England",no
+15783092,OMI ART SHOP LTD,2024-06-16,active,ltd,47781,"124-128 City Road, London, EC1V 2NX, England",yes
+15782159,SHAUN LEANE GROUP LTD,2024-06-16,active,ltd,32120,"Low Meadow Farm, Windsor Road, Gerrards Cross, SL9 8SR, England",no
+15781909,"A LITTLE PIG TRADING CO., LIMITED",2024-06-16,dissolved,ltd,46190;46420;46480;47910,"Adamson House, Wilmslow Road, Manchester, M20 2YY, England",yes
+15781867,FOTSO COMERCIAL SERVICE LTD,2024-06-16,dissolved,ltd,46420;46480;46520;46620,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 15780950,PRECIOUS JEWELS AND METALS LIMITED,2024-06-15,active,ltd,47770,"174 Dunstable Road, Luton, LU4 8JJ, England",no
 15781237,RIDE N GO UK LTD,2024-06-15,active,ltd,45400,"65 Aylsham Lane, Romford, RM3 7YH, England",no
 15781127,FTT GROUP LIMITED,2024-06-15,dissolved,ltd,45112,"80 Poverest Road, Orpington, BR5 2DQ, England",no
@@ -18384,6 +18353,7 @@ SC813864,HAARJEWELLERY LTD,2024-06-17,dissolved,private-limited-guarant-nsc,3212
 NI717087,ROSSA FINE JEWELLERY LIMITED,2024-06-15,dissolved,ltd,32120;47770;74100,"50 Beechwood Avenue, Londonderry, BT48 9LR, Northern Ireland",no
 15780941,THE WHAT IF GALLERY AND ARTS CENTRE LTD,2024-06-15,dissolved,private-limited-guarant-nsc,47781;85520;91020,"The Reading Room The Castle, Manorbier, Tenby, Pembrokeshire, SA70 7SY, United Kingdom",no
 15780551,THREE BLIND MICE RIPON LTD,2024-06-15,active,ltd,47791;47799,"63 Eastville Terrace, Harrogate, HG1 3HJ, England",no
+15779991,HEXOVA LTD,2024-06-15,dissolved,ltd,32120,"Lg13 The Record Hall, 16-16a Baldwin’S Gardens, London, EC1N 7RJ, United Kingdom",no
 15778787,SLEAFORD CARS CENTRE LTD,2024-06-14,active,ltd,45112,"The Old Forge Gainsborough Road, Langford, Newark, NG23 7RP, England",no
 15778401,CEASERS MOTORS LTD,2024-06-14,dissolved,ltd,45112,"20 Wenlock Road, London, N1 7GU, England",yes
 15778501,MY NEW LIFE LTD,2024-06-14,dissolved,ltd,47770;47910;47990,"15778501 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
@@ -18402,6 +18372,16 @@ NI717087,ROSSA FINE JEWELLERY LIMITED,2024-06-15,dissolved,ltd,32120;47770;74100
 15778980,BYFIELD BROS LTD,2024-06-14,dissolved,ltd,45112,"124-128 City Road, London, EC1V 2NX, England",yes
 15778663,CAR RENT & SELL BUSHI TED LTD,2024-06-14,dissolved,ltd,45112;77110,"23 Haldon Close, Chigwell, IG7 4BT, England",no
 15777777,SALE OR RETURN ANY CAR LIMITED,2024-06-14,dissolved,ltd,45112,"Unit 11 , Holts Court, Threshers Bush, Harlow, CM17 0NS, England",no
+15778746,ACGCAPITALK LTD,2024-06-14,dissolved,ltd,46160;46480;46520,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15777820,CATAMORA & CO. LTD,2024-06-14,dissolved,ltd,32120;47910,"Ware Road, 8, Hertford, Hertfordshire, SG13 7HH, England",no
+NI717021,MD RIDOY SSPT LTD,2024-06-14,dissolved,ltd,46520;47421;47760;47791,"Office 284 Unit 6, 100 Lisburn Road, Belfast, Northern Ireland, BT9 6AG, United Kingdom",no
+15778883,KETTLE SOURCE LTD,2024-06-14,dissolved,ltd,46480,"14 Chappell Way, Stewkley, Leighton Buzzard, LU7 0GT, England",no
+15779098,AYYILDIZ COMMERCE LTD,2024-06-14,dissolved,ltd,17240;32120;32130;46480,"15779098 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15779112,HWH DESIGN AND MANUFACTURING LIMITED,2024-06-14,active,ltd,32120,"The Old Police Station, West Square, Maldon, Essex, CM9 5AL, England",yes
+15778102,MY AMULET LTD,2024-06-14,active,ltd,32120,"128 City Road City Road, London, Greater London, EC1V 2NX, England",no
+15778940,KLEINE SALES LIMITED,2024-06-14,dissolved,ltd,46480,"205 C Broadway East, Northampton, England, NN3 2PU, United Kingdom",no
+15778518,PROVIDENCE HOLDINGS INTERNATIONAL LIMITED,2024-06-14,dissolved,ltd,46180;47791,"Berkeley Square House, Berkeley Square, London Berkeley Square House, Berkeley Square, London, W1J 6BD, United Kingdom",no
+15778151,ETERNAL ART STUDIOS LIMITED,2024-06-14,dissolved,ltd,47781,"119 Quilter Road, Basingstoke, RG22 4HE, England",no
 15777444,MOOLAY LIMITED,2024-06-13,active,ltd,47770,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
 15777216,HALIFAX VEHICLE SOLUTIONS LIMITED,2024-06-13,active,ltd,45112,"40 South Parade, Halifax, HX1 2LY, England",no
 15777053,PRIVATE.COP.UK LIMITED,2024-06-13,dissolved,ltd,45400,"32 The Wayne Way, Leicester, LE5 4NT, England",no
@@ -18433,6 +18413,9 @@ NI717087,ROSSA FINE JEWELLERY LIMITED,2024-06-15,dissolved,ltd,32120;47770;74100
 15775601,DORCAS MAPIS EMPIRE LTD,2024-06-13,dissolved,ltd,47770,"130 Manor Road, London, N17 0JE, England",no
 15777230,AUTO VEHICLE SALES AND BUY LTD,2024-06-13,dissolved,ltd,45111,"3rd Floor, 86-90 Paul Street, London, EC2A 4NE, England",yes
 SC813503,DRIVE AWAY CARS (LANARKSHIRE) LIMITED,2024-06-13,dissolved,ltd,45112,"7 Murray Crescent, Newmains, Wishaw, ML2 9EP, Scotland",no
+15777148,MCKERL SALES AND MANAGEMENT LIMITED,2024-06-13,active,ltd,47791;47799,"864 Christchurch Road, Bournemouth, Dorset, BH7 6DQ, United Kingdom",no
+15777253,OCEANLASS LTD,2024-06-13,dissolved,ltd,30120;33190,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15775848,ADNIL'S DESIGN LIMITED,2024-06-13,active,ltd,47791,"The Mill, Kingsteignton Road, Newton Abbot, Devon, TQ12 2QA, United Kingdom",no
 15773703,DD DIAMONDS LTD,2024-06-12,active,ltd,47770,"Unit 2, 2 Bradford Road, Dewsbury, WF13 1EL, England",no
 15775128,JMSP PRESTIGE MOTORS LTD,2024-06-12,active,ltd,45112;45400,"29 Old Farm Lane, Longford, Coventry, CV6 6HN, England",no
 15775314,SIMPLY STUDS LTD,2024-06-12,active,ltd,47770,"159 Kentish Town Road, London, NW1 8PD, England",no
@@ -18469,6 +18452,11 @@ NI716916,BRANDONIA ALEXIS LTD,2024-06-12,dissolved,ltd,45111,"Unit 1314 100 Univ
 15775582,APEX AUTOMOBILES LTD,2024-06-12,dissolved,ltd,45112,"Azellwood House London Road, Teynham, Sittingbourne, ME9 9PS, England",no
 15775541,AFSANA CARS LIMITED,2024-06-12,dissolved,ltd,45112,"19 Sullivan Street, Manchester, M12 4WS, England",no
 15773574,CAR SALE AND BUY LTD,2024-06-12,dissolved,ltd,45112,"3rd Floor, 86-90 Paul Street, London, EC2A 4NE, England",yes
+15775127,DARSH SILVER LTD,2024-06-12,active,ltd,46480,"123a Kentish Town Road, London, NW1 8PB, England",no
+15773251,EBONY ARTIFACTS LTD,2024-06-12,dissolved,ltd,46150;46190;47791,"20 Wenlock Road, London, N1 7GU, England",yes
+15774920,LUXURY GOODS TRADING LIMITED,2024-06-12,active,ltd,46480,"Unit 2 Leavesden Lodge, 1a Leavesden Road, Prohal, Watford, WD24 5FR, United Kingdom",no
+15773324,CHLUXURY LIMITED,2024-06-12,dissolved,ltd,46420;46480;47721;47990,"15773324 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15775070,ALHUSNA LTD,2024-06-12,dissolved,ltd,46480,"Unit 4, Evita House, Sussex Street, Leicester, Leicestershire, LE5 3BF, United Kingdom",no
 15771279,SALUT CARS LTD,2024-06-11,active,ltd,45112,"Unit 5 Dukes Business Park Copthorne Common, Copthorne, Crawley West Sussex, England, RH10 3LF, United Kingdom",no
 15772596,BEST ACTIVE AUTOS LTD,2024-06-11,active,ltd,45112,"36 Catesby Road, Coventry, CV6 3EW, England",no
 15771949,THE SUNLIT COVE LTD.,2024-06-11,dissolved,ltd,32120;32130;46480;47770,"37 Croydon Road, Beckenham, BR3 4AB, United Kingdom",yes
@@ -18494,6 +18482,11 @@ NI716890,FULTON MOTORS LTD,2024-06-11,active,ltd,45112,"69 Aughrim, Road, Magher
 15773009,YOU WATCH REPAIR LIMITED,2024-06-11,dissolved,ltd,95250,"15 Argyll Street, Kettering, NN15 7HG, England",no
 15772188,FAST AUTOS PAULA LIMITED,2024-06-11,dissolved,ltd,45112,"27 Tormount Road, London, SE18 1QD, England",no
 15772581,JJL PRESTIGE LTD,2024-06-11,dissolved,ltd,45112,"106 Falconwood Avenue, Welling, DA16 2SN, England",no
+15772528,VALKYRIE WOODSHOP LTD,2024-06-11,dissolved,ltd,31090;32120,"1a Larpool Crescent, Whitby, YO22 4JD, England",no
+15772132,GEOFFREY JAMES ANTIQUES & RECLAMATION LIMITED,2024-06-11,active,ltd,47791,"45 Barland Way, Aylesbury, HP18 0UZ, England",no
+15772161,ZAB COLLECTION LTD,2024-06-11,active,ltd,46410;46420;46480;47510,"538 Stratford Road, Unit 08, Sparkhill, Birmingham, B11 4AL, England",no
+15771206,MANERKI LIMITED,2024-06-11,dissolved,ltd,46410;46470;46480,"15771206 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15771362,DDAOCCA LIMITED,2024-06-11,dissolved,ltd,46410;46470;46480,"15771362 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 SC813067,G.S.M SYNDICATE LTD,2024-06-10,active,ltd,45112,"80 Main Street, Davidsons Mains, Edinburgh, EH4 5AB, Scotland",no
 15770538,PT04 LTD,2024-06-10,active,ltd,45112;96090,"Unit 1 Washington Street, Lincolin Court, Bolton, BL3 5EZ, England",no
 15768823,WE GOT CARS LTD,2024-06-10,active,ltd,45112,"59 Union Street, Dunstable, LU6 1EX, England",no
@@ -18523,6 +18516,11 @@ NI716793,ANGIALTADEO LAZA LTD,2024-06-10,dissolved,ltd,45112,"Unit 1472 100 Univ
 15768993,CAROPEDIAUK LTD,2024-06-10,dissolved,ltd,45112,"73 Sunnyhill Avenue, Derby, DE23 1JR, England",no
 15770449,PAREKHJEWELLER LTD,2024-06-10,dissolved,ltd,47770,"53 Nuneham Grove, Milton Keynes, Buckinghamshire, MK4 4DH, United Kingdom",no
 15769354,D AND M MOTOR TRADERS LTD,2024-06-10,active,ltd,45112;49420,"21 Westbourne Road, Luton, LU4 8JD, England",no
+15769576,ANTIQUESBYVERA LTD,2024-06-10,active,ltd,47791,"25 Lea Croft, Crowthorne, RG45 6RJ, England",no
+15769178,BIBIANNA LTD,2024-06-10,active,ltd,47781,"22 Alan Road, Withington, Manchester, M20 4WG, United Kingdom",no
+15768821,WAEDY LTD,2024-06-10,dissolved,ltd,30120;33190,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15769538,721 MEDIA LTD,2024-06-10,active,ltd,47781,"Unit 4 Grovelands, Boundary Way, Hemel Hempstead, Hertfordshire, HP2 7TE, England",no
+15770754,NORMDW LTD,2024-06-10,dissolved,ltd,47599;47791,"33 Cavendish Place, Sunderland, SR3 1JW, England",no
 15768525,PRETTY OLD JEWELLERY LTD,2024-06-08,dissolved,ltd,47770,"36 Tolye Road, Norwich, Norfolk, NR5 9PR, United Kingdom",no
 15767922,TCS A-Z TRADE LIMITED,2024-06-07,active,ltd,45190,"22 Aireville Avenue, Bradford, West Yorkshire, BD9 4ER, United Kingdom",no
 15767740,R&H OPULENT VEHICLES LTD,2024-06-07,dissolved,ltd,45112,"3rd Floor 86 - 90 Paul Street, London, EC2A 4NE, United Kingdom",no
@@ -18549,6 +18547,8 @@ SC813012,ST CAR SALES GLASGOW LTD,2024-06-07,active,ltd,45112,"1243 Tollcross Ro
 15768287,AJ MOTORS TRADING LTD,2024-06-07,dissolved,ltd,45112,"Unit 139634 Courier Point 13 Freeland Park Wareham Road, Poole Dorset, BH16 6FH, United Kingdom",no
 15767816,WILLOW'S OF WYMONDLEY LIMITED,2024-06-07,dissolved,ltd,45112,"1 Priory Lane, Little Wymondley, Hitchin, SG4 7HE, England",no
 15767034,FUSE BOX SPEARS LTD,2024-06-07,dissolved,ltd,45400,"21 Connie Street, Manchester, M11 2JT, United Kingdom",no
+15767506,SOLVEYE LTD,2024-06-07,dissolved,ltd,30120;33190,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15766868,GERANIUM HOME & GARDEN LTD,2024-06-07,dissolved,ltd,47530;47599;47760;47791,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 15766284,HEATON AUTOS LTD,2024-06-06,active,ltd,45112,"118a Stockport Road, Marple, Stockport, SK6 6AH, England",no
 15765913,AJSALES LIMITED,2024-06-06,dissolved,ltd,45112,"69a Barton Street, Tewkesbury, GL20 5PY, England",no
 15765927,JOHN COOPER MOTORSPORT LIMITED,2024-06-06,dissolved,ltd,45190,"6 Lewisham Street, London, SW1H 9AH, England",no
@@ -18575,6 +18575,14 @@ SC812820,BOURNE AUTOMOTIVE LIMITED,2024-06-06,active,ltd,45111,"Farries Kirk & M
 15765460,RENCY LTD,2024-06-06,active,ltd,47620;47770,"91 Leander Road, Thornton Heath, CR7 6JZ, England",no
 15765744,DRIVE ELITEZ UK LTD,2024-06-06,dissolved,ltd,45111,"12 Sterry House Stirling Close, Rainham, RM13 9NQ, England",no
 15765779,CHICKEN DINNER LTD,2024-06-06,dissolved,ltd,45112;47990,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+15766154,NOBLE ROCK LIMITED,2024-06-06,dissolved,ltd,47791,"Quality Coury 1 Quality Court, Suite G04, London, WC2A 1HR, England",no
+15765850,LENTFORD INTERIORS LTD,2024-06-06,dissolved,ltd,47791,"24 The Slade, Charlbury, Chipping Norton, OX7 3SJ, England",no
+15764691,ECOMGS LTD,2024-06-06,dissolved,ltd,46420;46440;46470;46480,"15764691 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15766282,YANG ZHU LIMITED,2024-06-06,dissolved,ltd,46420;46480;47910;47990,"36 Stanhope Road, Flat 4, London, N6 5NG, England",no
+15766243,KETTLE GALORE JEWELLERS LTD,2024-06-06,dissolved,ltd,46480,"25 Cabot Square, London, E14 4QZ, England",no
+15766227,STODDART PRINTS LIMITED,2024-06-06,dissolved,ltd,47781,"The Old Manse, 108 Huddersfield Road, Brighouse, West Yorkshire, HD6 3RH, United Kingdom",no
+15764381,UK KE FASHION GROUP LTD,2024-06-06,dissolved,ltd,15120;46160;46420;46480,"15764381 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764950,TAYLOR WESTBROOK LTD,2024-06-06,active,ltd,32120,"Swans Thaxted Road, Wimbish, Saffron Walden, CB10 2UT, England",no
 15763387,E.SMITH COMMERCIALS LTD,2024-06-05,active,ltd,45112,"54a Church Road, Ashford, Middlesex, TW15 2TS, United Kingdom",no
 15763505,GREEN FUTURE VEHICLES LIMITED,2024-06-05,active,ltd,45112,"1st Floor, 87-89 High Street, Hoddesdon, Herts, EN11 8TL, United Kingdom",no
 15762201,HKZ IMPORT AND EXPORTS LTD,2024-06-05,active,ltd,45190,"16 Broxtow Hall Close, Nottingham, NG8 5NH, England",no
@@ -18603,6 +18611,9 @@ SC812820,BOURNE AUTOMOTIVE LIMITED,2024-06-06,active,ltd,45111,"Farries Kirk & M
 15761589,J AUTOMOTIVE LTD,2024-06-05,active,ltd,45112;77110,"6-9 Regus The Square, Stockley Park, Uxbridge, UB11 1FW, England",no
 15764085,HIGH VELOCITY VENTURES LTD,2024-06-05,dissolved,ltd,45112,"18 Beatty Road, Nantwich, CW5 5JP, England",no
 15761892,FAITHFUL TRADING LTD,2024-06-05,dissolved,ltd,47770,"44 Cadleigh Gardens, Birmingham, B17 0QB, United Kingdom",no
+15763575,BRANDS LMLAH LTD,2024-06-05,dissolved,ltd,46480,"2nd Floor College House, 17 King Edwards Road,, Ruislip,, London,, HA4 7AE, United Kingdom",yes
+15763523,GRACEDESIRES LIMITED,2024-06-05,dissolved,ltd,47781,"Trafalgar, Trafalgar Square, London, Royaume-Uni, WC2N 5DN, United Kingdom",no
+15762168,THE CHAPMAN COLLECTION LIMITED,2024-06-05,active,ltd,47781,"Furzey Hall Farm, Filkins, Lechlade, Gloucestershire, GL7 3QZ, England",no
 15759670,LOW COST VEHICLE SALES LTD,2024-06-04,active,ltd,45112,"Chalice House, Bromley Road, Elmstead, Colchester, Essex, CO7 7BY, United Kingdom",no
 15759980,DARK VALLEY GAMING LTD,2024-06-04,dissolved,ltd,45111,"14 Museum Place Museum Place, 4th Floor, Cardiff, CF10 3BH, Wales",no
 15760109,CLASSIC LEGENDS LTD,2024-06-04,active,ltd,45112,"52 High Street, Pinner, HA5 5PW, England",no
@@ -18633,6 +18644,11 @@ SC812820,BOURNE AUTOMOTIVE LIMITED,2024-06-06,active,ltd,45111,"Farries Kirk & M
 15761075,IAN BRYERS CAR SALES LIMITED,2024-06-04,dissolved,ltd,45112,"9 Old Station Yard, Ashwell, Oakham, LE15 7SP, England",no
 15760631,KAIS CAR SALES LTD,2024-06-04,dissolved,ltd,45112,"26 Fearnsides Terrace, Bradford, BD8 8PW, England",no
 15759615,AMCANSO LIMITED,2024-06-04,dissolved,ltd,95230;95240;95250,"15759615 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15761346,BEADED TREASURES BY ACG LIMITED,2024-06-04,dissolved,ltd,32120,"21 21 Weighbridge Way, Raunds, Wellingborough, Northamptonshire, NN9 6TT, United Kingdom",no
+15761021,CAMDEN OWL DESIGN LTD,2024-06-04,dissolved,ltd,47781;47789,"156/A Bedford Hill, London, SW12 9HW, United Kingdom",no
+15759023,MOM&MINI LTD,2024-06-04,dissolved,ltd,46190;46480;47540;47650,"2nd Floor College House, 17 King Edwards Road,, Ruislip,, London,, HA4 7AE, United Kingdom",yes
+15759414,ASPIRECLOTHINGANDWATCHES.CO LTD,2024-06-04,dissolved,ltd,46420;46480,"34 Sherwood Road, Nottingham, Mansfield, NG21 0LJ, United Kingdom",no
+15759977,OST ART SERVICES LIMITED,2024-06-04,dissolved,ltd,47781,"Apt. 23, 7, Monroe House Lorne Close, London, NW8 7JN, United Kingdom",no
 NI716524,AUTOMOTIVE BELFAST LIMITED,2024-06-03,active,ltd,45112,"18 Brae Hill Road, Belfast, BT14 8FL, Northern Ireland",no
 15757124,TOMMYGUN ENTERPRISES LTD,2024-06-03,active,ltd,32120;47770,"12 Junction Mews, London, W2 1PN, United Kingdom",no
 15756768,ZIVA LONDON LTD,2024-06-03,active,ltd,46480;47770,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
@@ -18669,6 +18685,10 @@ NI716524,AUTOMOTIVE BELFAST LIMITED,2024-06-03,active,ltd,45112,"18 Brae Hill Ro
 15758160,AHAR MOTORS LTD,2024-06-03,dissolved,ltd,45112,"28 Briton Street, Leicester, LE3 0AA, England",no
 15757518,PMD CARS LTD,2024-06-03,dissolved,ltd,45112,"Suite 34 Connie’S House, Rhymney River Bridge Road, Cardiff, CF23 9AF, United Kingdom",no
 15758893,RICH MOTORZ LIMITED,2024-06-03,active,ltd,45112;49410;53201,"9 Hillview Crescent, Luton, LU2 7AA, England",no
+15757896,LINKS4LIFE LIMITED,2024-06-03,active,ltd,32120,"Waterloo Cottage, Caerleon, Newport, NP18 1LS, Wales",no
+SC812418,MFR RARE BOOKS LIMITED,2024-06-03,active,ltd,47791;47799,"5 South Charlotte Street, Edinburgh, EH2 4AN, Scotland",yes
+15757801,IG JEWELLERY LTD,2024-06-03,active,ltd,46480,"Flat 404 Moon Sail House, 2 Mast Quay, London, SE18 5BF, England",no
+15757087,"CUI YUHUA TING INTERNATIONAL TRADE CO., LTD.",2024-06-03,dissolved,ltd,32120;32130;32990;46760,"15757087 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15755427,BEST JEWELRY STAR LIMITED,2024-06-02,dissolved,ltd,94110;95250;96090,"15755427 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15756461,STARION AUTO PARTS LTD,2024-06-02,active,ltd,45112,"26 Haslingden Old Road, Blackburn, BB1 2DY, England",no
 15756673,ANUGRAHA CAR SALES AND SERVICES LTD,2024-06-02,active,ltd,45112,"107 Loom Crescent, Bamber Bridge, Preston, PR5 6HT, England",no
@@ -18682,6 +18702,11 @@ NI716524,AUTOMOTIVE BELFAST LIMITED,2024-06-03,active,ltd,45112,"18 Brae Hill Ro
 15755347,CAR STATION SUFFOLK LTD,2024-06-02,liquidation,ltd,45112,"64-66 Westwick Street, Norwich, Norfolk, NR2 4SZ",no
 15756581,SUNDROP STUDIO LTD,2024-06-02,dissolved,ltd,47770;47910,"28 Thistle Road, Hedge End, Southampton, SO30 0TT, England",no
 15755407,GEMSTONES UNCUT LTD,2024-06-02,active,ltd,47770;47910,"1 Eversley Road, Norwich, NR6 6SG, England",no
+15755603,GOLDIE FOUR SEAS TRADE LTD,2024-06-02,dissolved,ltd,26400;46160;46480,"15755603 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15756399,ANTICHITATI MILITARE LTD,2024-06-02,dissolved,ltd,47791,"23a High Street, Totton, Southampton, SO40 9HL, England",no
+15755406,WATCH MOVING LTD,2024-06-02,dissolved,ltd,46480;47799,"15755406 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15755743,OTTO&MEZZO LTD,2024-06-02,dissolved,ltd,46410;46420;46480;46640,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15756030,AR GEMS LTD,2024-06-02,active,ltd,32120,"3 Upton Walk, Bolton, BL3 6UJ, England",no
 15753772,YARWOOD & CO FINE JEWELLERY LIMITED,2024-06-01,active,ltd,32120;47770,"12 Montpellier Mews, Harrogate, HG1 2TQ, England",no
 15754159,MPH RACING TRADE LTD,2024-06-01,active,ltd,45310;45400;46190,"53 Whateleys Drive, Kenilworth, Warwickshire, CV8 2GY, United Kingdom",no
 15755077,MOICA GROUP LTD,2024-06-01,active,ltd,45112;71129,"8 Daisy Drive, Hampton Vale, Peterborough, PE7 8JL, England",no
@@ -18709,6 +18734,11 @@ NI716524,AUTOMOTIVE BELFAST LIMITED,2024-06-03,active,ltd,45112,"18 Brae Hill Ro
 15754162,RAYTON RTD TRADE LTD,2024-06-01,active,ltd,45310;45400;46190,"53 Whateleys Drive, Kenilworth, Warwickshire, CV8 2GY, United Kingdom",no
 15754384,VW BUS COMPANY LIMITED,2024-06-01,dissolved,ltd,45112,"Dickens House, Guithavon Street, Witham, Essex, CM8 1BJ, England",no
 15754599,TRAMPOSO LTD,2024-06-01,dissolved,ltd,45112;52243;77110,"Flat 12 Holt House, Tulse Hill, London, SW2 2HH, England",no
+15754982,STRICKLAND JEWLLERY LTD,2024-06-01,dissolved,ltd,32120,"30 Roehampton Close, London, SW15 5LU, England",no
+15754407,ORCHARD LAMINATING SERVICES LIMITED,2024-06-01,dissolved,ltd,30120,"44 Grenville Court, South Road, Poole, Dorset, BH15 1PZ, United Kingdom",no
+15755246,CDM ENTERPRISE LTD,2024-06-01,dissolved,ltd,32120,"11 Fulbourne Road, London, E17 4AX, United Kingdom",no
+15754027,M AND M ANTIQUES LIMITED,2024-06-01,active,ltd,47791,"2 Deansford Barns, Harvington, Kidderminster, DY10 4ND, England",no
+15754627,CMJZ ARTS LTD,2024-06-01,active,ltd,47781,"71-75 Shelton Street,, Covent Garden,, London,, WC2H 9JQ, United Kingdom",no
 NI716448,CD CARS LTD,2024-05-31,active,ltd,45112,"Apartment 7 The Courtyard, 222 Castlereagh Road, Belfast, BT5 5FZ, Northern Ireland",no
 15753306,CARL WARD MOTORCYCLES LTD,2024-05-31,dissolved,ltd,45400,"31 Marsh Lane Gardens, Kellington, Goole, DN14 0PG, England",no
 15752753,PREMIER TRANSPORT SOLUTIONS LTD,2024-05-31,dissolved,ltd,45112,"21 Holmfirth Street 7, Westferry Circus, E14 4HD, United Kingdom",no
@@ -18763,6 +18793,8 @@ SC812176,MILLAR CAR AND VAN LTD,2024-05-30,dissolved,ltd,45112,"20 Kennedy Way, 
 15750057,24/7 RENTAL LTD,2024-05-30,dissolved,ltd,45112,"33 Church Street, Walsall, West Midlands, WS3 3HE, United Kingdom",no
 15751359,HURRICANE ROSE LTD,2024-05-30,dissolved,ltd,47770,"2 Castle Close, London, W3 8AD, England",no
 15750017,W&J PRIME MOTOR CARS LTD,2024-05-30,dissolved,ltd,45112,"Unit 59 Darbishire Street, Bolton, BL1 2TN, England",no
+15751465,THREE ANGELS INTERIORS LTD,2024-05-30,active,ltd,47791,"5 Hove Street, Hove, BN3 2TR, England",no
+15751328,AMIJ LTD,2024-05-30,dissolved,ltd,32120,"Flat 104 61 Houldsworth Street, Manchester, M1 2FA, England",no
 15747523,IMPERIVM JEWELLERY LTD,2024-05-29,active,ltd,47770;47910,"3 Green Avenue, Little Hulton, Manchester, M38 9UY, England",no
 15747728,MTA CARS LTD,2024-05-29,active,ltd,45112,"1 Parkhead Road, Dudley, DY2 8XN, England",no
 15748473,JMC CAR SALES LTD,2024-05-29,active,ltd,45112,"73-75 Newgate Lane, Fareham, PO14 1BG, England",no
@@ -18837,6 +18869,8 @@ NI716302,DSW CAR SALES LTD,2024-05-28,dissolved,ltd,45112,"200a Moss Road, Milli
 15746981,VALCO COMMERCIALS LTD,2024-05-28,active,ltd,45190;46690;49410,"1b Park Road, Feltham, TW13 6PP, England",no
 15745410,R RACER MANCHESTER LIMITED,2024-05-28,active,ltd,45112,"11 Grosvenor Road, Cheadle Hulme, Cheadle, SK8 5QJ, England",no
 15745513,LICHFIELD AUTOS LTD,2024-05-28,dissolved,ltd,45112,"Pjs, Auto Eastern Avenue, Lichfield, United Kingdom, WS13 6RN, United Kingdom",no
+15746369,AURARE LTD,2024-05-28,active,ltd,46480,"72 Balsdean Road, Brighton, BN2 6PF, England",no
+15746057,HARVEY TRADELINK INTERNATIONAL LIMITED,2024-05-28,dissolved,ltd,32120;32130;32990;46760,"15746057 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15744396,HR TYRES & PARTS LTD,2024-05-27,dissolved,ltd,45112;45310,"36 Riley Avenue, Jaywick, Clacton-On-Sea, CO15 2JY, England",no
 15744609,GENESIS JEWELLERY LIMITED,2024-05-27,dissolved,ltd,95250,"601 London Road, Westcliff-On-Sea, SS0 9PE, England",no
 15744477,OGIXO LIMITED,2024-05-27,active,ltd,45112;52290,"48 Queen Street, Second Floor, Wolverhampton, West Midlands, WV1 3BJ, United Kingdom",no
@@ -18860,6 +18894,7 @@ NI716302,DSW CAR SALES LTD,2024-05-28,dissolved,ltd,45112,"200a Moss Road, Milli
 15744290,RALEIGH MOTORS LTD,2024-05-26,active,ltd,45112,"26 Raleigh Street, Bedford, MK40 4JS, England",no
 15743423,NAGASAKI SPEEDLINE MOTORS LTD,2024-05-26,active,ltd,45111;45112,"554 Streatham High Road, London, SW16 3QG, England",no
 15743207,KGN STAR PARTS LIMITED,2024-05-26,dissolved,ltd,45310;45320;45400,"115 London Road, Morden, SM4 5HP, England",yes
+15743088,TH COMPOSITES LTD,2024-05-26,active,ltd,30120,"24 Trevose Way, Fareham, PO14 4NQ, England",no
 15741165,MUSSA MOTORS COMPANY LTD,2024-05-25,active,ltd,45111;45112,"52-54 Water Street, Radcliffe, Manchester, M26 4DF, England",no
 15742676,AUTOFLEX CARS LTD,2024-05-25,dissolved,ltd,45112,"3rd Floor, 86-90 Paul Street, London, EC2A 4NE, England",yes
 15742034,ACL MOTORS LTD,2024-05-25,dissolved,ltd,45112,"Lane Oak Buckden Road, Buckden Road, Brampton, PE28 4NG, England",no
@@ -18879,6 +18914,8 @@ NI716302,DSW CAR SALES LTD,2024-05-28,dissolved,ltd,45112,"200a Moss Road, Milli
 15742660,S & J LOYAL MOTORS LTD,2024-05-25,dissolved,ltd,45112,"25 Biggin Hall Crescent, Coventry, CV3 1GR, England",no
 15741321,WARWICKSHIRE PRESTIGE CARS LIMITED,2024-05-25,active,ltd,45112,"Unit A Templar Industrial Park, Torrington Avenue, Coventry, CV4 9AP, England",no
 15741559,MULBERRY SPORTS AND CLASSICS LIMITED,2024-05-25,dissolved,ltd,45112,"Office 17 Retford Enterprise Centre, Randall Way, Retford, Lincolnshire, DN22 7RG, England",no
+15740820,INTERNATIONAL ART LTD,2024-05-25,active,ltd,47791,"32 Woodstock Grove, Shepherds Bush, London, W12 8LE, England",no
+15741813,FIGHTLY LAB LIMITED,2024-05-25,dissolved,ltd,46480;70221,"15741813 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15739822,MVA MOTOR COMPANY LIMITED,2024-05-24,active,ltd,45111;45112,"Unit 59 Foxmoor Business Park, Foxmoor Business Park Road, Wellington, TA21 9RF, England",no
 15739740,ADEL MOTORS LTD,2024-05-24,active,ltd,45112,"11 Main Street, Barkby, Leicester, LE7 3QG, England",no
 15738612,TALISMAN JEWELS LTD,2024-05-24,active,ltd,47770,"26 Eastern Road, Lindfield, Haywards Heath, RH16 2LP, England",no
@@ -32210,7 +32247,7 @@ NI733557,ZGZYXGS LIMITED,2025-09-20,active,ltd,47591,"7 High Street, Antrim, BT4
 16730201,PENNYWISE FURNITURE LTD,2025-09-19,active,ltd,47599,"24 Pennywise Furniture Ltd, 24 West Green Road, London, N15 5NP, United Kingdom",no
 16730979,RAEZ COSMETICS LIMITED,2025-09-19,dissolved,ltd,47750,"16730979 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 16730937,S&G ENTERPRISES LTD,2025-09-19,dissolved,ltd,47789,"210 Leigh Road, Leigh-On-Sea, SS9 1BS, England",no
-16730561,TMFC LIVING LTD,2025-09-19,active,ltd,47599,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16730561,TMFC LIVING LTD,2025-09-19,active,ltd,47599,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16730988,DOUGLAS GOLF CO LTD,2025-09-19,active,ltd,47640,"31 Sterling Avenue, Maidstone, ME16 0AX, England",no
 16730420,PULSE AND SHADE LTD,2025-09-19,active,ltd,47260;47429;47710,"3 Farley Road, London, SE6 2AA, England",no
 16730055,CHOPLIFEFOFFICIAL LTD,2025-09-19,active,ltd,47710,"49 Munster Gardens, London, N13 5DU, England",no
@@ -39663,7 +39700,7 @@ NI728391,MOBILE INN LIMITED,2025-04-09,active,ltd,47421;47789;95120;95210,"11 Ch
 16377741,CORDELIA ROSE LONDON LTD,2025-04-09,active,ltd,47710,"124-128 City Road, London, EC1V 2NX, England",yes
 16376832,EGJ LONDON GIFTS LIMITED,2025-04-09,active,ltd,47789,"12 Hatherley Road, Sidcup, DA14 4DT, England",yes
 16377438,LESSENCE DE LORIENT LTD,2025-04-09,active,ltd,47750,"Rivvia, 11 Slingsby Place, London, WC2E 9AB, England",no
-16376733,ESSEX CLOTHING LIMITED,2025-04-09,dissolved,ltd,47710,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16376733,ESSEX CLOTHING LIMITED,2025-04-09,dissolved,ltd,47710,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16375130,H&R BRANDS LIMITED,2025-04-09,dissolved,ltd,47710;98200,"62 Liverpool Road, Portsmouth, PO1 5DZ, England",no
 16375387,HEALIBAR LTD,2025-04-09,active,ltd,47789,"16375387 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 16376496,SPRING RAIN LI TRAD LIMITED,2025-04-09,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
@@ -44929,7 +44966,7 @@ SC831383,POUNCE PADEL LTD,2024-12-09,active,ltd,47640,"6 Riding Park, Edinburgh,
 16125301,VOICU MUNCITORU LIMITED,2024-12-09,dissolved,ltd,47710,"14 Lorne Road, London, E7 0LJ, England",no
 16123282,JUST ESSENTIALS HAIR & BEAUTY STORE (IPSWICH) LTD,2024-12-09,active,ltd,47750,"Unit E5 Atex Business Park, Gun Cotton Way, Stowmarket, IP14 5XE, England",no
 16123688,ALLURETRENDZ LIMITED,2024-12-09,active,ltd,47710,"18 Willow Croft, Derby, DE24 5AH, United Kingdom",no
-16123255,BODYPLUS REFORMER LIMITED,2024-12-09,active,ltd,47640,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16123255,BODYPLUS REFORMER LIMITED,2024-12-09,active,ltd,47640,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16123606,MF MONEY FIRST LIMITED,2024-12-09,active,ltd,47710,"Suite G04 1 Quality Court, Chancery Lane, London, WC2A 1HR, England",yes
 16125031,MONAJ LTD,2024-12-09,active,ltd,47750,"23a Village Street, Edwalton, Nottingham, NG12 4AB, England",no
 16124197,XIASHU BUSINESS LTD,2024-12-09,active,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
@@ -52173,6 +52210,28 @@ SC814352,BENCHMARK RED LIMITED,2024-06-23,active,ltd,46420;47710;47820;47910,"10
 15792806,OFFICIALLY SHOPS LTD,2024-06-21,dissolved,ltd,47710,"24-26 Arcadia Avenue, Fin009/Nomail, London, N3 2JU, United Kingdom",yes
 15792464,YEELIAN LIMITED,2024-06-21,dissolved,ltd,47710,"Shell Mex House, 80 Strand, London, WC2R 0RL, England",no
 15792116,EMI STUDIOS LIMITED,2024-06-21,dissolved,ltd,47710,"Flat 32 Swingfield House, Templecombe Road, London, E9 7LX, England",no
+15793304,CENTSZ LTD,2024-06-21,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15793116,BERWICK ST SOCIAL LTD,2024-06-21,dissolved,ltd,47710,"31 Emmeline Avenue, Ebbsfleet Valley, Swanscombe, DA10 1EA, England",no
+15793400,RENAISSANCE CLOTHING LIMITED,2024-06-21,active,ltd,47710,"81 Marlborough Road, Gillingham, ME7 5HB, England",no
+15791956,ALSULTANA LTD,2024-06-21,dissolved,ltd,47599,"361 Edgware Road, London, W2 1BS, United Kingdom",no
+15792396,SHORDINDU LTD,2024-06-21,active,ltd,47710;47910,"25 Plashet Grove, London, E6 1AD, England",no
+15791997,A&T SOLUTIONS LTD,2024-06-21,active,ltd,46160;46420;47710,"81 Chapel Fold, Batley, West Yorkshire, WF17 7AX, United Kingdom",no
+15791966,GIJA MONTE CARLO LTD,2024-06-21,active,ltd,14132;46420;47710;47910,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15792788,NOIR COLLECTION LIMITED,2024-06-21,active,ltd,47710,"Heather House Caradon Hill, Pensilva, Liskeard, PL14 5PJ, United Kingdom",no
+15793397,3 BAGSS LIMITED,2024-06-21,active,ltd,46160;47722;47789;47910,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15793443,JOHN PATRICK EGAN VIOLINS LIMITED,2024-06-21,active,ltd,47591,"22 Chancery Lane, London, WC2A 1LS, United Kingdom",no
+15793526,OHSOCUTEKIDS LTD,2024-06-21,active,ltd,47710,"Unit 1,Lantern Commercial Park London Road, Flamstead, St. Albans, AL3 8HG, England",no
+15792681,BY TILLY LTD,2024-06-21,active,ltd,14190;46450;47750,"4 Ham Ridings, Richmond, TW10 5HJ, England",no
+15793060,REDOAKFURNITURE LTD,2024-06-21,dissolved,ltd,47599,"15793060 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15792246,NEW FOREST CYCLING LIMITED,2024-06-21,active,ltd,47640;77210,"New Forest Cycling, The Cross, Village Centre, Burley, BH24 4AB, United Kingdom",no
+15792633,MEPKO LTD,2024-06-21,active,ltd,47710;58110,"25 Holyrood Road, Northampton, NN5 7AH, England",no
+15793518,LEROYSE LTD,2024-06-21,active,ltd,47710,"24-26 Arcadia Avenue, Fin009, London, N3 2JU, United Kingdom",yes
+15792226,AURORA WARRIOR LTD,2024-06-21,active,ltd,46160;46190;47750;47910,"61 Bridge Street, Kington, Herefordshire, HR5 3DJ, United Kingdom",yes
+15793482,ODIN SALES LTD,2024-06-21,dissolved,ltd,46900;47710,"15793482 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15793096,TREBANA LIMITED,2024-06-21,dissolved,ltd,46160;46410;46420;47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15793329,MISONG LTD,2024-06-21,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15793294,LEDDAT LTD,2024-06-21,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+NI717356,JUXUFEN TRADING LIMITED,2024-06-21,dissolved,ltd,47710;47910,"H.700 100 University Street, Belfast, BT7 1HE, Northern Ireland",no
 15789894,HYPERMNESIA LTD,2024-06-20,active,ltd,47710;74100,"26 Haweswater Avenue, Crewe, CW1 4PD, United Kingdom",no
 NI717272,MCCABREY CYCLES LTD,2024-06-20,active,ltd,47640,"70 William Street, Craigavon, County Armagh, BT66 6JB, United Kingdom",no
 15791120,VDP FASHION HOLDINGS LIMITED,2024-06-20,active,ltd,47710,"C/O Buzzacott Llp, 130 Wood Street, London, EC2V 6DL, United Kingdom",no
@@ -52202,6 +52261,21 @@ NI717295,MODE CODE CLOTHING LIMITED,2024-06-20,dissolved,ltd,47710,"91 Bishops G
 15789946,SMART TECHNOLOGY SHOP LTD,2024-06-20,dissolved,ltd,47540;47599;47910,"128 City Road, London, EC1V 2NX, United Kingdom",yes
 15790754,BLUE THISTLE AROMAS LTD,2024-06-20,dissolved,ltd,20420;32990;46450;47750,"49a Moor Lane, Clitheroe, BB7 1BE, England",no
 15791494,ECHO REVIEW LTD,2024-06-20,dissolved,ltd,47789,"52 Bremish Street, Newcastle Upon Tyne, NE1 2DD, United Kingdom",no
+15789829,PASMIR SALES LTD,2024-06-20,dissolved,ltd,47710;47750,"9 Holles St, London, W1G 0BD, United Kingdom",no
+15790590,THE CAMPER HAMPER LTD,2024-06-20,dissolved,ltd,47640,"112 Ravens Lane, Bignall End, Stoke-On-Trent, ST7 8PY, England",no
+15791526,LINJM TECHNOLOGY LIMITED,2024-06-20,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15790128,HXLAN TRADING LTD,2024-06-20,dissolved,ltd,46160;46190;47750;47910,"36 Copperfield Road, Coventry, CV2 4AQ, England",no
+15790353,VINTAGEVOYAGE LIMITED,2024-06-20,active,ltd,47710,"1166 Coventry Road, Yardley, Birmingham, B25 8DA, England",no
+15791411,PRELOVED PRAMS LTD,2024-06-20,dissolved,ltd,47789;47799,"31 Cambridge Road, Fleetwood, Lancashire, FY7 7EY, United Kingdom",no
+15790964,CRICPRO LIMITED,2024-06-20,active,ltd,47640,"410b Uppingham Road, Leicester, LE5 2DP, England",no
+15791230,THEOB LTD,2024-06-20,active,ltd,47750,"124 City  Road, London, EC1V 2NX, United Kingdom",yes
+15791556,TSUNDERE HALL LTD,2024-06-20,active,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15789737,LOVE AWAKEN LTD,2024-06-20,active,ltd,46160;46190;47750;47910,"61 Bridge Street, Kington, Herefordshire, HR5 3DJ, United Kingdom",yes
+15789935,THE CULTURAL CHRISTIAN MOVEMENT LTD,2024-06-20,dissolved,ltd,47710;47820;47910;47990,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15790976,ALL BLANKS LIMITED,2024-06-20,dissolved,ltd,47710,"607 Forest Road, London, E17 4PP, United Kingdom",no
+15790955,YOU N ME LONDON LTD,2024-06-20,dissolved,ltd,47789,"32 Minehead Road, Harrow, HA2 9DS, England",no
+15790417,LNCHAO TRADING LTD,2024-06-20,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15790601,NORTHERN GRACE LTD,2024-06-20,dissolved,ltd,47710,"40 Norwood Road, Stretford, Manchester, M32 8PW, England",no
 15789470,SUTTON ARAB SCENTS LIMITED,2024-06-19,active,ltd,47789,"321 Burnt Oak Broadway, Edgware, HA8 5AW, United Kingdom",no
 15788004,MICHAEL PEACOCK INTERIORS LTD,2024-06-19,active,ltd,47599,"18 Orwell Road, Market Drayton, TF9 3FY, England",no
 15788618,OD SOLUTIONS LTD,2024-06-19,active,ltd,31090;46470;46900;47599,"89 Fairlie, Skelmersdale, WN8 6RF, England",no
@@ -52233,6 +52307,39 @@ SC814008,ALPINE SERVICNG LTD,2024-06-19,active,ltd,47640,"Unit 4 108 Biggar Rd, 
 15789448,DALIOSA LTD,2024-06-19,dissolved,ltd,47710;47750,"19 George St, Manchester, M1 4HE, United Kingdom",no
 15789074,FIYING LI LTD,2024-06-19,dissolved,ltd,46190;47540;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
 15789277,LUXURIANT SXR LTD,2024-06-19,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15787620,HJHUA TRADING LTD,2024-06-19,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15787325,PIKACHU TRADING LTD,2024-06-19,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15788676,MAIRIMGOS LIMITED,2024-06-19,dissolved,ltd,47710,"50 Tavistock Place, London, WC1H 9RG, England",no
+15787894,BOUNCE GROUP LTD,2024-06-19,dissolved,ltd,47750,"14 Follyfield Road, Banstead, Surrey, SM7 2LA, United Kingdom",no
+15789579,A A MEHTA LTD,2024-06-19,dissolved,ltd,47710,"Flat 3 175 Cleveland Street, London, W1T 6QR, England",no
+15789083,PRO CRICKET GEAR LIMITED,2024-06-19,dissolved,ltd,47640,"7 Goodwood Road, Nottingham, NG8 2FT, England",no
+15788594,MUNDEE LTD,2024-06-19,dissolved,ltd,47710;87100,"15788594 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15789094,YUELI CULTURAL MEDIA LTD,2024-06-19,active,ltd,46420;47710;47721;47910,"Office 19635 182-184 High Street North, East Ham, London, United Kingdom, E6 2JA",no
+15788788,CAST ANGLING LTD,2024-06-19,active,ltd,47640,"12 Deans Close, Northam, Bideford, EX39 1EJ, England",no
+15789436,SMALL BEAUTY LTD,2024-06-19,active,ltd,46160;46190;47750;47910,"61 Bridge Street, Kington, Herefordshire, HR5 3DJ, United Kingdom",yes
+15788426,ONE SOLO LIMITED,2024-06-19,active,ltd,47710,"167-169 Great Portland Street, London, W1W 5PF, England",yes
+15788086,SIAM ACACIA UK LTD,2024-06-19,active,ltd,46470;47599,"1 Stanley Street, Chester, Cheshire, CH1 2LR, United Kingdom",no
+15787478,DRIIP HAIR CARE LTD,2024-06-19,active,ltd,46900;47750,"27 Old Gloucester Street, London, WC1N 3AX, England",yes
+15789513,FIFTY SCENTS LTD,2024-06-19,dissolved,ltd,47750,"15 Colley Avenue, Wolverhampton, WV10 9BL, United Kingdom",no
+15789311,ACROMA HOME LTD,2024-06-19,active,ltd,46150;46470;46650;47599,"69 Aberdeen Avenue, Cambridge, CB2 8DL, England",yes
+15788756,BLACK HAECCEITY LTD,2024-06-19,active,ltd,47710;47910,"124 City Road, London, EC1V 2NX, United Kingdom",yes
+15789265,ORIGIN PETS LIMITED,2024-06-19,active,ltd,47789,"64 Liverpool Road, Longton, Preston, PR4 5PB, England",no
+15787913,FANTASYPARADIGM LTD,2024-06-19,active,ltd,47789,"7 Orwell Road, Felixstowe, Suffolk, IP11 7HE, England",no
+15787727,"ELLIKER, DAYTON, GILBERT & ORTON LTD",2024-06-19,active,ltd,47640,"42-44 Grove Street, Swadlincote, Derbyshire, DE11 9DD, United Kingdom",no
+15789622,SUTENI STORE LTD,2024-06-19,dissolved,ltd,47722,"Flat 2 Devon House, 2 Darndale Close, London, E17 5LL, England",no
+NI717219,IOALE MSTON LTD,2024-06-19,dissolved,ltd,47599,"Office 2h, 38 Carlisle Road,, Londonderry, Northern Ireland, BT48 6JW, United Kingdom",no
+15787491,DURHAM SOFA COMPANY PAYROLL LTD,2024-06-19,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15788179,SANO SKIN LTD,2024-06-19,active,ltd,47750,"11 Holyoake Street, Prudhoe, NE42 5HW, England",no
+15789095,ABCSALES LTD,2024-06-19,dissolved,ltd,47510;47710,"15789095 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15787838,NAZSN LTD,2024-06-19,dissolved,ltd,47710,"15787838 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15787344,SXYANG ZKHE LIMITED,2024-06-19,dissolved,ltd,46160;46190;47750;47910,"15787344 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15787279,MALT COMMERCE LTD,2024-06-19,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15787853,ZWJIE ZKHE LIMITED,2024-06-19,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15787924,HARU HAIR LTD,2024-06-19,dissolved,ltd,47789,"4 Blenheim Court, Peppercorn Close, Peterborough, Cambridgeshire, PE1 2DU, United Kingdom",no
+15788018,POLAMIR LTD,2024-06-19,dissolved,ltd,47640;47750,"Lytchett House 13 Freeland Park, Wareham Road, Poole, Dorset, BH16 6FA, England",no
+15788724,BOLE&WELL LTD,2024-06-19,dissolved,ltd,32200;46431;47430;47910,"Suite 1122,15 Westfield Ave, London, E20 1GL, United Kingdom",no
+15788571,FRESHAF LTD,2024-06-19,dissolved,ltd,20420;46450;47750;47810,"21 Benbrook Way, Gawsworth, Macclesfield, SK11 9RT, England",no
+15788040,MERCIAN CYCLES DERBY LIMITED,2024-06-19,active,ltd,30920;47640,"Unit 2 Duffield Road Industrial Estate, Little Eaton, Derby, DE21 5EG, England",no
 15786991,SPORTS CAPITAL INC LIMITED,2024-06-18,active,ltd,47640;47910;96090,"83 Uxbridge Road, Stanmore, HA7 3NH, England",no
 15786701,INTERWEALTH LTD,2024-06-18,active,ltd,46150;46410;47599;74100,"Flat 28 Bowery  Apartments 28, Fountain Park Way White City Living, London, W12 7HZ, England",no
 15785196,CALM HAVEN BEAUTY LTD,2024-06-18,active,ltd,46450;47750,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
@@ -52264,6 +52371,30 @@ SC813940,LOTHIAN COMMERCIAL LTD,2024-06-18,active,ltd,47789,"109/14 Swanston Roa
 15785874,GOLF KIDS LTD,2024-06-18,dissolved,ltd,47710,"Golf Kids, 124 City Road, London, EC1V 2NX, United Kingdom",no
 15785948,WENSON 985 LIMITED,2024-06-18,dissolved,ltd,47722,"10 Hill Rise, Exeter, EX1 3NF, England",no
 15785639,UNLIMITED CASH LTD,2024-06-18,dissolved,ltd,47710;47910,"Unit A 82 James Carter Road, Mildenhall, IP28 7DE, United Kingdom",no
+15785991,AZALEAD LTD,2024-06-18,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15786473,2KWRLD UK LTD,2024-06-18,dissolved,ltd,47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15786913,UNBOUND CLOTHING LTD,2024-06-18,dissolved,ltd,47710,"7 Kenan Drive, Attleborough, NR17 2RJ, England",no
+NI717163,BSM GENERAL TRADING LIMITED,2024-06-18,dissolved,ltd,46450;46499;47750,"Office 297, 92 Castle Street, Belfast, BT1 1HE, Northern Ireland",no
+15786500,ZAHARA HEALTH LTD,2024-06-18,dissolved,ltd,47750,"6 Beech Grove, Eldwick, Bingley, BD16 3EG, United Kingdom",no
+15786008,CUCKOOZ ZC LTD,2024-06-18,active,ltd,46160;46190;47750;47910,"15786008 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15785945,WHITE AZALEAD LTD,2024-06-18,active,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15785962,WHITE FS LTD,2024-06-18,active,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15786277,MICKY’S OWN LIMITED,2024-06-18,active,ltd,47640,"Barnfield House, Farlesthorpe, Alford, LN13 9PH, England",no
+15786068,CROWN POINT POUND SAVERS LIMITED,2024-06-18,active,ltd,47421;47540;47789,"421 Beulah Hill, London, SE19 3HB, England",no
+15785213,GLUC GATOR LIMITED,2024-06-18,dissolved,ltd,47710,"Silverstream House 4th Floor, 45 Fitzroy Street, London, W1T 6EB, England",no
+15785662,LUPSENDRON LTD,2024-06-18,dissolved,ltd,47599,"15785662 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15786729,PETLOVELYSHUH LIMITED,2024-06-18,dissolved,ltd,47710,"15786729 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15786373,FUSANG SWALLIW LTD,2024-06-18,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15786141,SEABED COMMERCE LTD,2024-06-18,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15786601,15786601 LIMITED,2024-06-18,active,ltd,46499;47640;47789;47910,"7 Shackleton Place, Oldbrook, Milton Keynes, MK6 2PY, England",no
+15787034,PS CARDIFF LTD,2024-06-18,active,ltd,47750,"75 High Holborn 1st Floor, London, WC1V 6LS, England",no
+15786781,GLOBAL GROUP INC LIMITED,2024-06-18,active,ltd,33190;47430;80200;84250,"82 Wideacre Drive, Birmingham, B44 8JE, England",no
+15785243,GEARSTORM LTD,2024-06-18,active,ltd,47640;47799;47810;47890,"Henleaze House 13, Harbury Road, Bristol, BS9 4PN, England",no
+15785834,TOPS'N'BOTTOMS LIMITED,2024-06-18,dissolved,ltd,47710,"320 Bradford Road, Huddersfield, HD1 6LQ, England",no
+15785153,MAKE SAUCE GREAT AGAIN LIMITED,2024-06-18,dissolved,ltd,47710,"40a Latymer Road, London, N9 9PU, United Kingdom",no
+15786472,WGXIAN TRADING LTD,2024-06-18,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15785397,HARGIO LTD,2024-06-18,dissolved,ltd,47710,"100 Cockburn Street, Liverpool, Merseyside, L8 9TD, England",no
+15787199,RVNG RET LTD,2024-06-18,dissolved,ltd,47710,"32 Francis Street, Blackburn, BB2 4DP, England",no
 15783720,LEILA THE TAILOR LTD,2024-06-17,active,ltd,47710;74100,"865 High Road, London, N12 8PT, England",no
 15784843,LIGHT AND DARK CLOTHING LIMITED,2024-06-17,active,ltd,14190;47710;47820,"Centurion House, London Road, Staines-Upon-Thames, TW18 4AX, England",no
 15784834,NYTWEAR LTD,2024-06-17,active,ltd,47710,"111 New Union Street, Coventry, CV1 2NT, England",yes
@@ -52287,6 +52418,23 @@ SC813940,LOTHIAN COMMERCIAL LTD,2024-06-18,active,ltd,47789,"109/14 Swanston Roa
 15784393,1ST AVENUE FASHIONS LTD,2024-06-17,active,ltd,47710,"63 London Street, Reading, RG1 4PS, England",no
 15784826,CLASHWIZARD LIMITED,2024-06-17,dissolved,ltd,47710,"10 Carlingford Road, London, NW3 1RX, England",no
 15784073,FS FASHIONISTA LTD,2024-06-17,dissolved,ltd,47710,"41 Robin Way, Orpington, BR5 3AX, United Kingdom",no
+15784086,FUTURE WORLD COMMERCE LTD,2024-06-17,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15783803,KANGXU LTD,2024-06-17,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15783817,FISHEYE TRADING LTD,2024-06-17,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15783799,THIS WORLD TRADING LTD,2024-06-17,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15784788,GRAVEL CLOTHING LIMITED,2024-06-17,dissolved,ltd,47710,"Hursley Campus, Hursley Park Road, Hursley, Hampshire, SO21 2JN, United Kingdom",no
+15783909,ROUND TINGS DISTRIBUTION LTD,2024-06-17,active,ltd,47640,"Unit 7 Maritime Offices Woodland Terrace, Maesycoed, Pontypridd, CF37 1DZ, Wales",no
+15784322,POWER RIDERS LTD,2024-06-17,dissolved,ltd,47640,"1279 Rochdale Road, Manchester, M9 6FG, England",no
+15784085,STYX AND STONE LTD,2024-06-17,active,ltd,47710,"2 Fauna Close, Stanmore, HA7 4PX, United Kingdom",no
+15784058,OLIVE AND BARR LTD,2024-06-17,dissolved,ltd,47599,"8-10 South Street, Epsom, Surrey, KT18 7PF, England",no
+15783572,SLAY&PRAY LTD,2024-06-17,dissolved,ltd,46450;47750,"Bartle House, 9 Oxford Court, Manchester, M2 3WQ, England",yes
+15783557,GLACIER COMMERCE LTD,2024-06-17,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15784312,PAW&PLAY LTD.,2024-06-17,dissolved,ltd,47599;47640;47650;47750,"15784312 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15784780,PAULA STEFAN LIMITED,2024-06-17,dissolved,ltd,47721,"15784780 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15784804,TECHSALT LTD,2024-06-17,dissolved,ltd,47789,"Unit 13 Freeland Park Wareham Road, Lytchett Matravers, Poole, BH16 6FA, England",yes
+NI717095,B.O.C CLOTHING LTD,2024-06-17,dissolved,ltd,47710,"32 32 Donard Court, Bangor, BT20 3QD, Northern Ireland",no
+15783329,NURTURY LTD,2024-06-17,dissolved,ltd,14390;47710,"5 Pye Nest Avenue, Halifax, HX2 7HT, England",no
+15783698,MONICA LANGLOIS NG LTD,2024-06-17,dissolved,ltd,47710,"Flat 6, 90-92 Lysia Court Lysia Street, London, SW6 6NB, England",no
 15782367,ALHASSAN COMPANY . LIMITED,2024-06-16,dissolved,ltd,47540;47640;47750;96090,"15782367 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15782228,RUKKIE STYLES LTD,2024-06-16,active,ltd,47710,"13 Corporation Road, Gillingham, ME7 1RH, England",no
 15783024,4 LEAF GOLF LTD,2024-06-16,dissolved,ltd,47640,"Flat 24 Kings Court Mansions, 737 Fulham Road, London, SW6 5PB, England",no
@@ -52304,6 +52452,22 @@ SC813940,LOTHIAN COMMERCIAL LTD,2024-06-18,active,ltd,47789,"109/14 Swanston Roa
 15782234,EQUISAFETY INTERNATIONAL LTD,2024-06-16,dissolved,ltd,47710,"19a Equisafety International, Tarran Way West, Moreton,, Wirral, Merseyside, CH46 4TT, United Kingdom",no
 15783225,BEBRAZAVODSKAYA LIMITED,2024-06-16,dissolved,ltd,47710,"12 Date Street, London, SE17 2HQ, England",no
 15782156,OUTDOOR KITCHENS OXFORDSHIRE LIMITED,2024-06-16,dissolved,ltd,47789,"Unit 7 Arena 14 Charbridge Lane, Bicester, OX26 4SS, England",no
+15781454,MUHAMMAD IFTIKHAR LTD,2024-06-16,dissolved,ltd,47710,"15781454 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15781673,FI LAXO COMMERCE LTD,2024-06-16,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15783241,FOREVER DREAMS BRIDAL LIMITED,2024-06-16,dissolved,ltd,47710,"3 The Mews, St. Owen Street, Hereford, HR1 2JB, England",no
+15782585,THE POSITIVE AURA LTD,2024-06-16,active,ltd,47510;47750;47789;47910,"133 Creek Road, London, SE8 3BU, England",no
+15782439,BENVOLIO LONDON LTD,2024-06-16,dissolved,ltd,14131;14132;47710;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15782654,WAR WOLF TRADING LTD,2024-06-16,active,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15783211,TROLLFAM LTD,2024-06-16,active,ltd,47710;47721,"Union House, 111 New Union Street, Coventry, CV1 2NT, United Kingdom",no
+15782645,AHINTERIORSUK LTD,2024-06-16,dissolved,ltd,47599,"3 Grosvenor Road, Walton, Liverpool, Merseyside, L4 5RB, England",no
+15781745,BANGYANG LTD,2024-06-16,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15783286,FUNNPLEASURE LTD,2024-06-16,dissolved,ltd,47789;47910,"38 Farrant Road, Manchester, M12 4PF, England",no
+15782581,TOP BALANCE LIMITED,2024-06-16,dissolved,ltd,46160;47710;47820,"5 Canterbury Road, Colchester, CO2 7RU, England",no
+15781857,BEACH JUNKIE LTD,2024-06-16,dissolved,ltd,47510;47710;47750;47990,"35 Dolcoath Avenue, Camborne, TR14 8RY, England",no
+15783117,ESSCENTS UK LTD,2024-06-16,dissolved,ltd,47789,"40b Stanwell Road, Ashford, Surrey, TW15 3ER, United Kingdom",no
+15782454,ESHE NATURALS BEAUTY & WELLNESS LTD,2024-06-16,dissolved,ltd,47750,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15781564,ARELIA STUDIO LTD,2024-06-16,dissolved,ltd,47710,"82, Suite A James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom",no
+15782620,SHEDFIELD COUNTRY STORES LIMITED,2024-06-16,active,ltd,47710;47760,"Tagus House, 9 Ocean Way, Southampton, Hampshire, SO14 3TJ, United Kingdom",no
 15780019,HABIBAZZ LTD,2024-06-15,dissolved,ltd,47710;74100;95290,"95 Wennington Road, Rainham, RM13 9TH, England",no
 15780496,WHITEROSE & COUTURE LTD,2024-06-15,active,ltd,46420;47710;47910;74100,"Unit 3b Berol House, 25 Ashley Road, London, N17 9LJ, United Kingdom",no
 15780947,LISOO LTD,2024-06-15,active,ltd,47710,"30 Hull Street, Newcastle Upon Tyne, NE4 6PU, England",no
@@ -52326,22 +52490,707 @@ SC813940,LOTHIAN COMMERCIAL LTD,2024-06-18,active,ltd,47789,"109/14 Swanston Roa
 15781138,BACK SKATEBOARDS LTD,2024-06-15,dissolved,ltd,47640;47710;47910,"Back Skateboards First Floor, Swan Buildings, 20 Swan Street, Manchester, M4 5JW, United Kingdom",no
 15779673,THE HAUD LTD.,2024-06-15,active,ltd,47789,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 15781120,COMICSPLACH LIMITED,2024-06-15,dissolved,ltd,47640,"Comicsplash, 3rd Floor 86-90 Paul Street, London, EC2A 4NE, United Kingdom",no
+15780653,RANA SHAHID MEHMOOD LTD,2024-06-15,active,ltd,14110;47722;47910,"105a Streatham Vale, London, SW16 5SQ, England",no
+15779827,TIRANNO FASHION LTD,2024-06-15,active,ltd,47710;47721;47910,"7 Bolton Road, Ashton-In-Makerfield, Wigan, WN4 8AA, England",no
+15781345,CLOVER CLIMB LTD,2024-06-15,active,ltd,47710;47820;47910;47990,"23 Cromwell Road, Cheltenham, Gloucestershire, GL52 5DN, United Kingdom",no
+15780307,KWD GLASGOW LTD,2024-06-15,active,ltd,47789,"15780307 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15781288,V.V BERRY LIMITED,2024-06-15,dissolved,ltd,47710,"Unit 1 Old Greens Norton Road, Towcester, NN12 8AX, England",no
+15779825,SAESOE LTD,2024-06-15,dissolved,ltd,14190;46420;47710,"15779825 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15780583,OUR CURATED ABODE LTD,2024-06-15,active,ltd,47599,"26 Addington Street, Ramsgate, Kent, CT11 9JJ, United Kingdom",no
+15781000,"HINA TRADING CO., LIMITED",2024-06-15,active,ltd,46150;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15780130,PACEPUTT LIMITED,2024-06-15,active,ltd,47640;47990,"3 Corbett Road, Hollywood, Birmingham, B47 5LL, England",no
+15780140,GODIESFORSPORTS LTD,2024-06-15,dissolved,ltd,47640,"15780140 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15780469,BRIGHTNEST LTD,2024-06-15,active,ltd,47599;47640;47650;47789,"Suite A 82 James Carter Road, Bury St. Edmunds, Mildenhall, IP28 7DE, United Kingdom",no
+15781379,CADENT CLOTHING LIMITED,2024-06-15,dissolved,ltd,47710;47910,"40 Schubert Road, Basingstoke, RG22 4JL, England",no
+15780752,MINERAL NUTRITION GROUP LTD,2024-06-15,dissolved,ltd,46420;46460;47250;47710,"85 Great Portland Street, London, W1W 7LT, England",yes
+15780027,MR P COSMETICS LTD,2024-06-15,active,ltd,46450;47750,"33 Canalside Gardens, Southall, UB2 5TJ, England",no
+15780651,OTP CLOTHING LTD,2024-06-15,dissolved,ltd,47710,"41 Silver Street Taunton, Somerset, TA1 3DH, England",no
+15780543,ELLENVENIS LIMITED,2024-06-15,dissolved,ltd,46420;47710;47910,"71-75 Shelton Street, London, WC2H 9JQ, England",yes
+15780018,KIANE LONDON LTD,2024-06-15,dissolved,ltd,47710,"Suite 3.13, Queens Court 9 -17 Eastern Road, Romford, RM1 3NH, United Kingdom",no
 15779275,LUXELAB HOMEWARE LTD,2024-06-14,active,ltd,47789;47910;71121;74100,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15778387,MOONSHACK LIMITED,2024-06-14,active,ltd,47789;47910,"1 Aqua House, New Street, Lymington, Hants, SO41 9DA, United Kingdom",no
+15777841,STYLE N STITCH LIMITED,2024-06-14,active,ltd,47750;95290,"19 Market Street, Torquay, TQ1 3AF, England",no
+15778682,LACE & IVY LTD,2024-06-14,active,ltd,46420;47710;47990,"20 Wenlock Road, London, N1 7GU, England",yes
+15779307,VISUAL VAULT LTD,2024-06-14,active,ltd,47710;47789,"182-184 High Street North, Office Number: 4794, London, E6 2JA, England",no
+15778006,PENTE SPORTS LTD,2024-06-14,dissolved,ltd,47640,"Thunderley Hall Thaxted Road, Wimbish, Saffron Walden, CB10 2UT, England",no
+15778063,STRIKER TRADING LTD,2024-06-14,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15779149,DC BRANDS LTD,2024-06-14,active,ltd,46420;47710,"Techno Centre, Station Road, Leeds, West Yorkshire, LS18 5BJ, United Kingdom",no
+15779264,WORCS GOLF EMPORIUM LTD,2024-06-14,dissolved,ltd,47640,"2 Kingshurst Gardens, Badsey, Evesham, Worcestershire, WR11 7AR, United Kingdom",no
+15778578,ANAN66 LIMITED,2024-06-14,dissolved,ltd,47710,"15778578 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15778845,VINTAGEBOULEVARD LIMITED,2024-06-14,dissolved,ltd,47710,"11 Cohab House Shaw Street, St. Helens, WA10 1DF, England",no
+15778647,ZOESISUN LTD,2024-06-14,dissolved,ltd,47410;47421;47429;47599,"F2 The Media Centre, 7 Northumberland Street, Huddersfield, HD1 1RL, England",no
+15779034,KARAS NAILS AND BEAUTY LIMITED,2024-06-14,active,ltd,47750;47910,"58 Westcliff Parade, Westcliff-On-Sea, Essex, SS0 7QH, United Kingdom",no
+15778273,FANQIE LIMITED,2024-06-14,dissolved,ltd,47721,"17 North Road, St. Andrews, Bristol, BS6 5AB, England",no
+15779238,CYBELE TRADING LTD,2024-06-14,dissolved,ltd,47710;47721;47722,"Unit 4 Project House, Tilson Road, Manchester, M23 9GF, United Kingdom",no
+15778941,EYEWEAR SMART GLASSES LTD,2024-06-14,dissolved,ltd,47789,"111 Ffordd Nowell, Caerdydd, Caerdydd, CF23 9FB, United Kingdom",no
+15779474,COCOYA LIMITED,2024-06-14,active,ltd,47750,"17 Cotton Patch Walk, Bridgwater, TA6 6GS, England",no
+15779500,ATELIER PAW LIMITED,2024-06-14,active,ltd,47710;47820,"Flat 179 Coleherne Court Redcliffe Gardens, London, SW5 0DU, England",no
+15778556,TABULOUS COSMETICS LTD,2024-06-14,active,ltd,47750,"82a James Carter Road James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",no
+15778828,AVE YOU LIMITED,2024-06-14,dissolved,ltd,47710,"15778828 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15779575,AATV LIMITED,2024-06-14,dissolved,ltd,47710,"Apartment 26 Ladywell Point, Pilgrims Way, Salford, M50 1AU, England",no
+15777762,RAW RETRO LIMITED,2024-06-14,dissolved,ltd,47710,"13 Red Admiral Close, Costessey, Norwich, NR8 5GU, England",no
+15778267,SMALL SWALLIW LTD,2024-06-14,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15777981,SMOOSH CLOTHING LTD,2024-06-14,dissolved,ltd,47710,"Acorn House, 33 Churchfield Road, London, W3 6AY, United Kingdom",no
+15778709,TOPHALF STREETWEAR LTD,2024-06-14,dissolved,ltd,47710,"8 Mahon Court, Liverpool, L8 7SR, England",no
+15778294,UK GRACETITLE PIANO GROUP LIMITED,2024-06-14,active,ltd,32200;46491;47591,"Office 15372 Initial Business Centre, Unit 7 Wilson Business Park, Manchester, M40 8WN, England",no
+15778013,NÉDAPURE LTD,2024-06-14,dissolved,ltd,47750,"273 Old Durham Road, Gateshead, NE8 3TS, United Kingdom",no
+15778413,PUMP COVER LTD,2024-06-14,active,ltd,47710,"66 Rectory Road, Lanivet, Bodmin, PL30 5HH, England",no
+15778204,ONE BY BIKE CLUB LTD,2024-06-14,active,ltd,47710,"Apt 906, 7 Eastfields Avenue, London, SW18 1RA, United Kingdom",no
+15778495,FLYING STUFF LTD,2024-06-14,active,ltd,47640,"10 Coronation Villas, Aylesbury, HP21 7RN, England",no
+15778422,VITAMIN HUT LIMITED,2024-06-14,active,ltd,47640;47789,"65 Heaver Trading Estate Ash Road, Ash, Sevenoaks, TN15 7HJ, England",no
+15778691,THE BEAUTIFY BOX LTD,2024-06-14,dissolved,ltd,47750,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15779153,S&G SPORTS LTD,2024-06-14,active,ltd,47640;47910,"4 Kellet Way, Stoke-On-Trent, Cheshire, ST7 2ZY, United Kingdom",no
+15778722,ELEGANCE GAZE LIMITED,2024-06-14,dissolved,ltd,47710,"8 Phillip Court, Shenley Church End, Milton Keynes, MK5 6HH, England",no
+15778080,HANDIE TRADING LTD,2024-06-14,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15778508,ZOAP. LTD,2024-06-14,dissolved,ltd,47750,"41 Bridge Road, Ashton-On-Ribble, Preston, PR2 2JU, England",no
+15778195,A2Z TEXTILES FASHION LTD,2024-06-14,active,ltd,46160;46420;47710;47820,"Ivy Business Center Ivy Business Center Office 118, Crown Street Failsworth, Manchester, M35 9BG, England",no
+15779026,BELLISSIMO BUBBLES LTD,2024-06-14,dissolved,ltd,47750,"6 Clareance Centre St Georges Circus, London, SE1 4NF, United Kingdom",no
+15779338,BSPORTY GLOBAL LTD,2024-06-14,dissolved,ltd,32300;47640;93110;93199,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15777871,HONGXIAN EASEELECTRA LIMITED,2024-06-14,dissolved,ltd,46520;46900;47430;47910,"12 Blackett Street Manchester, England, M12 6AE",no
+15778198,TRUFFLE SKIN LTD,2024-06-14,dissolved,ltd,47750,"35 New Road, Witney, Oxfordshire, OX29 9TZ, United Kingdom",no
+15778144,LUMINA CINEMA LTD,2024-06-14,dissolved,ltd,47430,"1 Southgate Close, Mickleover, Derby, DE3 0QG, England",no
+15779459,SUNNY SPORTS LTD,2024-06-14,dissolved,ltd,47640,"684a High Road Leyton, London, E10 6JP, England",no
+15779220,GAMING GEEK ILFORD LTD,2024-06-14,dissolved,ltd,47789,"57d Norfolk Road, Ilford, IG3 8LH, United Kingdom",no
+15778079,VANYAA LTD,2024-06-14,dissolved,ltd,47430,"Flat E, 23-24 Milton Road, Gravesend, Kent, DA12 2RF, United Kingdom",no
 15777132,RP PURCHASING LTD,2024-06-13,active,ltd,47721;96090,"36 Lichfield Street, Walsall, WS1 1TJ, England",no
 15777686,THE ROSE & THREAD LIMITED,2024-06-13,dissolved,ltd,13300;47710;47910;74100,"29 Louis Drive East, Rayleigh, SS6 9DU, England",no
+15775718,TRAIL X PRO LIMITED,2024-06-13,active,ltd,47710,"85 Great Portland Street, First Floor, London, W1W 7LT, England",yes
+15777026,PREMIUM MIDLANDS LIMITED,2024-06-13,active,ltd,47599;47910,"18 Willow Park Drive, Wigston, LE18 1EB, England",no
+15777007,LUX SUSTAINABLE CLOTHING LTD,2024-06-13,active,ltd,47710,"1st Floor 124 Cleveland Street, London, W1T 6PG, United Kingdom",no
+15776756,ORIAL OUTDOOR LTD,2024-06-13,active,ltd,47640,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15777011,EXTREME LUXURY LIMITED,2024-06-13,dissolved,ltd,47710,"15777011 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15776291,REGAL BEDROOMS (HULL) LTD,2024-06-13,dissolved,ltd,47599,"88 Manor Road, Hull, HU5 5NS, England",no
+15777553,JEFE CONCEPTS LTD,2024-06-13,active,ltd,47710,"Apartment 103 Chalk 18 Rolling Street, Salford, M5 4RQ, England",no
+15775871,KURL BY KYLE LTD,2024-06-13,dissolved,ltd,47750,"Apartment 2910 251 Southwark Bridge Road, London, SE1 6FP, United Kingdom",no
+15776576,LAFANZO LTD,2024-06-13,active,ltd,47710,"21 Maine Road, Manchester, M14 4FS, England",no
+15776286,ZAIIZUPS LTD,2024-06-13,dissolved,ltd,47640,"15776286 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15775808,EASYSHOPEU LTD,2024-06-13,dissolved,ltd,47710,"15775808 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15776713,TREADING CLOUDS LIMITED,2024-06-13,dissolved,ltd,47721,"15776713 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15776204,TRUE AFRICAN FASHION LTD,2024-06-13,dissolved,ltd,47710;47820;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15777441,NATTROX LTD,2024-06-13,dissolved,ltd,47750,"Suite A, Nattrox Ltd, James Carter Road, Mildenhall, IP28 7DE, United Kingdom",no
+15776591,APPEXX PRODUCTIONS LIMITED,2024-06-13,dissolved,ltd,47710,"59 Manor Road, Guildford, GU2 9NQ, England",no
+15777636,SERDS GEMS LTD,2024-06-13,dissolved,ltd,47591;47910,"108-112 Queens Drive, Bedford, MK41 9BS, England",no
+15777264,VALENTINO(BARKING) LTD,2024-06-13,dissolved,ltd,47721,"Unit 42 Vicarage Field Shopping Centre, Ripple Road, Barking, IG11 8DH, England",no
+SC813530,MIRHAJ LIMITED,2024-06-13,dissolved,ltd,47710,"175/3 Great Junction Street, Edinburgh, EH6 5LQ, United Kingdom",no
+15776839,GRACE & PURPOSE LTD,2024-06-13,active,ltd,47789,"13 Battle Hill, Hexham, NE46 1BA, United Kingdom",no
+15776822,NINE TACKLE LTD,2024-06-13,active,ltd,47640;47910,"Office 4185 182-184 High Street North, East Ham, London, E6 2JA, United Kingdom",no
+15776792,FABIOLA UK LIMITED,2024-06-13,active,ltd,47710,"166 Long Road, Lawford, Manningtree, CO11 2EF, England",no
+15777277,TRACK AND FIELD SUPPLIES LTD,2024-06-13,active,ltd,32300;47640,"Hardwick House, No. 2 Agricultural Plain, Norwich, Norfolk, NR1 3FS, United Kingdom",no
+15777595,SPIN AND THREAD LIMITED,2024-06-13,active,ltd,47710,"25 St. Johns Road, Unstone, Dronfield, S18 4AH, England",no
+15777619,KK SPORTS MCR LTD,2024-06-13,active,ltd,47710,"235 Burton Road, Manchester, M20 2NA, England",no
+15777157,PS CAMBRIDGE LTD,2024-06-13,active,ltd,47750,"75 High Holborn, 1st Floor, London, WC1V 6LS, England",no
+15776995,SEBRI SHOK LIMITED,2024-06-13,dissolved,ltd,47591,"15776995 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15777126,ADEBOWALE TEM LIMITED,2024-06-13,dissolved,ltd,47722,"15777126 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15776163,SAFE GARMENTS UK LTD,2024-06-13,dissolved,ltd,46420;47710;47820,"15776163 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15776484,SAGGU SLIDE DOORS LTD,2024-06-13,active,ltd,47789,"123 Skip Lane, Walsall, WS5 3LR, England",no
+15776129,LIXUS MASSAGE CHAIRS LIMITED,2024-06-13,dissolved,ltd,47722,"3 Greenhill Court, Batley, WF17 6EP, England",no
+15776993,EUROPA HOME AND OFFICE SUPPLIES LTD,2024-06-13,dissolved,ltd,47599,"145-157 St John Street, London, EC1V 4PW, United Kingdom",no
+15776987,HLSD ENTERPRISES LTD,2024-06-13,dissolved,ltd,47710,"20 Wenlock Road, London, N1 7GU, England",yes
+15775789,PLATINUM ENTERPRISES LTD,2024-06-13,dissolved,ltd,47789,"132 Hull Road, Hessle, East Yorkshire, HU13 9NG, United Kingdom",no
+SC813589,ENTER METROPOLIS LTD,2024-06-13,dissolved,ltd,47710,"22 Spruce Avenue, Hamilton, ML3 7NQ, Scotland",no
+15775656,ANNA THE LABEL APPAREL LTD,2024-06-13,dissolved,ltd,47710,"167-169 Great Portland Street, 5thy Floor, London, W1W 5PF",no
+15777439,SILVER WEST LTD,2024-06-13,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15776258,ECO SLEEP BISHOP AUCKLAND LTD,2024-06-13,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15777606,EXPLASO LTD,2024-06-13,active,ltd,47710,"34 Court Drive, Croydon, CR0 4QA, England",no
+15776829,SONG OF BAMBOO LTD,2024-06-13,active,ltd,47710;47820,"Suit 102, Pentax House South Hill Avenue, South Harrow, Harrow, HA2 0DU",no
+15776746,THE RACERS EDGE LTD,2024-06-13,dissolved,ltd,47710,"5 Valley Park, Whitehaven, CA28 8BA, United Kingdom",no
+15776376,ECO SLEEP WASHINGTON LTD,2024-06-13,active,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15777728,AWRAH LTD,2024-06-13,active,ltd,47710,"20 Burlington Avenue, Slough, Berkshire, SL1 2LD, United Kingdom",no
+15775619,HAPPY 61 LIMITED,2024-06-13,dissolved,ltd,47591,"15775619 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15777692,INCOGNIT-LDN LTD,2024-06-13,dissolved,ltd,47710,"43 Haggard Road, Twickenham, TW1 3AL, United Kingdom",no
+15775612,ELEGANT CLOTHES HOUSE LIMITED,2024-06-13,dissolved,ltd,47710,"15775612 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15777241,E-COM HUNTERS LTD,2024-06-13,dissolved,ltd,47710;47721;47722;47990,"15777241 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15775988,MK ABAYA'S LTD,2024-06-13,active,ltd,47710,"277a Green Street, Unit-10, Damini's Mall, London, E7 8LJ, England",no
+15777477,CORIE JANE’S BOUTIQUE LTD,2024-06-13,dissolved,ltd,47710,"14 Whelley, Wigan, Greater Manchester, WN1 3PQ, United Kingdom",no
+15776606,SAGGU FITTINGS LTD,2024-06-13,active,ltd,47789,"123 Skip Lane, Walsall, WS5 3LR, England",no
+NI716976,MD SHARIF PRODUCT LTD,2024-06-13,dissolved,ltd,46420;46520;47710,"NI716976 - COMPANIES HOUSE DEFAULT ADDRESS, Belfast, BT1 9DY",no
+SC813559,WILDCHILD LABEL LTD,2024-06-13,dissolved,ltd,47710,"23 Fitzpatrick Way, Paisley, PA3 2DU, Scotland",no
+15775681,PRELUDE LONDON LTD,2024-06-13,dissolved,ltd,46900;47710;47782;47910,"15775681 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15777160,SKULLPANY HOLDING LTD,2024-06-13,dissolved,ltd,46160;46190;47710;47750,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15775594,TRADE BY JESSETT LIMITED,2024-06-13,dissolved,ltd,47710,"2 Southmere Terrace, Bradford, BD7 4EB, England",no
+15776574,EMPIRESQUE BOUTIQUE LTD,2024-06-13,dissolved,ltd,46420;47710,"41 Railway Road, Leigh, WN7 4AA, England",no
+15777567,IONELLE MARBLE INTERIORS LTD,2024-06-13,dissolved,ltd,23700;47599,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15776560,DIVINE GIFTS LTD,2024-06-13,dissolved,ltd,47750,"139 Tynemouth Road, North Shields, NE30 1ED, United Kingdom",no
+15777709,ARABAINAURA LTD,2024-06-13,dissolved,ltd,47710,"25 Cromer Road, Birmingham, B12 9QT, England",no
+15775645,ARGENTUM DORSUM LIMITED,2024-06-13,dissolved,ltd,47710,"Haslers, Old Station Road, Loughton, IG10 4PL, United Kingdom",no
+15776300,HAPPYSOLE ENTERPRISES LTD,2024-06-13,dissolved,ltd,47721,"1 Paxton Road, London, W4 2QT, England",no
+15773466,AL IMAAN INTERNATIONAL LIMITED,2024-06-12,active,ltd,47710;47910,"15 Waldeck Road, Luton, LU1 1HG, England",no
+15774703,FAIRFEX LTD,2024-06-12,active,ltd,47640,"154 Upton Park Road, London, E7 8LB, United Kingdom",no
+15774876,SASOUMIX LIMITED,2024-06-12,active,ltd,47750,"Unit 57, Containerville The Oval, London, E2 9DT, England",no
+15773276,TEXTURES AND CURLS BEAUTY SUPPLIES LTD,2024-06-12,active,ltd,47750,"54 Northgate, Canterbury, Kent, CT1 1BE, England",no
+15775137,MY CUTPRICE LTD,2024-06-12,active,ltd,47530;47599,"59-61 Radford Road, Nottingham, NG7 5DR, England",no
+15775021,WIRE AWAY SOLUTIONS LIMITED,2024-06-12,dissolved,ltd,47599,"8 Cheviots Road, Shaw, Oldham, OL2 7QS, England",no
+15773812,ECO SLEEP CROOK LTD,2024-06-12,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15774534,BISWAS LONDON LTD,2024-06-12,active,ltd,47722;47910,"98 Bailey Close, London, N11 2JW, England",no
+15775287,KAIRKZ LTD,2024-06-12,dissolved,ltd,47710,"Office 6617 321-323 High Road, Romford, Essex, RM6 6AX, United Kingdom",no
+15774801,SANTFEEFISH LIMITED,2024-06-12,dissolved,ltd,47640,"15774801 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15774424,EVERYFORSPORTS LTD,2024-06-12,dissolved,ltd,47640,"15774424 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15773109,LONGSHENG LIMITED,2024-06-12,dissolved,ltd,47640,"15773109 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15773544,ENDEAVOUR OUTDOORS LTD,2024-06-12,dissolved,ltd,14131;14132;47640,"Danescombe Farm, Danescombe, Callington, Cornwall, PL17 8DJ, United Kingdom",no
+15774642,UNCOMMON APPAREL LIMITED,2024-06-12,dissolved,ltd,47710,"109 Camden Road, London, NW1 9HZ, England",no
+15775572,MISSY LENS LTD,2024-06-12,dissolved,ltd,47789,"10 Rochdale Road Rochdale Road, Middleton, Manchester, M24 6DP, England",no
+15774163,GONLOZZO LIMITED,2024-06-12,dissolved,ltd,47710,"Flat, 126 King's Cross Road, London, WC1X 9DS, England",no
+15774004,FIDUM SACKS LTD.,2024-06-12,dissolved,ltd,47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15773751,MAGIC QUEEN FASHION LTD,2024-06-12,dissolved,ltd,46420;47710;47820;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15773585,LMA BEAUTY LTD,2024-06-12,dissolved,ltd,46420;46450;47750;47820,"124 Lime Tree Way, Chineham, Basingstoke, RG24 8DB, England",no
+15774757,PURADO LTD,2024-06-12,dissolved,ltd,47710,"20 Wenlock Road, London, N1 7GU, England",yes
+15774042,IMG HOLDING GROUP LTD,2024-06-12,dissolved,ltd,47710,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15774859,FOLD REFORMER LTD,2024-06-12,active,ltd,47640,"Studio 3 Buspace Studios, Middle Row, Conlan Street, London, W10 5AP, United Kingdom",no
+15774965,TREAM CLOTHING LTD,2024-06-12,dissolved,ltd,47710,"3 King Street, Mirfield, West Yorkshire, WF14 8AW, United Kingdom",no
+15773854,SKSUPPLEDITT LTD,2024-06-12,dissolved,ltd,47710,"6 Isham Road, London, SW16 4TJ, United Kingdom",no
+15774324,MAJAI CLOSET LTD,2024-06-12,dissolved,ltd,47710,"43 Blossom St Smiths Yard, Manchester, M4 6AJ, United Kingdom",no
+15773764,BOVWEAR LIMITED,2024-06-12,dissolved,ltd,47710,"Tall Trees, 106 Tebworth Road, Wingfield, Leighton Buzzard, Beds, LU7 9QH, United Kingdom",no
+15773205,MAISON LEMILA COUTURE LTD,2024-06-12,active,ltd,47722,"43 Boiler House 43 Boiler House, 2 Material Walk, London, UB3 1DZ, United Kingdom",no
+15773693,JOUNASMOON LTD,2024-06-12,active,ltd,47710,"Flat 13 Reynolds Court, Cobbold Road, London, E11 3NR, England",no
+15773364,MERIT BEAUTY LTD.,2024-06-12,active,ltd,46450;47750,"3rd Floor 1 Ashley Road, Altrincham, Cheshire, WA14 2DT, United Kingdom",yes
+15774477,ADELATI LTD,2024-06-12,active,ltd,47710,"88a Christchurch Road, Newport, NP19 7SJ, Wales",no
+15775209,K BARGAINS LTD,2024-06-12,active,ltd,47710;47721,"113 High Street, Erdington, Birmingham, West Midlands, B23 6SA, United Kingdom",no
+NI716900,KYZND SZNEF LTD,2024-06-12,dissolved,ltd,47599,"Office 4, 1st Floor, 12 Carlisle Road,, Londonderry, Northern Ireland, BT48 6JJ, United Kingdom",no
+15774227,DCC SOBA LTD,2024-06-12,dissolved,ltd,47710,"Flat 42 Chessington House, Union Grove, London, SW8 2RB, England",no
+15774618,XIAOYUE YOCHA LTD,2024-06-12,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15774026,TX STYLE LTD,2024-06-12,dissolved,ltd,47530;47710,"14 Heathlands Grange, Burton-On-Trent, DE15 9GZ, England",no
+15773556,OFFSH RE LTD,2024-06-12,dissolved,ltd,47710,"24 Pipit Close, Weymouth, Dorset, DT3 5RT, United Kingdom",no
+15774345,TXYAN HEQQ LTD,2024-06-12,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+NI716954,GRACEFIELD AGRICULTURAL SUPPLIES LTD,2024-06-12,active,ltd,47789,"50 Gracefield Road, Magherafelt, Co. Derry, BT45 6LD, United Kingdom",no
+15773214,MATTHEW DIXON HEAD GOLF PROFESSIONAL LIMITED,2024-06-12,active,ltd,47789,"20 Wenlock Road, London, N1 7GU, England",yes
+15773264,COSTUME LOUNGE LTD,2024-06-12,active,ltd,47710,"1 The Stables, Manor Business Park, East Drayton, Retford, DN22 0LG, United Kingdom",no
+15774616,VOGUE PORCELAIN LTD,2024-06-12,active,ltd,47789,"21 High Street, Harrow, HA1 3HT, England",no
+15775210,NAAMI LIMITED,2024-06-12,active,ltd,47750,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15774553,ACROS FURNITURE LTD,2024-06-12,active,ltd,47599,"281-285 Unit 2, Talbot Road, Manchester, M32 0YA, United Kingdom",no
+15773213,THREADSS LIMITED,2024-06-12,dissolved,ltd,47710,"19 Adam Dale, Loughborough, LE11 3HD, England",no
+15774262,UNFISHERS LIMITED,2024-06-12,dissolved,ltd,47640,"15774262 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15774195,GLOBAL SUPPLY (IP) LIMITED,2024-06-12,dissolved,ltd,47599,"65 Chesterfield Road, Portsmouth, PO3 6LY, England",no
+15774287,BEAUTYLISH UK LIMITED,2024-06-12,active,ltd,47750,"5 Churchill Place, 10th Floor, London, E14 5HU, United Kingdom",no
+15773154,TYCOON EXPRESS LIMITED,2024-06-12,dissolved,ltd,47750,"62 Melville Road, Maidstone, ME15 7UT, England",no
+15775139,CBM FURNITURE LTD,2024-06-12,dissolved,ltd,47599;49410,"161 Camberwell New Road, London, SE5 0SU, England",no
+SC813354,SIGNS FUSHION GROUP LTD,2024-06-12,dissolved,ltd,18121;18129;47789,"153 Queen Street, First Floor, Front, Glasgow, G1 3BJ, United Kingdom",no
+15774753,"YUANDONG TRADING CO., LIMITED",2024-06-12,dissolved,ltd,10860;46420;46450;47430,"15774753 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15773946,OOHSAS STUDIOS LTD,2024-06-12,dissolved,ltd,47721,"3 James Smith Court, Dartford, Kent, DA1 5XF, United Kingdom",no
+SC813385,CLEARANCECRAFT LTD,2024-06-12,dissolved,ltd,47721,"56 Gairsay Road, Aberdeen, AB15 6JT, United Kingdom",no
+15773104,AHH TRADERS LIMITED,2024-06-12,dissolved,ltd,47710,"22 Jervis Road, Bishop's Stortford, CM23 3TT, England",no
 15771912,MCGANN BOXING LTD,2024-06-11,active,ltd,47640;85510;93110;93130,"25 Waverley Avenue, Fleetwood, FY7 8BS, England",no
+15771384,GLAMOUREST LTD,2024-06-11,active,ltd,47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15771181,AIQAHS LIMITED,2024-06-11,active,ltd,47710,"103 White Abbey Road, Bradford, BD8 8DR, England",no
+15772406,HYDE LEATHERWORKS LTD,2024-06-11,dissolved,ltd,47710,"15772406 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+NI716854,NALTM AESDB LTD,2024-06-11,dissolved,ltd,47599,"Tmg1018, 16 Pump Street,, Londonderry, Northern Ireland, BT48 6JG, United Kingdom",no
+15772012,BECKONING TRADING LTD,2024-06-11,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15772951,TRUE STAGING GROUP LTD,2024-06-11,dissolved,ltd,46160;47710,"29 Middleborough Road, Coventry, CV1 4DD, England",no
+15772969,JO & YO VENTURES LTD,2024-06-11,dissolved,ltd,47722,"15 Canon Lane, Caerwent, Caldicot, NP26 4QQ, Wales",no
+15770896,SPORTSGOODS LTD,2024-06-11,dissolved,ltd,47640,"58 Henderson Gardens, Wickford, SS12 9NJ, England",no
+NI716877,NAYEEMUL MARKETING LTD,2024-06-11,dissolved,ltd,46510;47421;47710,"Unit 1787 100 University Street, Belfast, BT7 1HE",no
+15771001,BAAZ JAPAN RETAIL LTD,2024-06-11,dissolved,ltd,47710;47910,"19 Dore Road, Leicester, LE5 5HG, United Kingdom",no
+SC813256,FITHEALTHTRADING LTD,2024-06-11,dissolved,ltd,47710,"Office 760 3 Fitzroy Place, 1/1, Sauchiehall Street, Finnieston, Glasgow Central, G3 7RH, United Kingdom",no
+15772428,DEZ LONDON LTD,2024-06-11,dissolved,ltd,47710,"60 Widmore Road, Bromley, BR1 3BD, England",no
+15771140,UPPER DISTRICT LTD,2024-06-11,active,ltd,47710,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15772109,3DCOSPLAYGIFTS LTD,2024-06-11,active,ltd,47710,"6 Glastonbury Court, Bradford, BD4 8NZ, England",no
+15771039,FLOURISH HAVEN LIMITED,2024-06-11,active,ltd,46410;46420;47722;47820,"45 Foley Street, Stoke-On-Trent, ST4 3DY, England",no
+15771974,INSPIRITED SOLUTIONS LIMITED,2024-06-11,dissolved,ltd,47599,"91 Wellington Street, Luton, LU1 5AF, England",no
+15771363,GLORIA BEAUTY LTD,2024-06-11,dissolved,ltd,47750,"55 Petworth, Great Holm, Milton Keynes, MK8 9BG, England",no
+15772426,CARLTON WEAR LIMITED,2024-06-11,active,ltd,46420;47710,"29 Carnarvon Drive, Hayes, UB3 1PU, England",no
+15771976,BLOOMY TRADING LTD,2024-06-11,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15771988,GIRL TRADING LTD,2024-06-11,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15771657,HISTORY TRADING LTD,2024-06-11,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15772004,FATBABY TRADING LTD,2024-06-11,dissolved,ltd,46160;46190;47750;47910,"12 Blackett Street, Manchester, M12 6AE, England",yes
+15770804,MJL ECOM LIMITED,2024-06-11,dissolved,ltd,47789,"Langley House, Park Road, London, N2 8EY, England",no
+15772240,LZ-BOUTIQUE LIMITED,2024-06-11,dissolved,ltd,47710,"73 Heath Road, Liverpool, L19 4AB, England",no
+15771497,SOLALUNA LTD,2024-06-11,active,ltd,47710,"395-397 Woodchurch Road, Birkenhead, CH42 8PF, United Kingdom",no
+15771945,TAYDEV LTD,2024-06-11,active,ltd,47789,"4 Overhall Road, Mirfield, West Yorkshire, WF14 9LQ, United Kingdom",no
+15772436,DPRACHI RESOURCES LIMITED,2024-06-11,active,ltd,46180;47750;47910,"31 Worcester Street, Gloucester, GL1 3AJ, England",no
+15771609,FRESH FLOW ANGLING STORE LTD,2024-06-11,dissolved,ltd,47640,"94 Beech Road, Benfleet, Essex, SS7 2AG, United Kingdom",no
+15772960,MEGATEESUK LTD,2024-06-11,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15772377,LUXURY RETAIL SERVICES LTD,2024-06-11,dissolved,ltd,47599,"25 Mount Street, Merthyr Tydfil, CF47 8TN, Wales",no
+15771360,THREADS OF AGORA LTD,2024-06-11,active,ltd,47710;47910,"15b Regent House Main Street, Cockermouth, CA13 9LE, England",no
+15772871,DAISY JANE 2 LIMITED,2024-06-11,dissolved,ltd,47710;47789,"Daisy Jane George Street, Nailsworth, Stroud, GL6 0AG, England",no
+15772009,VOY-ANT STUDIOS LTD,2024-06-11,dissolved,ltd,47710,"4th Floor, Silverstream House 45 Fitzroy Street, Fitzrovia, London, W1T 6EB, England",no
+15771708,PFA TRADING LTD,2024-06-11,dissolved,ltd,46450;47750,"6 Spencers Place, Spencers Road, Crawley, RH11 7RP, England",no
+NI716853,BITEBO LTD,2024-06-11,dissolved,ltd,46150;46499;47640;47910,"Suite-9632 Moat House 54 Bloomfield Avenue, Belfast, BT5 5AD, Northern Ireland",no
+15770877,MI ANDRY LTD,2024-06-11,dissolved,ltd,46420;47750,"15770877 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15771239,MAVAKALA LTD,2024-06-11,dissolved,ltd,47510;47710;47721;47820,"Suite A 82, James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom",no
+15770851,ZIVA LAGOS UK LTD,2024-06-11,dissolved,ltd,47710,"12 Hamlet Square, London, NW2 1SR, England",no
+15770970,FOUND BJJ LTD,2024-06-11,dissolved,ltd,47640,"114b Streatham High Road, London, SW16 1BW, United Kingdom",no
+15770808,ESSENTIALS HOODIES SHOP LIMITED,2024-06-11,dissolved,ltd,47710,"17 Woodstock Gardens, Ilford, IG3 9SZ, England",no
+15770894,N B BOUTIQUE LIMITED,2024-06-11,active,ltd,47710,"Swift House, Ground Floor, Hoffmanns Way, Chelmsford, CM1 1GU, England",no
 15768735,RZSF FITNESS LIMITED,2024-06-10,active,ltd,46420;46510;47640;93130,"Unit 3 Granada Trading Estate, Oldbury, West Midlands, B69 4LH",no
 15768787,BELMOND PLAY LTD,2024-06-10,active,ltd,47789;47910;93110;93120,"5th Floor 167-169 Great Portland Street, London, W1W 5PF, England",no
+15770531,QUINTERA CLOTHING LTD,2024-06-10,active,ltd,47710,"11 Cilgant Y Meillion, Rhoose, Barry, CF62 3LH, Wales",no
+15770442,TEE FASHION & TAILORING LIMITED,2024-06-10,active,ltd,13300;47710,"Flat 16 Hammersley House, Pomeroy Street, London, SE14 5BH, England",no
+SC813141,SAOR LIMITED,2024-06-10,active,ltd,47710,"The Coach House, Ramoyle, Dunblane, FK15 0BE, Scotland",no
+15769097,LILLY'S BOUTIQUE LONDON LTD,2024-06-10,active,ltd,47710,"142 Hutton Road, Shenfield, Brentwood, Essex, CM15 8NL, United Kingdom",no
+NI716805,TITAN SPORTZ LIMITED,2024-06-10,active,ltd,47640,"16 Drumiller Road, Newry, BT34 1TF, Northern Ireland",no
+NI716797,TOOLS NI LTD,2024-06-10,active,ltd,47789,"185 Kempstone Road, Dundonald, BT16 1UF, Northern Ireland",no
+15769137,FOUZ FASHION LTD,2024-06-10,dissolved,ltd,46420;47710;47820,"401 Coventry Road, Small Heath, Birmingham, B10 0SP, England",no
+15769283,ALME VENTURES LIMITED,2024-06-10,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15770260,CLOVE BEAUTY LTD,2024-06-10,dissolved,ltd,46450;47750,"Branch House, 31 Branch Road, Batley, WF17 5SB, England",no
+15769475,THAMES RIVER TRADING GROUP LTD,2024-06-10,dissolved,ltd,46160;46420;46520;47640,"15769475 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15768774,THEDRIPSHOP LTD,2024-06-10,dissolved,ltd,47710,"C/O Ztk Tax Advisory Suite 1, Ideas House, 18 Eastwood Close, London, E18 1BY, United Kingdom",no
+15770509,FORSETTI LTD,2024-06-10,dissolved,ltd,47710,"51 Orchard Grove, Bradford, BD10 9BT, England",no
+15769844,J MARSHALL SOLUTIONS LIMITED,2024-06-10,dissolved,ltd,47789,"85 Great Portland Street, First Floor, London, W1W 7LT, United Kingdom",yes
+15770545,MOOROZA LTD,2024-06-10,dissolved,ltd,47640,"12 Henderson Gardens, Wickford, SS12 9NJ, England",no
+SC813076,UKNITED LTD,2024-06-10,active,ltd,47789,"44/10 Water Street, Edinburgh, Midlothian, EH6 6SU, Scotland",no
+15769493,ADG SUPPLIES LTD,2024-06-10,dissolved,ltd,47430;47650;47910,"21 Newent Avenue, Bristol, BS15 8AQ, England",no
+15769309,STORM'S BODY MELT LTD,2024-06-10,dissolved,ltd,47750;47890,"56 Tayifers, England, Harlow, Essex, CM19 5RE, United Kingdom",no
+15769673,OUTLAW STREETWEAR LIMITED,2024-06-10,dissolved,ltd,47710,"Flat 2 25 Monmouth Street, London, WC2H 9DD, England",no
+NI716821,KRIINCA LTD,2024-06-10,dissolved,ltd,47640,"NI716821 - COMPANIES HOUSE DEFAULT ADDRESS, Belfast, BT1 9DY",no
+15769076,DOXA BRAND LTD,2024-06-10,dissolved,ltd,47710;47721;47722,"52 Penrith Road, Thornton Heath, CR7 8PL, England",no
+15768667,KO-ZEE LTD,2024-06-10,dissolved,ltd,47710,"70 Somerset Close, Chatham, ME5 7SW, England",no
+15769921,WALKER&JONES LTD,2024-06-10,dissolved,private-limited-guarant-nsc,47710,"28 Kindersley House 28 Kindersley House, Pinchin Street, London, E1 1RR, United Kingdom",no
+15769644,JARGOGLE CLOTHING LTD,2024-06-10,dissolved,ltd,47710,"Twelve Quays House, Egerton Wharf, Wirral, CH41 1LD, United Kingdom",no
+15769569,FASTER FURNITURE LIMITED,2024-06-10,dissolved,ltd,47599,"31 31 Fir Avenue, Dewsbury, WF13 3BQ, United Kingdom",no
+15770175,PEDMORE PROPERTY LTD,2024-06-10,active,ltd,47789,"Brook House, Moss Grove, Kingswinford, West Midlands, DY6 9HS, England",no
+15768677,SLIM CURV LTD,2024-06-10,dissolved,ltd,47710,"Flat 6, 46 Corry Drive, London, SW9 8QT, United Kingdom",no
+15770079,EDAR TRADING LTD,2024-06-10,active,ltd,47750,"Albert Works, Sidney Street, Sheffield, S1 4RG, England",no
+15768830,SNUGBY LIMITED,2024-06-10,active,ltd,47710,"89 Snugby House, Church Road, Quarndon, Derbyshire, DE22 5JA, United Kingdom",no
+15768858,LONDON SILVER LINING LTD,2024-06-10,active,ltd,47710;47799;47910;47990,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15770038,DELUXEDRESSER LTD,2024-06-10,active,ltd,47710;47721;47750;47990,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15769750,LAZY TAN LTD,2024-06-10,active,ltd,47750,"Romany, Sunset Lane, West Chiltington, Sussex, RH20 2NY, United Kingdom",no
+15769977,ALLABO FASHION LTD,2024-06-10,active,ltd,47610;47710;47910,"21 Millicent Road, London, E10 7LG, England",no
+15770337,LUMICASA MEDIA TECH LTD,2024-06-10,dissolved,ltd,47599,"15770337 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15770794,OFFICIALLY PICKLED LIMITED,2024-06-10,dissolved,ltd,27400;32409;47599,"Odstone Barn Hall Lane, Odstone, Nuneaton, CV13 0QS, England",no
+15769436,LUX CREST COLLECTION LTD,2024-06-10,dissolved,ltd,46420;47710,"73 Cobden Gardens, Birmingham, B12 9TD, England",no
+15768914,TWEET CENTER LTD,2024-06-10,dissolved,ltd,47722;47820;47910,"Flat B1307 7 New Era Square, Sheffield, S2 4BF, United Kingdom",no
+15769191,ANGEL’S BOUTIQUE LND LIMITED,2024-06-10,dissolved,ltd,47710,"66a Capworth Street, London, E10 7HA, England",no
+15770334,STORM SALES LTD,2024-06-10,dissolved,ltd,47599,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15769737,GAJED ESTORE LTD,2024-06-10,dissolved,ltd,47710,"10 Thorpe Drive, Attleborough, NR17 2HS, England",no
+SC813145,DISCOUNT FURNITURE LTD,2024-06-10,dissolved,ltd,47599,"The Angel Building, 17 Govan Road, Glasgow, G51 1HS, Scotland",no
+15769917,BIRMINGHAM BIFOLDS EXPRESS LIMITED,2024-06-10,dissolved,ltd,47789,"28a Abbey Road, Smethwick, West Midlands, B67 5RD, United Kingdom",no
+15770322,NUTMEGZ LTD,2024-06-10,dissolved,ltd,47710,"30 Brunswick Street, London, E17 9NB, England",no
+15769385,NOMI'S LONDON LIMITED,2024-06-10,dissolved,ltd,47710,"191 Ilford Lane, Ilford, IG1 2RU, England",no
+15768553,999 LOTS LTD,2024-06-09,active,ltd,46470;46520;47640;95220,"72 Foley Street, Stoke On Trent, ST4 3DX, England",no
+15768538,RUGGEDNESS LTD,2024-06-09,dissolved,ltd,47710,"60 Jutsums Lane, Romford, RM7 9HJ, United Kingdom",no
 15767662,MATLOCK GHOST EMPORIUM LTD,2024-06-07,active,ltd,47789;47910;96090,"Unit 405 Via Gellia Mill Via Gellia Road, Bonsall, Matlock, DE4 2AJ, England",no
 15767988,GARBO GLOBAL LTD,2024-06-07,dissolved,ltd,47710;96090,"O M G Chartered Certified Accountants, 111a, George Lane, South Woodford, Essex, E18 1AN, United Kingdom",no
+15766359,HIM AL LTD,2024-06-07,active,ltd,47789,"35 Highfield Road, Romford, RM5 3SA, United Kingdom",no
+15768096,FALSE GODS BRAND LTD,2024-06-07,active,ltd,47710,"38 Lammas Park Road, London, W5 5JB, England",no
+15768301,QUIRKY RETAILER LTD,2024-06-07,active,ltd,47789,"135a Franciscan Road, London, SW17 8DS, England",no
+15768191,RAFAQAT'S WARDROBE LTD,2024-06-07,active,ltd,47710,"Unit 4 75 The Broadway, Southall, UB1 1LA, England",no
+15767876,DUCKY GOLF LIMITED,2024-06-07,active,ltd,47640,"144 Flat 15, 144 East Street, Epsom, Surrey, KT17 1EY, England",no
+15766678,UNDISCIPLINED LIMITED,2024-06-07,dissolved,ltd,47710,"Flat 704 Powell House 7 Bowen Drive, London, SE7 7GD, England",no
+15767605,WINDY NIGHT BEAUTY LTD,2024-06-07,active,ltd,46450;46900;47750;47910,"22 Guildford Street, Luton, LU1 2NQ, England",no
+15766919,BINOCULARS DIRECT LTD,2024-06-07,active,ltd,46510;47640;47910,"27 Church Street, Manchester, M4 1PE, England",no
+15767131,CROESOL LTD,2024-06-07,dissolved,ltd,47721,"2 St. Davids Way, Caerphilly, CF83 1EY, Wales",no
+15766835,JOSPATTIRE LTD,2024-06-07,dissolved,ltd,47710,"Champions Business Park, Arrowe Brook Rd, Birkenhe, Arrowe Brook Road, Wirral, CH49 0AB, England",no
+15767535,OUTSIDE SHOP LIMITED,2024-06-07,dissolved,ltd,47640,"80 Caernarvon Close, Mitcham, CR4 1XE, England",no
+15766960,SYMPHONY ASSET SOLUTIONS LIMITED,2024-06-07,dissolved,ltd,47591,"54 The Ridgeway, London, NW9 0UA, England",no
+15766625,FASHION APP LTD,2024-06-07,dissolved,ltd,14190;46420;47710;47910,"3 Brow Close, Orpington, BR5 4LS, England",no
+15766739,DREAM WORLD BEAUTY LTD,2024-06-07,dissolved,ltd,46450;46900;47750;47910,"95 High St, Banbury, OX16 5JE, United Kingdom",no
+SC812984,INTREPID LIFE LTD,2024-06-07,dissolved,ltd,47640,"10 Griffiths Way, Law, Carluke, ML8 5HX, Scotland",no
+15767741,LUXE CITY LIMITED,2024-06-07,active,ltd,47722,"73 Priory Court Wideford Drive, Romford, RM7 0FY, England",no
+15766752,SWAHILI SUMMERS LTD,2024-06-07,active,ltd,47710,"31 Chiefs Street, Ely, CB6 1AT, England",no
+15767653,DISCOUNT BED STORES LTD,2024-06-07,active,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+SC813017,AL - JANNAT FABRICS LIMITED,2024-06-07,active,ltd,47710,"C/O Askari & Co Limited, 162 Darnley Street, Glasgow, G41 2LL, United Kingdom",no
+15767013,AKTAR SISTERS LTD,2024-06-07,active,ltd,47710,"22 New Green Street, South Shields, NE33 5DL, United Kingdom",no
+15767930,223BRONCO LIMITED,2024-06-07,active,ltd,47710;47910,"6 Kendalls Close, High Wycombe, HP13 7NN, England",no
+15768058,JESSICA PURDIE LTD,2024-06-07,active,ltd,47710,"Unit 4 Checkpoint Court, Lincoln, LN6 3PW, England",no
+15766596,ZENITHBRIT LIMITED,2024-06-07,dissolved,ltd,46520;47789,"15766596 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+SC813008,PICCOLA LIGHTING LTD,2024-06-07,dissolved,ltd,47599,"40 Lilac Wynd, Cambuslang, Glasgow, G72 7GJ, Scotland",no
+15767867,MULLHAUS LTD,2024-06-07,dissolved,ltd,31090;47599,"Yard Studios The Yard, The Avenue, Margate, CT9 2ST, United Kingdom",no
+15767552,SAXTORMIC LIMITED,2024-06-07,dissolved,ltd,47591,"117 Essex Road, London, E10 6BS, England",no
+15767006,CREST CORE LTD,2024-06-07,dissolved,ltd,47540;47710,"15767006 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15767059,MINISYKLIST LIMITED,2024-06-07,dissolved,ltd,47640,"Flat 10 Quedgeley Court, Ebley Close, London, SE15 6BD, England",no
+15766935,SASHA ENTERPRISE LIMITED,2024-06-07,active,ltd,46900;47640;47710;47722,"Kosmos, Grangemount, Leatherhead, Surrey, KT22 7JT, United Kingdom",no
+15766843,SUSAN XIANG TRADING LTD,2024-06-07,active,ltd,46160;46190;47750;47910,"61 Bridge Street, Kington, Herefordshire, HR5 3DJ, United Kingdom",yes
+15767613,EXQUISITE DESIGNS & ACCESSORIES LIMITED,2024-06-07,dissolved,ltd,14190;47789,"93 Royston Avenue Bentley, Doncaster, South Yorkshire, DN5 9RB, United Kingdom",no
+15768454,ELITE COMMERCE INTERNATIONAL LTD,2024-06-07,dissolved,ltd,46160;46420;46520;47640,"15768454 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15767891,"KOLAROSE(UK)COSMETICS CO., LIMITED",2024-06-07,active,ltd,46450;47750,"37 Croydon Road, Beckenham, BR3 4AB, United Kingdom",yes
+15768215,SOHO COSMETICS LIMITED,2024-06-07,dissolved,ltd,46450;47750,"Tower  42 25 Old Broad Street, London, EC2N 1HN, England",no
+15767133,WARDROBEWONDERSSGB LTD,2024-06-07,dissolved,ltd,47710,"33 Maple Road, Stowmarket, IP14 4DG, England",no
+15767823,COMITTED LTD,2024-06-07,dissolved,ltd,47710,"17 Elder Close, Warton, Preston, PR4 1SX, England",no
+15767104,MAGNUM LONDON LIMITED,2024-06-07,active,ltd,46180;46190;46450;47750,"27 Old Gloucester Street, London, WC1N 3AX, United Kingdom",yes
+15767562,CHECKOUT DARTS SOUTHPORT LTD,2024-06-07,active,ltd,47640,"43 Richmond Road, Southport, Merseyside, PR8 4SB, United Kingdom",no
+15767555,ON THE HOOF SADDLERY LTD,2024-06-07,active,ltd,47640,"Woodview, Todmorden Road, Littleborough, Greater Manchester, OL15 9LZ, United Kingdom",no
+15766872,BETA BATHROOM SUPPLIES LTD,2024-06-07,active,ltd,47520;47540;47599;47990,"86 Wellington Road North, Stockport, SK4 1HT, England",no
+15768396,BRIDGEPORT ENTERPRISE LTD,2024-06-07,dissolved,ltd,46160;46420;46520;47640,"15768396 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15766912,UK CATCHON LIMITED,2024-06-07,dissolved,ltd,47640,"Unit 13, Freeland Park, Wareham Road, Poole, Dorset, BH16 6FA, United Kingdom",no
+15767084,PROCESS LIFESTYLE LIMITED,2024-06-07,dissolved,ltd,47710,"111 High Street, Gosforth, NE3 1HA, United Kingdom",no
+15768237,NORU1 LTD,2024-06-07,dissolved,ltd,47430;47710;47721;47990,"Lytchett House 13 Freeland Park,, Wareham Road, Poole, Dorset, BH16 6FA, England",no
+15766959,ECO SLEEP JARROW LTD,2024-06-07,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15766695,SIMPLE LIFE BEAUTY LTD,2024-06-07,dissolved,ltd,46450;46900;47750;47910,"38 Market Place, Beverley, HU17 9AG, United Kingdom",no
+15767704,RIVERSIDE FURNITURE & HOMEWARE LTD,2024-06-07,dissolved,ltd,47599,"10a Water Street, Rochdale, OL16 1TL, England",no
+15767671,ZSHL YOCHA LTD,2024-06-07,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15768416,NIARA LTD,2024-06-07,dissolved,ltd,47710,"Flat 15, Crouch Hall Court, Sparsholt Road, London, N19 4EP, United Kingdom",no
+15768449,EMINENCE LDN LTD,2024-06-07,dissolved,ltd,47710,"69 Kimberley Road, Brighton, BN2 4EN, England",no
+15767392,SCRATCH ACOUSTIC LTD,2024-06-07,dissolved,ltd,47430;47591;47630,"3 Harwell Close, Abingdon, OX14 2AR, England",no
 15764449,NOVA CYCLE CLUB LTD,2024-06-06,dissolved,ltd,47640;71121;73200;96090,"Flat G001 Gilbert Scott Building, Scott Avenue, London, SW15 3SG, England",no
+15765182,BMD CYCLE REPAIRS LTD,2024-06-06,active,ltd,33170;47640;77210,"1623 Warwick Road Knowle, Solihull, West Midlands, B93 9LF, United Kingdom",no
+15766115,NIOBE SALON & SPA LTD,2024-06-06,active,ltd,47750,"6 Greenwich Quay, 2nd Floor, Clarence Road, London, SE8 3EY, United Kingdom",no
+15765912,OKARLA LIMITED,2024-06-06,active,ltd,47710,"9 Chase Close, Coleshill, Amersham, HP7 0LX, England",no
+15764681,MARBLE WISSE LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764681 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764557,MORNING DAWN TRADING GROUP LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764557 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764551,GRAND SUN LIMITED,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764551 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15766239,RAMPANT SAUSAGE LIMITED,2024-06-06,dissolved,ltd,47510;47710;47820,"141b Cotmanhay Road, Ilkeston, DE7 8NZ, England",no
+15764579,AURAE CLUB LTD,2024-06-06,dissolved,ltd,14190;46420;47710;47910,"Suite A 82 James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",yes
+15764440,GLORY BUSINESS INTL LIMITED,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764440 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15765270,BRITAIN WISE LIMITED,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15765270 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764594,LONDON MIST TRADING GROUP LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764594 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15765001,BEAUTY BOUTIQUEBB LTD,2024-06-06,dissolved,ltd,47750,"Unit 142534, Unit 142534, Poole, BH15 9HL, England",no
+15765811,JIMAX LTD,2024-06-06,dissolved,ltd,47750,"250 St. Helens Road, Bolton, Greater Manchester, BL3 3PZ, United Kingdom",no
+15765977,ANIMAL PACK LTD,2024-06-06,dissolved,ltd,47710,"81a Crewe Road, Haslington, Crewe, CW1 5QX, England",no
+SC812807,DUSTVIBES LIMITED,2024-06-06,dissolved,ltd,46431;47710,"60 Mungo Park, Glasgow, South Lanarkshire, G75 0AJ, United Kingdom",no
+15765690,DAPA FURNITURE OUTLET LTD,2024-06-06,dissolved,ltd,47599,"60 Hinckley Road, Leicester, LE3 0RB, England",no
+15764298,RKONNECTED LTD,2024-06-06,dissolved,ltd,47789,"4 Aldermoor Close, Manchester, Greater Manchester, M11 1JQ, United Kingdom",no
+15765037,ZULUX LTD,2024-06-06,dissolved,ltd,47710,"24-26 Arcadia Avenue, Fin009/Nomail, London, N3 2JU, United Kingdom",yes
+15765979,ZHAIYAN ZKHE LIMITED,2024-06-06,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15765456,NO CAP CLOTHING LTD,2024-06-06,dissolved,ltd,47710;47910,"Brimstage Hall, Brimstage Road, Wirral, CH63 6JA, United Kingdom",no
+15765188,JOURNEY TO JENNAH LTD,2024-06-06,dissolved,ltd,47710,"First Floor, 257 Belgrave Gate, Leicester, LE1 3HU, England",no
+15765598,HALF IT LIMITED,2024-06-06,dissolved,ltd,47640;47650;47710,"44 Sutton Lane, Banstead, Surrey, SM7 3RB, England",no
+15764308,GYM & LAKE LTD,2024-06-06,active,ltd,47710,"7 The Barge Arm, The Docks, Gloucester, Gloucestershire, GL1 2DN, England",no
+15766218,CENDRILLON SHOES LIMITED,2024-06-06,dissolved,ltd,47721;47722,"289-293 High Street, Hounslow, Hounslow, TW3 1EF, United Kingdom",no
+15764554,VICTOR INVEST LIMITED,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764554 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764583,MAXO LONDON LTD,2024-06-06,dissolved,ltd,14190;46420;47710;47820,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15765193,IVW LIMITED,2024-06-06,active,ltd,47260;47789,"174a Dean Road, South Shields, NE33 4AQ, United Kingdom",no
+15765985,CANUSA UK LTD,2024-06-06,active,ltd,47750,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15765624,PS MANCHESTER ARNDALE LTD,2024-06-06,active,ltd,47750,"75 High Holborn, 1st Floor, London, WC1V 6LS, England",no
+15764614,BRIDGE ORER LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764614 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764836,DAISY & MAX LTD,2024-06-06,dissolved,ltd,47710,"80 Stokes Croft, Bristol, BS1 3QY, England",no
+15764359,FUÉGO LIMITED,2024-06-06,dissolved,ltd,47710,"77 Mount Street, Walsall, WS1 3PL, England",no
+15764952,SHOPNECESSITIES LTD,2024-06-06,dissolved,ltd,47640,"26 Nautilus Drive, Portsmouth, Hampshire, PO6 4FF, United Kingdom",no
+15764253,RENESSENCE LTD,2024-06-06,dissolved,ltd,47750,"71-75 Shelton Street, London, WC2H 9JQ, England",yes
+15764778,YXLING ZKEE LTD,2024-06-06,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15766226,PHASEONE PROPERTY LTD,2024-06-06,dissolved,ltd,47789,"Flat 13 Iveagh House, Loughborough Road, London, SW9 7SE, England",no
+15764421,MYJOYTOYS - END THE STIGMA LTD,2024-06-06,dissolved,ltd,47710,"4 Gildercliffe, Scarborough, North Yorkshire, YO12 6NT, England",no
+15764392,CHYDI LTD,2024-06-06,dissolved,ltd,46160;47710;47721;47722,"24-26, Arcadia Avenue Fin009/Nomail, London, N3 2JU, United Kingdom",yes
+15765854,DM COSMETIC LIMITED,2024-06-06,dissolved,ltd,47750,"155 Normanton Road, Derby, Derbyshire, DE23 6UR, United Kingdom",no
+15764376,NICE CHEN LIMITED,2024-06-06,dissolved,ltd,46900;47750,"69 Aberdeen Avenue, Cambridge, CB2 8DL, England",yes
+15764507,SPIRIT FOR SPORT LTD,2024-06-06,dissolved,ltd,46420;46499;47640;47910,"49 Broadley Terrace, London, NW1 6LG, England",no
+15764439,THE LITTLE GREEN DOOR LTD,2024-06-06,active,ltd,46150;47599,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15765438,MGIRL COSMETIC LTD,2024-06-06,dissolved,ltd,46450;47750,"Adamson House, Wilmslow Road, Manchester, M20 2YY, England",yes
+15765306,ECO SLEEP TYNE & WEAR LTD,2024-06-06,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LP, United Kingdom",no
+15765288,ESSNCE CLOTHING LIMITED,2024-06-06,dissolved,ltd,47710,"79 Shiphay Lane Shiphay Lane, Torquay, TQ2 7DA, England",no
+15765091,REVINT LIMITED,2024-06-06,active,ltd,46420;47710;47820,"30 South Primrose Hill, Chelmsford, CM1 2RG, England",no
+15765244,ECO SLEEP NORTH EAST LTD,2024-06-06,active,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15765627,HANS CLOTHING LTD,2024-06-06,active,ltd,47710,"242 Marton Road, Middlesbrough, Cleveland, TS4 2EZ, United Kingdom",no
+15765949,H&F DECORATION LTD,2024-06-06,active,ltd,47789,"29 High Street North, London, E6 1HS, England",no
+15764710,DYNAMIC IMPEX LIMITED,2024-06-06,dissolved,ltd,47710,"27 Delamere Drive, Walsall, WS5 4TB, England",no
+15764700,PREMIUM MERCHANDISE TRADING LTD,2024-06-06,dissolved,ltd,47789,"Baltimore House, Baltic Business Quarters, Gateshead, NE8 3DF, England",no
+15764526,BRITON IDEA INVESTMENTS LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764526 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764485,MANCHESTER QURS LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764485 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15765859,LITTLETAY LTD,2024-06-06,dissolved,ltd,47710;47721;47750;47910,"75 Ashworth Road, Lytham St. Annes, Lancashire, FY8 2FU, United Kingdom",no
+15764541,OFFBACK LTD,2024-06-06,active,ltd,47710;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15764540,TOON ECOM LTD,2024-06-06,dissolved,ltd,47540;47599;47640;47789,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15764938,WYDER TRADING LTD,2024-06-06,active,ltd,46160;46190;47750;47910,"61 Bridge Street, Kington, Herefordshire, HR5 3DJ, United Kingdom",yes
+15764685,THE SERENITY BOUTIQUE LTD,2024-06-06,dissolved,ltd,46440;47710;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15766270,MONTANA DESIGN STUDIO LTD,2024-06-06,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15765191,YTAO TRADING LTD,2024-06-06,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15766291,WAIHANG LTD,2024-06-06,dissolved,ltd,46160;47710,"Flat 1004 Flat 1004,  Serapis House, 28 Goodluck Hope Walk, London, E14 0XN, United Kingdom",no
+15765128,HOME LUXURY FURNITURE LTD,2024-06-06,dissolved,ltd,47599,"101 Market Street, Farnworth, Bolton, BL4 7NS, England",no
+15765370,KEZ COSMETICS LTD,2024-06-06,dissolved,ltd,47750,"4 Levett Drive, Rotherham, South Yorkshire, S66 9FF, United Kingdom",no
+15766333,BOMAL LIMITED,2024-06-06,dissolved,private-limited-guarant-nsc,47710,"89 Wells House Road, Flat 2, London, NW10 6ED, United Kingdom",no
+15765363,CROWN OF GOLD LTD,2024-06-06,dissolved,ltd,47750,"Number Three Siskin Drive, Middlemarch Business Park, Coventry, West Midlands, CV3 4FJ, England",no
+15765502,WINFIELD ENTERPRISE LIMITED,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15765502 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764732,HOTWINDFLY ENTERPRISE LTD,2024-06-06,dissolved,ltd,46160;46420;46520;47640,"15764732 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15762711,VIBELUX LIMITED,2024-06-05,dissolved,ltd,46520;47540;47640;93130,"Office 6575 321-323 High Road, Chadwell Heath, Essex, RM6 6AX, United Kingdom",no
+15761964,DOXFX LTD,2024-06-05,active,ltd,47430,"Wentworth House 1 West Square, London Road, Maldon, CM9 6HD, England",no
+15763947,QUIET BEAUTY LTD,2024-06-05,active,ltd,47750,"82a James Carter Road, Mildenhall, IP28 7DE, United Kingdom",yes
+NI716645,ABCREATIVELABS LTD,2024-06-05,active,ltd,47610;47710,"25 Ballygowan Road, Belfast, BT5 7LJ, Northern Ireland",no
+SC812677,ECOCRAFT KITCHENWARE LTD,2024-06-05,dissolved,ltd,47520;47599,"Eh165te 15 Balderston Gardens, House, Edinburgh, None (International), EH16 5TE, United Kingdom",no
+15762956,VAPOURS ARE US LTD,2024-06-05,liquidation,ltd,47789,"C/O Horsfields, Belgrave Place, 8 Manchester Road, Bury, Greater Manchester, BL9 0ED",no
+15761667,3 MODE LTD,2024-06-05,active,ltd,47710;47721,"63 Long Acre, London, WC2E 9JN, England",no
+15761727,DIVERSE HAUL LIMITED,2024-06-05,dissolved,ltd,47789,"91 Kings Drive, Stoke Gifford, Bristol, BS34 8RQ, England",no
+15763843,PETS AND PAWS LIMITED,2024-06-05,active,ltd,47789;47910,"86 Station Road Ashington, Station Road, Ashington, NE63 8RN, England",no
+15762843,CXBIN ABDT LTD,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"15762843 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15764110,NAMELESSUK LTD,2024-06-05,dissolved,ltd,47710,"20 Cottam Grove, Mansfield, NG19 6PT, England",no
+15761714,COCOMANTA LTD,2024-06-05,dissolved,ltd,47710,"7 Bell Yard, London, WC2A 2JR, England",yes
+15761905,JXUEBIN TRADING LIMITED,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"15761905 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15763929,ZEHCHAN LIMITED,2024-06-05,dissolved,ltd,47710,"22 High Holborn, London, WC1V 6BN, England",no
+15762430,HAWAIIANSHIRT LTD,2024-06-05,dissolved,ltd,46420;47640;47710,"24-26, Arcadia Avenue Fin009/15299, London, N3 2JU, United Kingdom",no
+15762555,GHYU HEQQ LTD,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15761939,LAKERUS LTD,2024-06-05,dissolved,ltd,47789,"20 Wenlock Road, London, N1 7GU, England",yes
+15763059,RIHLA LTD,2024-06-05,dissolved,ltd,47510;47710,"58 Oxford Road, Moseley, Birmingham, B13 9ES, England",no
+15761814,SIXTH TRADING LTD,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15763129,PRETTYPACKED LTD,2024-06-05,dissolved,ltd,47750,"180 Valley Road, London, SW16 2XR, United Kingdom",no
+15763152,MIP TRADING 1975 LTD,2024-06-05,administration,ltd,47721,"6 Festival Building, Ashley Lane, Saltaire, BD17 7DQ",no
+15762981,MARQUIS DE MAYFAIR LTD,2024-06-05,dissolved,ltd,47650;47710;47722,"7 Moxon House, Moxon Street, Marylebone, W1U 4EY, United Kingdom",no
+15762002,ECO SLEEP BEDS LTD,2024-06-05,active,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LN, United Kingdom",no
+15763808,MERCE INN LTD,2024-06-05,active,ltd,47640;47722;47990;95110,"34 Peel Court, Slough, SL1 4YA, England",no
+15763956,DAI7Y LTD,2024-06-05,active,ltd,47722,"53b Wharf Road, London, N1 7RN, England",no
+15761833,ROCKSIGNAL LIMITED,2024-06-05,dissolved,ltd,47430,"15761833 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15763397,NEED MONEY APPAREL LTD,2024-06-05,dissolved,ltd,46160;46420;47710;47910,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15762241,VAPE SUMMIT LTD,2024-06-05,active,ltd,47789,"24 High Street, Broadstairs, CT10 1LH, England",no
+15763846,LOPAEL LIMITED,2024-06-05,dissolved,ltd,47710,"139 King's Cross Road, London, WC1X 9BJ, England",no
+15762593,SIMITH SHOK LIMITED,2024-06-05,dissolved,ltd,47722,"Flat 32 Priory Grove School, 10 Priory Grove, London, SW8 2PH, England",no
+15762208,CSFENG TKHE LTD,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15762964,CLEAR CAST RECORDS LIMITED,2024-06-05,dissolved,ltd,46431;47430,"41b High Street, Normanby, Middlesbrough, TS6 0LD, United Kingdom",no
+15762165,CREME CLOTHING LTD,2024-06-05,dissolved,ltd,47710,"20 Wenlock Road, London, N1 7GU, England",yes
+15762154,CROWN UK TRADING LTD,2024-06-05,dissolved,ltd,46160;46420;46520;47640,"15762154 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15762600,15762600 LIMITED,2024-06-05,dissolved,ltd,46900;47750,"69 Aberdeen Avenue, Cambridge, CB2 8DL, England",yes
+15763083,TITAN UP LTD,2024-06-05,dissolved,ltd,47640,"22 Waterfall Gardens Waterfall Gardens, Clitheroe, BB7 2SE, England",no
+15761852,JAMILA LTD,2024-06-05,dissolved,ltd,47750;47910,"11 San Luis Drive, Chafford Hundred, Essex, RM16 6LP, United Kingdom",no
+15762443,DEXAMENI LTD,2024-06-05,dissolved,ltd,47710,"1-3 Charter Sq Charter Square, Sheffield, S1 4HS, England",no
+15762924,THECOSYCLUB LTD.,2024-06-05,dissolved,ltd,47710,"7 7 Eskdale Avenue, Halifax, West Yorkshre, HX3 7NH, United Kingdom",no
+15762508,AL MUHEET AL HADI LIMITED,2024-06-05,dissolved,ltd,14190;47710;47820,"115 London Road, Morden, SM4 5HP",no
+15763862,MAHOGANY BLACK LTD,2024-06-05,dissolved,ltd,47710,"82 Hainault Road, London, E11 1EH, England",no
+15762419,LUNES CLOTHING LTD,2024-06-05,active,ltd,47710,"603 Thimble Court Bow Common Lane, London, E3 4SD, England",no
+15761736,HOLME VALLEY COSMETICS LIMITED,2024-06-05,active,ltd,47750,"Dipford House, Queens Square Huddersfield Road, Honley, Holmfirth, West Yorkshire, HD9 6QZ, England",no
+15761796,DEAR JONES LIMITED,2024-06-05,active,ltd,14142;47710;47750;47910,"Unit 82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",yes
+15764022,CAPE LONDON LIMITED,2024-06-05,active,ltd,47710,"94 Whippendell Road, Watford, WD18 7NE, England",no
+15764063,ELECTRA SCORPIO LINGERIE LTD,2024-06-05,active,ltd,14142;47710,"117 Ebury Street, London, SW1W 9QU, England",no
+15762837,EPOCHA SEASON LTD,2024-06-05,active,ltd,47710,"6 Collins Road, Preston, Lancashire, PR5 6GT, United Kingdom",no
+15764048,NOVO FURNITURE LTD,2024-06-05,active,ltd,47599,"346-348 Walworth Road, London, SE17 2NA, England",no
+NI716656,DAVY FOSTER EYEWEAR LTD,2024-06-05,active,ltd,47789,"153 Kingsway, Dunmurry, Belfast, BT17 9RY, Northern Ireland",no
+15763283,EKA BY GLOWLUXURY LIMITED,2024-06-05,active,ltd,46420;47710,"35 High Street, Newcastle Under Lyme, ST5 1QZ, England",no
+15762426,DEUS FIGHT WEAR LTD,2024-06-05,active,ltd,47710,"16 Cambridge Road, Sunderland, SR3 2DQ, England",no
+15762476,PSYCHIC SCENTS LIMITED,2024-06-05,dissolved,ltd,47750,"Durban House Old Lady Lane, Blunsdon, Swindon, SN26 8DN, England",no
+15763589,"PAST, PRESENT & CRYSTALS LTD",2024-06-05,dissolved,ltd,47789,"15763589 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15762328,LUXURY WOOD STUDIO PRO LTD,2024-06-05,dissolved,ltd,47789;47990,"15762328 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15762507,UK KARAMAY LTD,2024-06-05,dissolved,ltd,46170;46190;47540;47640,"531a Holloway Road, London, N7 0RN, United Kingdom",no
+15762502,UK SHAYBAK LTD,2024-06-05,dissolved,ltd,46170;46190;47540;47640,"531a Holloway Road, London, N7 0RN, United Kingdom",no
+15762621,MATYR OFFICIAL LTD,2024-06-05,dissolved,ltd,47710,"28 Napier Close, Crowthorne, RG45 7EN, United Kingdom",no
+15762232,KHANANI'S LIMITED,2024-06-05,active,ltd,47710,"Allied House, 29-39 London Road, Twickenham, TW1 3SZ, England",no
+15762495,ILIRE LIMITED,2024-06-05,dissolved,ltd,47710,"Constable House Flat 22, Ayley Croft, Enfield, EN1 1XX, England",no
+15762558,VALE TUTTO LTD,2024-06-05,dissolved,ltd,47710,"85 Whiteknights Road, Reading, Berkshire, RG6 7BB, United Kingdom",no
+15763163,RI€H MIND LIMITED,2024-06-05,dissolved,ltd,47710,"4 Norwood Grove, Birmingham, B19 1DE, England",no
+15764074,SEVEN ARRTS LTD,2024-06-05,dissolved,ltd,47710,"78 Abbeydale Road, Manchester, M40 0AJ, England",no
+15762606,WELL BEING ESSENCES LTD,2024-06-05,dissolved,ltd,47789,"3 Stoneyhurst Drive, Langport, Somerset, TA10 0JH, United Kingdom",no
+15763299,RYJ IXKZ LTD,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15762645,YANGTAO TRADING LTD,2024-06-05,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15764180,LUKE SALES LTD,2024-06-05,dissolved,ltd,47750,"9 Knole Avenue, Stockport, Cheshire, SK12 1XN, United Kingdom",no
+15762617,EASEHAVEN LTD,2024-06-05,dissolved,ltd,47789,"15 Shelley Place, Tilbury, Essex, RM18 8HP, United Kingdom",no
+15761763,IZZIE ABBY LTD,2024-06-05,dissolved,ltd,47710,"Unit F Winston Business Park, Churchill Way, Sheffield, S35 2PS, United Kingdom",no
+15762610,MASS TOYIN LTD,2024-06-05,dissolved,ltd,47789,"15762610 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15760932,EVARA COLLECTION LTD,2024-06-04,active,ltd,47710;47820;47910,"20 Ranelagh Road, Southall, Middlesex, UB1 1DQ, United Kingdom",no
+15759810,TRU BOUTIQUE LIMITED,2024-06-04,active,ltd,47710,"20 Limesway, Maltby, Rotherham, S66 8JF, England",no
+15760427,PADDLE AWAY LTD,2024-06-04,dissolved,ltd,47640,"3rd Floor, 86-90 Paul Street, London, EC2A 4NE, England",yes
+15759511,ZENVI LTD,2024-06-04,active,ltd,47710;47910,"Unit 2, 528-532 Stratford Road, Sparkhill, Birmingham, B11 4AJ, England",no
+15759437,ECO SLEEP QUAYS LTD,2024-06-04,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LP, United Kingdom",no
+15759354,REGAL HARBOR TRADING LTD,2024-06-04,dissolved,ltd,46160;46420;46520;47640,"15759354 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15759169,BRIDGEVALLEY TECH LTD,2024-06-04,dissolved,ltd,46160;46420;46520;47640,"15759169 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15761360,PRML LTD,2024-06-04,dissolved,ltd,47710,"65 Glen Avenue, Worsley, Manchester, M28 2RP, England",no
+15761458,BEAU LEATHERS LTD,2024-06-04,dissolved,ltd,47721;47722,"Flat 51, Ardleigh Court, Hutton Road, Brentwood, Essex, CM15 8NA, United Kingdom",no
+15759326,DAPA FURNITURE LTD,2024-06-04,dissolved,ltd,47599,"Ats, Honey Pot Lane, South Kesteven, NG33 5LY, United Kingdom",no
+15761054,DEMURE UNDERWEAR LTD,2024-06-04,dissolved,ltd,47710,"48 Caistor Lane, Caistor St. Edmund, Norwich, NR14 8RB, England",no
+15760475,LONDON SHAMPOO LTD,2024-06-04,active,ltd,47750,"Flat 119 30 Barking Road, London, E16 1GR, England",no
+15760415,OROT LEATHER LIMITED,2024-06-04,dissolved,ltd,47722,"129 Station Road, London, NW4 4NJ, England",no
+15760936,LIVINGWILD29617 LIMITED,2024-06-04,dissolved,ltd,47710,"124-128 City Road, London, EC1V 2NX, England",yes
+15759827,RUGG & AERO LTD,2024-06-04,dissolved,ltd,47750,"Flat 20 Atlantic House, 14 Waterson Street, London, E2 8HH, England",no
+15760606,WHAT THE FOGG LTD,2024-06-04,active,ltd,47710,"Suite 6913a 60 Tottenham Court Road, Fitzrovia, London, W1T 2EW, England",no
+15759294,MARBLE TRADE LTD,2024-06-04,dissolved,ltd,46160;46420;46520;47640,"15759294 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15759113,IDREAMSHIRT LTD,2024-06-04,dissolved,ltd,47710,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+NI716592,BLACK POINT PERFUMES LTD,2024-06-04,dissolved,ltd,47750,"3 Bridge Street, Lisburn, BT28 1AE, Northern Ireland",no
+15761540,MERLE CLOTHING LTD,2024-06-04,dissolved,ltd,47710,"5 Camrose Court, Scunthorpe, Lincolnshire, DN17 2FA, United Kingdom",no
+15760989,GYMSHOP LTD,2024-06-04,dissolved,ltd,47640;47710,"Stall 28 Market Hall, The Concourse, Skelmersdale, WN8 6LJ, England",no
+15759934,STRANGR LTD,2024-06-04,active,ltd,47710;47910,"26 Wardley Avenue, Manchester, Greater Manchester, M28 0HP, United Kingdom",no
+15761225,DOSED BY DOCTORS LIMITED,2024-06-04,active,ltd,46450;47750,"898 - 902 Wimborne Road, Moordown, Bournemouth, Dorset, BH9 2DW, United Kingdom",no
+15760482,CONVERT PICKLEBALL LTD,2024-06-04,active,ltd,47640,"21 Ridley Road, Bournemouth, BH9 1LD, England",no
+15761147,PARKER CLOTHING LIMITED,2024-06-04,active,ltd,47710,"Unit 22d Oakwood Trade Park, West Chirton North Industrial Estate, North Shields, Tyne And Wear, NE29 8SF, England",no
+15759339,TREKTECH ADVENTURES LTD,2024-06-04,active,ltd,47640;47910,"167-169 Great Portland Street, 5th Floor, London, W1W 5PF, England",yes
+15761182,SMART OUTLET 4 YOU LTD,2024-06-04,dissolved,ltd,47789;47910,"Unit: 18 Bizspace, Planetary Road, Willenhall, West Midlands, WV13 3SW, England",no
+15760587,BELVARA LTD,2024-06-04,active,ltd,14190;47599;47710;47910,"4, South Platform, Gate Ways, Stevenage, SG1 3FG, England",no
+15760553,TINGFEILE LIMITED,2024-06-04,dissolved,ltd,47599;47910,"15760553 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15759020,ELHOSARY LTD,2024-06-04,dissolved,ltd,47750,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15760802,JJDR APPAREL LIMITED,2024-06-04,dissolved,ltd,47710,"30 Thornhill Road, Surbiton, KT6 7TL, England",no
+15761143,MEETISHA UK LTD,2024-06-04,dissolved,ltd,47789,"18 Harrowdene Road, Wembley, HA0 2JB, England",no
+15761242,BEACHBAY SWIMWEAR LTD,2024-06-04,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15759461,SERENITY CLOTHING LIMITED,2024-06-04,dissolved,ltd,46420;47710,"20 Parkfield Court Morley, Morley Leeds, LS27 0NR, United Kingdom",no
+15759078,ECO SLEEP NORTH SHIELDS LTD,2024-06-04,dissolved,ltd,47599,"34 Frederick Street, Sunderland, SR1 1LP, United Kingdom",no
+15760414,SAINTABLETT LTD,2024-06-04,active,ltd,47710,"Suite 6, The Workshop, Wharf Road, Eastbourne, East Sussex, BN21 3FG, England",no
+15759544,GOSFORTH BEDS LTD,2024-06-04,active,ltd,47599,"34 Wansbeck Road South, Newcastle Upon Tyne, NE3 3HQ, England",no
+15761513,RCO 003 LIMITED,2024-06-04,active,ltd,47721,"13 The Hornet, Chichester, West Sussex, PO19 7JL, United Kingdom",no
+15759759,SCENTISH YORK LTD,2024-06-04,dissolved,ltd,47750,"C/O Gibsons Accountants Ltd, 226 Oldham Road, Rochdale, Lancashire, OL11 2ER, England",no
+15760736,THE COSTUME CABINET LTD,2024-06-04,active,ltd,47710,"1a Chapel Lane, Leeds, West Yorkshire, LS25 1AG, United Kingdom",no
+15760433,GRZLYWRLD LTD,2024-06-04,dissolved,ltd,47710,"46 Dressington Avenue, London, SE4 1JG, England",no
+15760562,BBSTYLEHOUSE LTD,2024-06-04,active,ltd,47710,"89 Queen Street, Morley, Leeds, LS27 8DX, England",no
+15760977,ROSE AND SAMITE BRIDAL BOUTIQUE LTD,2024-06-04,active,ltd,47710,"158 Station Road, Harrow, HA1 2RH, England",no
+15759982,BEAUTY EMPIRE LDN LTD,2024-06-04,active,ltd,47750,"17-19 Southmall Edmonton Green Shopping Centre, Edmonton, N9 0TE, England",no
+15759642,BEACH2BAR LONDON LTD,2024-06-04,active,ltd,47710,"4th Floor 4 Tabernacle Street, London, EC2A 4LU, United Kingdom",yes
+15759079,QUICK TURBO MART LTD,2024-06-04,dissolved,ltd,47750,"15759079 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15759409,WALL STREET BUSINESS LTD,2024-06-04,dissolved,ltd,46160;46420;46520;47640,"15759409 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15760366,BEAUTY WORLD (STRATFORD) LTD,2024-06-04,active,ltd,47750,"Unit 24 The Mall, Stratford Centre, London, E15 1XD, England",no
+15760240,RADIANT LUMINAIRE LTD,2024-06-04,dissolved,ltd,47599,"Gemma House, Lilestone Street, London, NW8 8SS, England",no
+15759344,AUDIO OUTLET LTD,2024-06-04,dissolved,ltd,47430,"20 Wenlock Road, London, N1 7GU, England",yes
+15759777,XGAOPENG TRADING LTD,2024-06-04,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15760958,ZENITH FITNESS HQ LTD,2024-06-04,dissolved,ltd,47789,"82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",yes
+15761095,YOUR HOME STYLE LIMITED,2024-06-04,dissolved,ltd,47599,"11 Shrawley Avenue, Birmingham, B31 3DR, England",no
+15760583,AKOOMA LTD,2024-06-04,dissolved,ltd,47710,"76 Hands Road, Sheffield, S10 1NB, England",no
+15760512,ALWAN LONDON LTD,2024-06-04,dissolved,ltd,46420;47710,"54 Barnfield Place, London, E14 9YA, England",no
+15760128,GALZFRIEND LTD,2024-06-04,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15760750,L'ATELIER D' AMSTERDAM LIMITED,2024-06-04,dissolved,ltd,47710,"Flat 139, South Block 1b Belvedere Road, London, SE1 7GD, United Kingdom",no
+15761127,RORA LTD,2024-06-04,dissolved,ltd,47710,"Unit A, 82 James Carter Road, Mildenhall, Bury St Edmunds, IP28 7DE, United Kingdom",no
+15758939,LVR BOI LTD,2024-06-04,dissolved,ltd,47710;47910,"37 Green Lane, Horbury, Wakefield, WF4 5DY, England",no
+15761520,RUNCO WOK LIMITED,2024-06-04,dissolved,ltd,47721,"13 The Hornet, Chichester, PO19 7JL, England",no
+15760452,OFFICIAL ICONS LIMITED,2024-06-04,dissolved,ltd,47710,"D S K Building, 2 Dryden Street, Leicester, LE1 3QE, England",no
+15758973,OCEAN SHINKANSEN LTD,2024-06-04,dissolved,ltd,46220;47410;47430;47750,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
+15759561,SECURE HOME IMPROVEMENT SERVICES UK LTD,2024-06-04,dissolved,ltd,47789,"17 Fatherless Barn Crescent, Halesowen, West Midlands, B63 2ET, United Kingdom",no
+15760008,BELVAREN LTD,2024-06-04,active,ltd,47710,"17 Loudon Avenue, Coventry, CV6 1JJ, England",no
+15761531,PALM VAULTS APPAREL LTD,2024-06-04,active,ltd,47710,"50 Bullescroft Road, Edgware, HA8 8RW, England",no
+15759884,THE CLEARANCE SPARKHILL LTD,2024-06-04,dissolved,ltd,47710;47820,"156 Warwick Road, Sparkhill, Birmingham, West Midlands, B11 2NB, United Kingdom",no
+15757718,RAGHAV INFRASTRUCTURE LTD,2024-06-03,active,ltd,31010;31020;31090;47599,"42 Akron Drive, Wolverhampton, WV10 6EG, England",no
+15758330,RIG SHORTS LTD,2024-06-03,active,ltd,47710,"Unit 1 Northern Strength Gym, Pitt Street Lilford Street, Warrington, WA5 0LS, United Kingdom",no
+SC812494,POSHTOGGS LTD,2024-06-03,active,ltd,47710,"73 Rankin Court, Greenock, Renfrewshire, PA16 9AZ, Scotland",no
+15758625,HENRY'S 4 U LTD,2024-06-03,active,ltd,47540;47789,"45 Broadoaks Road, Sale, M33 7SR, England",no
+15757042,EXPENSIVE BRAND LOGO LIMITED,2024-06-03,active,ltd,47710,"15 Queen Street, Henley On Thames, RG9 1AR, United Kingdom",no
+15758143,CUPID OFFLINE LIMITED,2024-06-03,active,ltd,47750,"2nd Floor Midas House, 62 Goldsworth Road, Woking, Surrey, GU21 6LQ, United Kingdom",no
+15758046,MYCUEMART LTD,2024-06-03,dissolved,ltd,46420;46470;47710;47721,"15758046 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15757651,THE RALLY SHED LIMITED,2024-06-03,active,ltd,45320;47640;47910,"79 Wye Court, Cwmbran, NP44 5UL, United Kingdom",no
+15758707,THE FASHION HUB LTD,2024-06-03,dissolved,ltd,47710,"93 Dimsdale Drive, Enfield, EN1 1HD, England",no
+15757123,DS INC ENTERPRISES LTD,2024-06-03,dissolved,ltd,47640,"214 Morland Road, Croydon, CR0 6NF, United Kingdom",no
+15757678,CARE BARE BEAUTY LONDON LTD,2024-06-03,dissolved,ltd,47750;47990,"79 Clarke Way, Watford, WD25 0BS, England",no
+15757382,FASHION UNLIMITED LTD,2024-06-03,dissolved,ltd,47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15757586,ROTHERDEM LIMITED,2024-06-03,dissolved,ltd,47591,"20 Dover Road East, Gravesend, DA11 0RG, England",no
+15757383,WYUNFEI TRADING LTD,2024-06-03,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15756861,OFF ROAD MIDDLESBROUGH LTD,2024-06-03,dissolved,ltd,47640,"13-14 Bessemer Court, Middlesbrough, TS6 7EB, England",no
+15757813,SOLEMA LTD,2024-06-03,active,ltd,47710,"Flat 14, Garratt House, 134 Wenlock Way, Manchester, M12 5UJ, England",no
+15757258,MYZ LIMITED,2024-06-03,dissolved,ltd,46620;47789;47910;47990,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15757346,DERANGED SPORTSWEAR LTD,2024-06-03,dissolved,ltd,47710,"26 Longview Drive, Huyton, Merseyside, L36 6EF, United Kingdom",no
+15757820,HEX MCR LTD,2024-06-03,active,ltd,47710,"Unit 14a Coppull Enterprise Centre, Mill Lane, Chorley, Lancashire, PR7 5BW, United Kingdom",no
+15756972,PRIMITIVE LTD,2024-06-03,active,ltd,47640;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15758367,VERTEXIA LIMITED,2024-06-03,active,ltd,46450;47750,"Flat 8 Starling Court, 1 Nest Way, London, SE2 9FJ, England",no
+15757783,TREVONA LTD,2024-06-03,dissolved,ltd,47540;47640;47750;47910,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15758514,LONDON GIFTS COLLECTION LTD,2024-06-03,dissolved,ltd,47789,"1 Inverness Road, Southall, UB2 5QG, England",no
+15756849,FJINTING TRADING LTD,2024-06-03,dissolved,ltd,46160;46190;47750;47910,"36 Copperfield Road, Coventry, CV2 4AQ, England",no
+15758259,GONETILRICHER LTD,2024-06-03,dissolved,ltd,47710,"23 Park Meadow Avenue, Bilston, WV14 6HA, England",no
+15757030,HILLARY'S BOTANICAL GARDEN LTD,2024-06-03,dissolved,ltd,47789,"Parade Green, James Wolfe Road, Oxford, Oxfordshire, OX4 2WP, United Kingdom",no
+15758144,UKIYO LUXE LIMITED,2024-06-03,dissolved,ltd,47710,"258-262 Avicenna House Romford Road, London, E7 9HZ, United Kingdom",no
+15757488,MUG UNIVERSE LTD,2024-06-03,dissolved,ltd,47789,"8 East Glade Place, Sheffield, South Yorkshire, S12 4QQ, United Kingdom",no
+15758633,COSMETICS BY MIA LTD,2024-06-03,dissolved,ltd,47750,"204d St. James's Road, Croydon, CR0 2BW, England",no
+15758863,AZ GLOBLE TRADERS PRIVATE LTD,2024-06-03,dissolved,ltd,47789,"9a Searjeant Street, Peterborough, Cambridgeshire, PE1 2LR, United Kingdom",no
+15758286,ONE SURGE TRADING LTD,2024-06-03,dissolved,ltd,46160;46190;47750;47910,"15758286 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15757630,WAVE WHISPERS BRAND LTD,2024-06-03,dissolved,ltd,47710,"6 Poole Street, Northampton, NN1 3EX, England",no
+15758770,ASFAN LTD,2024-06-03,dissolved,private-limited-guarant-nsc,47599;95240,"50a Penge Road, London, E13 0SN, England",no
+15757841,ASUMBALA GARMENTS LIMITED,2024-06-03,active,ltd,47710;47910,"41 Radnor Drive, Southport, PR9 9RR, England",no
+15757694,FETTE HOLDINGS LIMITED,2024-06-03,active,ltd,47789,"4th Floor Fitzrovia House, 153-157 Cleveland Street, London, W1T 6QW, England",no
+15757308,NICE ONE CLEANING SERVICES LTD,2024-06-03,active,ltd,47750;58110;81229,"26, Unity Enterprise Roundhay Road, Leeds, West Yorkshire, LS7 1AB, United Kingdom",no
+15758443,G&R APPAREL LTD,2024-06-03,dissolved,ltd,47710,"196 Bishopsford Road, Morden, SM4 6DA, England",no
+15758014,K ESSENTIALS LTD,2024-06-03,active,ltd,47710;47910,"Unit 301 Lock Studios, 7 Corsican Square, London, E3 3YD, England",no
+15757169,COW SKATESHOP LTD,2024-06-03,active,ltd,47640,"43c Quaker Street, London, E1 6SN, United Kingdom",no
+15758176,LWEIHUA TRADING LTD,2024-06-03,dissolved,ltd,46160;46190;47750;47910,"15758176 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15758277,HAI THINK TRADING LTD,2024-06-03,dissolved,ltd,46160;46190;47750;47910,"15758277 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15757542,WORK PRINT & STITCH LTD,2024-06-03,active,ltd,47710,"Big Padlock Big Padlock, Champions Business Park, Arrowebrook Road, Upton, Merseyside, CH49 0AB, United Kingdom",no
+15758567,ELITE AVENTURA LIMITED,2024-06-03,dissolved,ltd,46180;47710,"Flat 2 14 Aylward Road, London, SE23 2JE, England",no
+SC812422,SECONDSET S LTD,2024-06-03,dissolved,ltd,47710,"25 Edmonstone Road, Dalkeith, Midlothian, EH22 1QH, United Kingdom",no
+15758657,THE CORE CONCEPTS TRADING LTD,2024-06-03,dissolved,ltd,46450;47710;47721;47722,"1087 Stockport Road, Manchester, M19 2RE, England",no
+15758708,IGNORANCE APPAREL LTD,2024-06-03,active,ltd,47710,"Flat 2 Flat 2 Pitcairn House, Norman Road, Smethwick, B67 5ND, England",no
+15755524,MARS AND MOON LTD,2024-06-02,dissolved,ltd,47710,"58 Devonport Road, Plymouth, PL3 4DF, England",no
+15756379,RITZY ROSE COSMETICS LTD,2024-06-02,dissolved,ltd,46450;47750,"Office 5 Claremont Business Centre, 6 Claremont Road, Surbiton, KT6 4QU, United Kingdom",no
+15755671,EVERCLASSY LIMITED,2024-06-02,dissolved,ltd,47710,"15755671 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15756151,GENESIS.DC TRADING LIMITED,2024-06-02,dissolved,ltd,46420;47710,"15756151 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15755712,ZHAO ZHIYUAN TRADING LTD,2024-06-02,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15755688,WLYA ZKHE LIMITED,2024-06-02,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+SC812371,CENTRAL MAC TOOLS LIMITED,2024-06-02,dissolved,ltd,47789,"3 Michael Bruce Court, Alloa, Clackmannanshire, FK10 3QB, United Kingdom",no
+15756158,RESTIUM COMFORT LTD,2024-06-02,active,ltd,47599,"66 Savile Road, Dewsbury, WF12 9PJ, England",no
+15755356,NASEEM LTD,2024-06-02,dissolved,ltd,47789;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15756435,LUCKY MEGA INTERPRISES LIMITED,2024-06-02,dissolved,ltd,22290;47789,"42 Galpins Road, Thornton Heath, CR7 6EB, England",no
+15755710,XIANG ZHENG TRADING LTD,2024-06-02,dissolved,ltd,46160;46190;47750;47910,"15755710 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15755676,"JIAOZI GARDEN COSMETICS CO., LTD",2024-06-02,active,ltd,46450;47750;47910,"15755676 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15755675,ASSA FURNITURE LIMITED,2024-06-02,dissolved,ltd,47599,"119 Other Road, Redditch, B98 8DR, England",no
+15755471,WU MU DAN TKHE LTD,2024-06-02,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15755607,ZHANG YANG TKHE LIMITED,2024-06-02,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15755928,THE LEATHERS & COTTON LTD,2024-06-02,dissolved,ltd,47721,"16 The Broadway, Southall, UB1 1PS, England",no
+15755720,ONAZOL LIMITED,2024-06-02,dissolved,ltd,47710,"130 Fleet Street, London, EC4A 2BH, England",no
+15755707,WJCAI TKEE LTD,2024-06-02,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15756063,BUY.ELME LTD,2024-06-02,dissolved,ltd,46160;47710,"15756063 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 15753790,SPACE CURATE LIMITED,2024-06-01,dissolved,ltd,47599;47910;74100,"2 Leeve House, 20 Lancefield Street, London, W10 4PR, England",no
+15754288,U & MII LTD,2024-06-01,active,ltd,22290;46499;47789;47990,"67 Howard Road, Great Barr, Birmingham, B43 5DT, England",no
+15754738,EL SESE CO LIMITED,2024-06-01,dissolved,ltd,47710,"31 Danbury Crescent, South Ockendon, Essex, RM15 5BX, United Kingdom",no
+15754972,LE LUXURY LTD,2024-06-01,active,ltd,47750,"303 Locksley House 20 Forrester Way, London, E15 1GN, England",no
+15755000,TECHSOTIC LIMITED,2024-06-01,active,ltd,32990;47750,"Flat 23 Belmore Apartments, 1 Essoldo Close, Harrow, HA3 8FA, England",no
+15754880,S.LEEDS LTD,2024-06-01,dissolved,ltd,47750;47760;47820;47890,"15754880 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15755024,RACKLDN LTD,2024-06-01,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15754888,SHEER EROTICA LTD,2024-06-01,dissolved,ltd,47710,"Flat 16 Park Court, Norton Way South, Letchworth Garden City, SG6 1NH, England",no
+15754814,XIE MING DUI ABDT LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15753901,UNDIES AND MORE LTD,2024-06-01,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15754670,TOPMATIC LIMITED,2024-06-01,dissolved,ltd,47410;47421;47429;47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+15754607,BARREL ROCK BUDE LIMITED,2024-06-01,active,ltd,47710,"13 Belle Vue, Bude, Cornwall, EX23 8JN, United Kingdom",no
+15754622,AHMA FASHION LTD,2024-06-01,active,ltd,47710,"I K Business Park, Unit Pr2, Philips Road, Blackburn, Lancashire, BB1 5FD, United Kingdom",no
+15754731,ZAWIYAH SHOP LTD,2024-06-01,active,ltd,47710,"25 Wellands Terrace, Bradford, BD3 8AQ, England",no
+15753972,POOCHI LTD,2024-06-01,dissolved,ltd,47710,"Flat 101 Grimthorpe House Percival Street, London, EC1V 0BR, England",no
+15754531,HALLICUSTOM LTD,2024-06-01,active,ltd,47710;47910,"6 Coltsgate Hill, Ripon, HG4 2AB, England",no
+15754454,SKIN HAVENLY LTD,2024-06-01,dissolved,ltd,47750,"32 Frognal Avenue, Harrow, HA1 2SF, England",no
+15753964,TREPCAP LIMITED,2024-06-01,dissolved,ltd,47710;47750;47910;47990,"15753964 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15754987,FUNSHIHEM LTD,2024-06-01,dissolved,ltd,14190;46160;46420;47710,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15754464,XIE JIN ZHI ABDT LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15753731,WOGIN YOCHA LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15754852,UGB ENTERPRISES LTD,2024-06-01,dissolved,ltd,47510;47540;47710;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15753820,MINIRADFAHRER LIMITED,2024-06-01,dissolved,ltd,47640,"Flat 502 Blenheim Court Marlborough Street, Bristol, BS1 3NW, United Kingdom",no
+15753738,NEW HOPE FURNITURE LIMITED,2024-06-01,dissolved,ltd,47599,"3-5 Kingsland High Street, London, E8 2JT, England",no
+15753866,FIRST LIGHT SHREWSBURY LIMITED,2024-06-01,active,ltd,47710,"125 Hereford Road, Shrewsbury, Shropshire, SY3 7QZ, United Kingdom",no
+15753996,RUKIIH LTD,2024-06-01,active,ltd,47750,"C/O Edelle Unit 2, Waddington Street, Oldham, OL9 6QH, United Kingdom",no
+15754192,WE LOVE FURNITURE LIMITED,2024-06-01,active,ltd,46150;47599,"The Old Rectory, Church Street, Weybridge, Surrey, KT13 8DE, United Kingdom",no
+15753824,MODA APPAREL LTD,2024-06-01,dissolved,ltd,47710,"Curzon Works / Unit 8, Curzon Street, Leicester, LE1 2HH, England",no
+15754360,MA JIN XING TRADING LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"15754360 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15753928,DIVINE ALLURE LIMITED,2024-06-01,dissolved,ltd,47710,"66 Bond Street, Hull, HU1 3EN, England",no
+15754378,TAG YACHTING (INTERNATIONAL) LIMITED,2024-06-01,active,ltd,47640,"4th Floor Office, 205 Regent Street, London, W1B 4HB, England",yes
+15753719,WOODFORD DISTRIBUTIONS LIMITED,2024-06-01,dissolved,ltd,47599,"4 Raven Road, Unit 10, South Woodford, E18 1HB, United Kingdom",no
+15754579,XIE WAN TING HEQQ LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15754644,XIE YUE HAO ZKEE LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15755228,DAMS CLOTHING AND ACCESSORIES LIMITED,2024-06-01,dissolved,ltd,47710,"9 Ryecroft Crescent, Barnet, EN5 3BP, England",no
+15754053,LUO WIDE TKEE LTD,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15754985,ZXLIAN YOCHA LIMITED,2024-06-01,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15754518,SEE U BEAUTY LIMITED,2024-06-01,dissolved,ltd,46900;47750,"69 Aberdeen Avenue, Cambridge, CB2 8DL, England",yes
+15754841,THE FOX TAN UK LIMITED,2024-06-01,active,ltd,46450;47750,"The Mills, Canal Street, Derby, Derbyshire, DE1 2RJ, England",no
+15752364,TUDOR INTERIORS LTD,2024-05-31,active,ltd,47599,"4 Union Drive, Sutton Coldfield, B73 5TE, England",no
+15752636,ADITIVO LTD,2024-05-31,active,ltd,25990;28990;47640;71121,"30 Circus Mews, Bath, BA1 2PW, United Kingdom",no
+15753462,AGYEBEK ENTERPRISE LIMITED,2024-05-31,active,ltd,47710,"3 Charlotte Place, Grays, RM20 3JF, England",no
+15752809,DAMRIM GROUP LIMITED,2024-05-31,dissolved,ltd,20420;46160;47710,"167-169 Great Portland Street, 5th Floor, London, W1W 5PF, England",yes
+15751725,JUICY GRAPES LTD,2024-05-31,dissolved,ltd,47789,"1205, 3, Hoola Tidal Basin Road, London, E16 1UX, United Kingdom",no
+15752663,RIKASWER LIMITED,2024-05-31,dissolved,ltd,47710,"15752663 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15752123,M&C HOME FURNISHINGS LTD,2024-05-31,active,ltd,47599,"M&C Home Furnishings Ltd, Cavendish Street, Skipton, North Yorkshire, BD23 2AB, England",no
+SC812250,COSMOSBASE LIMITED,2024-05-31,dissolved,ltd,47430,"SC812250 - COMPANIES HOUSE DEFAULT ADDRESS, Edinburgh, EH7 9HR",no
+15752031,DYPPE LTD,2024-05-31,active,ltd,20411;47750,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
+15752252,ETHEREAL ACCESSORIES BOUTIQUE LTD,2024-05-31,dissolved,ltd,47710,"Ground Floor Rubicon House, Unit 5, Second Way, Wembley, HA9 0YJ, United Kingdom",no
+15753172,SAADMAQSOOD LTD,2024-05-31,dissolved,ltd,47750,"18 Suite Ferme House 2a Greenhill Way Ha1 1le, Greenhill Way, Harrow, HA1 1LE, England",no
+15752722,MERI FASHION LONDON LIMITED,2024-05-31,dissolved,ltd,47710,"324 High Road, London, N15 4BN, England",no
 15749954,OFF-COURSE STUDIO LIMITED,2024-05-30,dissolved,ltd,47710;58190;74100,"31 Jessica House 10 Wandsworth High Street, London, SW18 4RD, England",no
 15749939,CROSSLUX LTD,2024-05-30,active,ltd,47599;74100,"64 Wilshaw Grove, Ashton-Under-Lyne, OL7 9QT, England",no
 15750999,COCOA'S SKINCARE LTD,2024-05-30,active,ltd,47750;47910;96090,"70 Overcliff Road, London, SE13 7UA, England",no
+15750470,SALLYSOO LTD,2024-05-30,active,ltd,47710,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+NI716395,CORE DANCE DESIGNS LTD,2024-05-30,active,ltd,47710,"Unit 1d 27 Colinglen Road, Dunmurry, Belfast, County Antrim, BT17 0LR, Northern Ireland",no
+15751104,T.B COLLECTION LTD,2024-05-30,active,ltd,47710,"277a Green Street, London, E7 8LJ, United Kingdom",no
+15751481,ACE PERFORMANCE GROUP LIMITED,2024-05-30,active,ltd,47710,"18 Old Grove Close, Cheshunt, Waltham Cross, EN7 6UN, England",no
+15751502,ACE PERFORMANCE HOLDINGS LIMITED,2024-05-30,active,ltd,47710,"18 Old Grove Close, Cheshunt, Waltham Cross, EN7 6UN, England",no
+15751293,OLE FASHION LIMITED,2024-05-30,active,ltd,46420;47710,"Quadrant House, Floor 6, 4 Thomas More Square, London, E1W 1YW, United Kingdom",no
+15750722,JOSHUA KAIZER LIMITED,2024-05-30,dissolved,ltd,15200;47710;47721;47910,"9-11 Standard Road, Unit 1, London, NW10 6EX, England",no
+15750284,NIKITHA AMBAATI LTD,2024-05-30,active,ltd,47510;47710,"2 Queensmill Road, London, SW6 6JS, England",no
 15748183,BRODERIA LTD,2024-05-29,active,ltd,47710;47721;47910;74100,"100 Swanwick Road, Leabrooks, Alfreton, DE55 1LL, England",no
+15748649,TRAPPERSCLUB LTD,2024-05-29,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15748269,PATINA HOUSE LIMITED,2024-05-29,active,ltd,47599,"Henleaze House, 13 Harbury Road, Bristol, BS9 4PN, England",no
+15749486,LILY CHRISTINA BRIDAL BOUTIQUE LTD,2024-05-29,dissolved,ltd,47710,"77b High Street, Wickham Market, Suffolk, IP13 0RA, United Kingdom",no
+15747834,SMAYE BEAUTY LTD,2024-05-29,active,ltd,47750,"6 Cedar Close, Ilford, IG1 2LH, England",no
+15749510,THE STYLISH HOME FURNITURE LIMITED,2024-05-29,dissolved,ltd,47599,"1090 Stockport Road, Manchester, M19 2SU, England",no
+15748634,FAMBY LTD,2024-05-29,dissolved,ltd,47710,"24-26 Arcadia Avenue, Fin009/Nomail, London, N3 2JU, United Kingdom",yes
+15747779,I T STITCHES LTD,2024-05-29,dissolved,ltd,14131;14132;47710;47910,"21 Selborne Street, Rotherham, S65 1RP, England",no
+15749662,DIRECT SHIPPING LTD,2024-05-29,dissolved,ltd,47789,"Flat 25 Kingmaker House, 15 Station Road, Barnet, EN5 1NZ, England",no
+15748375,DIP LUXE LTD,2024-05-29,dissolved,ltd,47750,"13 Robinsbay Road, Manchester, Greater Manchester, M22 0LT, United Kingdom",no
+15747913,DIRECT FURNITURE DEALS LIMITED,2024-05-29,active,ltd,47599,"Unit D3 Brookside Business Park Greengate, Middleton, Manchester, M24 1GS, United Kingdom",no
+15748806,HEIDS CLOTHING LTD,2024-05-29,dissolved,ltd,47710,"Radclive Grange, Radclive, Buckingham, MK18 4AB, England",no
+15748898,FAMILY KG TRADING LTD,2024-05-29,dissolved,ltd,46160;46190;47750;47910,"15748898 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15747555,OPALINA COSMETICS LTD,2024-05-29,dissolved,ltd,47750,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15745856,ADCC UK LTD,2024-05-28,active,ltd,47640;47710;47721;93199,"15 Hope Street, Salford, M5 4WN, England",no
+15746556,AMARAYA LIMITED,2024-05-28,active,ltd,32990;46450;47750;47910,"Belmont House, Shrewsbury Business Park, Shrewsbury, Shropshire, SY2 6LG, United Kingdom",no
+15746459,RICH E-COMMERCE LTD,2024-05-28,dissolved,ltd,47421;47710;47820;95210,"15746459 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+SC811920,LES GARCONNES LTD,2024-05-28,dissolved,ltd,47710,"2/1, 250 Old Rutherglen Road, Glasgow, G5 0RX, Scotland",no
+15745682,AKMANAGEMENT4U LIMITED,2024-05-28,active,ltd,47599,"Unit 24 The Mall, Luton, LU1 2TE, England",no
+15744932,WU CHUNYAN TRADING LTD,2024-05-28,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
+15745285,AQUAHIKE LTD,2024-05-28,dissolved,ltd,47640,"124-128 City Road, London, EC1V 2NX, England",yes
+15745403,"VICTORY SPORTS(XIAMEN) CO., LTD",2024-05-28,dissolved,ltd,47640;47910,"71-75 Shelton Street, London, WC2H 9JQ, England",yes
+15745854,BLISS GLOW LTD,2024-05-28,dissolved,ltd,47750,"71 Selsdon Road, London, E13 9BZ, England",no
+15747082,PRIME BEDS LIMITED,2024-05-28,dissolved,ltd,47599,"200 Oldham Road, Ashton-Under-Lyne, OL7 9AW, England",no
+15746485,ATLANTIC HAVEN LTD,2024-05-28,dissolved,ltd,47640;47710;47721,"164 Leigh Hunt Drive, London, N14 6DQ, England",no
+15744497,LE MARGA RESORT LTD,2024-05-27,active,ltd,47710,"32 Dalestorth Road, Sutton-In-Ashfield, NG17 3AA, England",no
+15744733,LOOM AND WEFT LTD,2024-05-27,active,ltd,47710;47910,"221-223 Wimbledon Park Road, London, SW18 5RH, England",no
+15744435,RALIP LIMITED,2024-05-27,dissolved,ltd,47710,"72a Crowndale Road, London, NW1 1TP, England",no
+15744517,THATBUDDYBRUMMIE LIMITED,2024-05-27,dissolved,ltd,47260;47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15744395,WISE BAR SUPPLIES LIMITED,2024-05-27,dissolved,ltd,46440;46470;47599,"29 Winns Avenue, London, E17 5HD, England",no
+15744339,PHAZES CLOTHING LTD,2024-05-26,active,ltd,46420;47710,"Unity House, Fletcher Street, Bolton, BL3 6NE, England",no
+15743364,LAVAI-G LAVAIGETTER LTD,2024-05-26,active,ltd,46160;46420;46450;47710,"124 City  Road, London, EC1V 2NX, United Kingdom",yes
+15743825,BIG HATS FOR BIG HEADS LIMITED,2024-05-26,active,ltd,47710,"Unit A, 82 James Carter Road, Mildenhall Industrial Estate, Suffolk, IP28 7DE, United Kingdom",no
+15743432,REEL FREAKZ LIMITED,2024-05-26,dissolved,ltd,47710,"63 Osprey Drive, Branston, Burton-On-Trent, DE14 3RQ, England",no
+15743661,AIGUO ZKEE LTD,2024-05-26,dissolved,ltd,46160;46190;47750;47910,"15743661 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15744045,WDDAN TRADING LTD,2024-05-26,dissolved,ltd,46160;46190;47750;47910,"15744045 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+15744218,KEMPTON EQUESTRIAN LTD,2024-05-26,active,ltd,47710;47910,"14 Theodore Close, Tunbridge Wells, TN2 3HT, England",no
+15743669,NMB HOLDINGS LTD,2024-05-26,dissolved,ltd,47540;47599,"Unit, 7 Chanters Industrial Estate, Atherton, M46 9BE, England",no
+15743058,COSMETIC KICKS 888 LTD,2024-05-26,dissolved,private-limited-guarant-nsc,46450;47750,"Flat 3, Rosalind Franklin House 8e, Kidderpore Avenue, London, NW3 7SU, United Kingdom",no
+15744206,MELLIOR OPTIMUS LTD,2024-05-26,dissolved,ltd,47710,"6 Church Street, Prescot, L34 3LA, England",no
+15744299,VARSHI CLOTHING LTD,2024-05-26,dissolved,ltd,47710,"Philips Centre, 2 Guildford Business Park, Guildford, GU2 8XH, England",no
+15743521,WANGQC TKEE LTD,2024-05-26,dissolved,ltd,46160;46190;47750;47910,"85 Great Portland Street, London, W1W 7LT, England",yes
 15740400,ALHAMMADI LTD,2024-05-25,active,ltd,47789;96090,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+15741921,PUMPKIN ACTIVE LTD,2024-05-25,active,ltd,47640;71200;74909,"27 Old Gloucester Street, London, WC1N 3AX, United Kingdom",yes
+15741163,JACSBRAND INTERNATIONAL LTD,2024-05-25,active,ltd,47750;47910,"15 Riley Close, Norwich, NR7 9TB, England",no
+15742150,ASTIA GROUP LIMITED,2024-05-25,dissolved,ltd,14131;14132;15200;47710,"23 St. James's Road, Croydon, CR0 2SD, England",no
+15742262,MINORITY STUDIOS LTD,2024-05-25,dissolved,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
+15740872,SANHAI LTD,2024-05-25,dissolved,ltd,47710;47721;47820;47910,"Flat 46 Ceramic Building 87b Newington Causeway, London, SE1 6GA, England",no
+15740413,SALTAIRE CLOTHING LIMITED,2024-05-25,dissolved,ltd,47710,"34 Bingley Road, Shipley, West Yorkshire, BD18 4RU, United Kingdom",no
+15742303,RONGDHONU FASHION LTD,2024-05-25,dissolved,ltd,47710,"Rongdhonu Fashion 176 High Street, High Street, Enfield, EN3 4HF, England",no
+15740306,MARIASOLOGUES LIMITED,2024-05-25,dissolved,ltd,47710,"43 Maiden Lane, London, WC2E 7LL, England",no
 15739961,RICHARDS CYCLES LIMITED,2024-05-24,active,ltd,47640;96090,"Aacsl Accountants House Unit 9 Astra Centre, Edinburgh Way, Harlow, Essex, CM20 2BN, United Kingdom",no
 15737045,ZYLOFA LTD,2024-05-23,dissolved,ltd,47710;47910;96090,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 15732665,DIAMOND DECORATION LTD,2024-05-21,active,ltd,47599;96090,"141 Maple Road Maple Road, Hayes, UB4 9NQ, England",no
@@ -53584,7 +54433,7 @@ SC879328,BAYRES LIMITED,2026-02-17,active,ltd,58190;74100;85520,"249 Dalkeith Ro
 17038836,GILFRANCO VENTURES LTD,2026-02-17,active,ltd,55100,"Grantham House Flat 1803 Grantham House, 46 Botanic Square, London, E14 0NJ, United Kingdom",no
 17039314,INDIGO BAY RESTAURANT LTD,2026-02-17,active,ltd,56101,"54-55 Bartholomew Street, Newbury, RG14 5QA, England",no
 17036421,INTIMO LTD,2026-02-17,active,ltd,56101,"16 Addycombe Terrace, Newcastle Upon Tyne, NE6 5DP, United Kingdom",no
-17036791,ANGLO RAYLEIGH LIMITED,2026-02-17,active,ltd,56101,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+17036791,ANGLO RAYLEIGH LIMITED,2026-02-17,active,ltd,56101,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 17038478,TERRONIA LTD,2026-02-17,active,ltd,56101,"143 Holloway Road, London, N7 8LX, England",no
 17038710,LA CASA DI ROXY LTD,2026-02-17,active,ltd,56101,"313 Charminster Road, Bournemouth, BH8 9QP, England",no
 17038982,EMPIRE 51 LIMITED,2026-02-17,active,ltd,56101,"100-104 Bristol Street, Birmingham, B5 7AH, England",yes
@@ -70113,7 +70962,7 @@ SC829151,THEBAIA LIMITED,2024-11-16,active,ltd,56101,"19 Keggie Place, Edinburgh
 16082759,VIEW SPACE LTD,2024-11-15,active,ltd,55100,"112 Cornwall Buildings 45 Newhall Street, Birmingham, West Midlands, B3 3QR, England",no
 16082879,MHT WEB SOLUTUIONS LTD,2024-11-15,active,ltd,71200;74100,"128 City Road, London, EC1V 2NX, United Kingdom",yes
 16081459,CASTLE CURRY LTD,2024-11-15,active,ltd,56101,"6 Castle Parade, Bornemouth, Bornemouth, BH7 6SH, United Kingdom",no
-16082048,CAFE98 LIMITED,2024-11-15,active,ltd,56101,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16082048,CAFE98 LIMITED,2024-11-15,active,ltd,56101,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16082880,ABI BAR AND RESTAURANT LTD,2024-11-15,active,ltd,56101,"285-287 Northolt Road, South Harrow, HA2 8JS, England",no
 16081721,ANDREA NANI LIMITED,2024-11-15,active,ltd,56101,"89 High Street, Cheadle, SK8 1AA, England",no
 16082942,OLIVER MARLOWE HOLDINGS LIMITED,2024-11-15,active,ltd,56101,"Flat 2 Stanley House Studios, 72 Stanley Gardens, London, W3 7SZ, England",no
@@ -85519,7 +86368,7 @@ SC880340,ND TANNING LTD,2026-02-25,active,ltd,96090,"69-71 Hamilton Road, Mother
 17051997,ONTHEBALLFOOTBALLCOACHING LTD,2026-02-24,active,ltd,93120,"Swan Building First Floor, 20 Swan Street, Manchester, M4 5JW, England",no
 17050225,CHAMPIONS SUBSIDIARIES LIMITED,2026-02-24,active,ltd,68310,"34 Ransome Road, Northampton, NN4 8DE, United Kingdom",no
 17052060,VA8 FACILITIES MANAGEMENT LTD,2026-02-24,active,ltd,77110;96090,"2nd Floor College House, 17 King Edwards Road,, Ruislip,, London,, HA4 7AE, United Kingdom",yes
-17051095,TBYC PROPERTY LTD,2026-02-24,active,private-limited-guarant-nsc,93120,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+17051095,TBYC PROPERTY LTD,2026-02-24,active,private-limited-guarant-nsc,93120,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 17052839,BRIGHTON GYMNASTICS CLUB LTD,2026-02-24,active,ltd,93120,"303 Goring Road, Worthing, West Sussex, BN12 4NX, England",no
 17051341,NEW MOSTON HAND CARWASH LIMITED,2026-02-24,active,ltd,96090,"01 Gill Street, Manchester, Lancashire, M9 4HA",no
 17052958,RICHMOND CO REAL ESTATES LTD,2026-02-24,dissolved,ltd,68310,"15 Winchester Street, London, SW1V 4PA, England",no
@@ -85847,7 +86696,7 @@ SC879275,ELITE EVOLUTION GYM LTD,2026-02-17,active,ltd,93130,"443 Dumbarton Road
 17036680,RD MAINTENANCE SERVICES LTD,2026-02-17,active,ltd,96090,"105 High Street, Brentwood, CM14 4RR, England",yes
 17038193,WAY AHEAD PROPERTIES LIMITED,2026-02-17,active,ltd,68310,"10 Foresters Way, Four Oaks, Sutton Coldfield, West Midlands, B75 5UF",no
 17037213,EMP CARRYCO LIMITED,2026-02-17,active,ltd,96090,"34-35 Eastcastle Street, London, W1W 8DW, England",no
-17037812,BEAUMONT LONDON LTD,2026-02-17,active,ltd,68310,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+17037812,BEAUMONT LONDON LTD,2026-02-17,active,ltd,68310,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 17038002,QUARTER ATHLETICS CLUB LTD,2026-02-17,active,ltd,93130;93199,"4g Bishopswood Road, London, Greater London, N6 4NY, United Kingdom",no
 17039308,MANEO INVESTMENTS LTD,2026-02-17,active,ltd,96090,"Unit B, Ascensis Tower, Juniper Drive, Battersea Reach, London, SW18 1AY, United Kingdom",no
 17036617,HEAT RESCUE LTD,2026-02-17,active,ltd,96090,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
@@ -88397,7 +89246,7 @@ SC873615,AQUATICA SWIM ACADEMY GLASGOW SOUTH LTD,2025-12-26,active,ltd,85510;931
 16930452,1ST CLASS TRADING LIMITED,2025-12-24,active,ltd,96090,"72 Halliwick Road, London, N10 1AB, England",yes
 16931018,PRIME PROPERTY ADVISORY ASSOCIATES LTD,2025-12-24,active,ltd,68310,"The Town Hall Chambers Business Centre & Conference Space, High Street East, Wallsend, Tyne And Wear, NE28 7AT, United Kingdom",no
 16931608,DMPE CONSULTANTS LTD,2025-12-24,active,ltd,96090,"Fairgate House 205 Kings Road, Tyseley, Birmingham, B11 2AA, England",no
-16930619,STARTING POINT RESIDENTIAL LTD,2025-12-24,active,ltd,68310,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16930619,STARTING POINT RESIDENTIAL LTD,2025-12-24,active,ltd,68310,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16930442,NEWDEV DISTRIBUTION LTD,2025-12-24,active,ltd,96090,"Richmond House, 50 Tontine Street, Blackburn, BB1 7ED, England",no
 16930708,DSA GLOBAL GROUP LTD,2025-12-24,active,ltd,96090,"25 Park Street West, Luton, Bedfordshire, LU1 3BE, United Kingdom",no
 SC873558,MILLER INSTALLS LTD,2025-12-24,active,ltd,96090,"31 Burns Statue Square, Ayr, KA7 1SU, Scotland",no
@@ -93100,7 +93949,7 @@ SC864144,EPHARMADIRECT LTD,2025-09-25,active,ltd,96090,"Parkside, Buccleuch Road
 16742425,CALMER CX GROUP LIMITED,2025-09-25,active,ltd,96090,"Unit 3 Lion Park New Street, Holbrook, Sheffield, S20 3GH, England",no
 16742366,RIGHT SITE AND HOMES LTD,2025-09-25,active,ltd,68310,"20 Wenlock Road, London, N1 7GU, England",yes
 16742963,TSK SHOP LTD,2025-09-25,active,ltd,96090,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-16743344,PETS & HOMES LTD,2025-09-25,active,ltd,96090,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16743344,PETS & HOMES LTD,2025-09-25,active,ltd,96090,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16743447,SOMA STUDIO SURREY LIMITED,2025-09-25,active,ltd,93130,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 16743456,REAL ESTATE WALA LTD,2025-09-25,active,ltd,68310,"5 Cherry Avenue, Slough, SL3 7BT, England",no
 16743513,MAAN K LIMITED,2025-09-25,active,ltd,96090,"923 Finchley Road, London, NW11 7PE, United Kingdom",no
@@ -108126,7 +108975,7 @@ NI725754,ONE THREE ONE FITNESS LTD,2025-01-24,dissolved,ltd,93130,"131 Shore Roa
 16205380,ORI 1 CLEANING SERVICES LIMITED,2025-01-24,dissolved,ltd,96090,"Flat 22 Brookmeadow Court, 52 Paradise Lane, Birmingham, B28 0EH, England",no
 16206309,PM GROUP LTD,2025-01-24,dissolved,ltd,96090,"20 Wenlock Road, London, N1 7GU, England",yes
 16205747,D & E WALTON FAMILY INVESTMENT COMPANY LIMITED,2025-01-24,active,ltd,96090,"Csh Consulting, The Barn 8 Oakley Hay Lodge, Great Folds Road, Corby, Northamptonshire, NN18 9AS, United Kingdom",no
-16205768,ASSETTLE ARCHITECTURE LTD,2025-01-24,active,ltd,71111;96090,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",no
+16205768,ASSETTLE ARCHITECTURE LTD,2025-01-24,active,ltd,71111;96090,"1386 London Road, Leigh On Sea, Essex, SS9 2UJ, England",yes
 16206261,KD DISTRIBUTOR WINE CULTURE LIMITED,2025-01-24,active,ltd,96090,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 16206125,HH STAIR RUNNERS LTD,2025-01-24,active,ltd,96090,"Landmark House, 43-45, Merton Road, Merseyside, Liverpool, L20 7AP, England",no
 16205988,GOBIG GROUP LIMITED,2025-01-24,active,ltd,96090,"83 Philip Avenue, Nuthall, Nottingham, NG16 1EB, England",no
