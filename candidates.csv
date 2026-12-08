@@ -1,54 +1,5 @@
 company_number,company_name,date_of_creation,company_status,company_type,sic_codes,registered_office_address,agent_address
-16569011,NH.VEHICLES LTD,2025-07-08,active,ltd,45112,"62 Kingston Road, London, RM1 3NB, England",no
-16567734,MGA IMPORT LTD,2025-07-08,active,ltd,45112,"54 Whitechapel, Liverpool, L1 6EG, England",no
-16568607,DORCHESTER CARS LIMITED,2025-07-08,active,ltd,45112,"Unit 2a Railway Triangle Industrial Estate, Dorchester, DT1 2PJ, England",no
-16567624,JEWELLERY REFINERY LIMITED,2025-07-08,active,ltd,32120;95250,"Room 9, 22 Hatton Garden, London, EC1N 8BA, United Kingdom",no
-16569053,RACESOURCE LTD,2025-07-08,active,ltd,45112,"Kt18 7pf South Street, Epsom, Surrey, KT18 7PF, England",no
-16567950,BOLI AUTO UK LIMITED,2025-07-08,active,ltd,45111;45112;45310;46140,"9113 Lansdowne Road, Croydon, CR9 2ER, England",yes
-16568121,NAMIEC D AUTOMOBILE IMPORTS LIMITED,2025-07-08,dissolved,ltd,45112,"12a Cockcroft Road, Didcot, OX11 8LL, England",no
-16566707,LUMIRA BY JOFFY LTD,2025-07-08,active,ltd,47770,"Apartment 27 Penistone Road, Sheffield, S6 3AN, England",no
-16569740,BUTLER BOATYARDS LIMITED,2025-07-08,active,ltd,30120;33150,"First Floor, Cef Building, Broomhill Way, Torquay, Devon, TQ2 7QN, England",no
-16568645,QUALITY GREEK GEMS LTD,2025-07-08,active,ltd,32120,"15a Hallswelle Road, London, NW 11 0DH, England",no
-16569219,CASTLE QS HOLDINGS LIMITED,2025-07-08,active,ltd,47781,"The Old Pump House, Oborne Road, Sherborne, Dorset, DT9 3RX, United Kingdom",no
-16566805,BORN IN OSLO LTD,2025-07-08,active,ltd,47791,"50 Warminster Road, London, SE25 4DZ, England",no
-16568618,JTB ENTERPRISES LTD,2025-07-08,active,ltd,46480,"30 Greenbox Weston Hall Road, Stoke Prior, Bromsgrove, Worcestershire, B60 4AL, England",no
-16566340,SAESSO JEWELLERY LTD,2025-07-08,active,ltd,32120,"Unit 5 1 George Williams Way, Colchester, Essex, CO1 2JS, England",no
-16570253,LONDON CAMERA & ANTIQUE AUCTION LTD,2025-07-08,active,ltd,47791,"11 High Street, Carshalton, SM5 3AP, England",no
-16567821,HEB SERVICES LIMITED,2025-07-08,active,ltd,47781;47789,"Office 13027 182-184 High Street North, East Ham, London, E6 2JA, United Kingdom",no
-16566812,VICTORIAHOMELONDON LIMITED,2025-07-08,active,ltd,46470;46480;47820,"493a Staines Road, Feltham, TW14 8BN, England",no
-16569723,MIDAS ART LTD,2025-07-08,active,ltd,47781,"29 Banstead Road, Carshalton, Surrey, SM5 3NS, England",no
-16568983,WALLIS & WALLIS LTD,2025-07-08,active,ltd,47791,"Unit 3, Artisan House, Brooks Road, Lewes, East Sussex, BN7 2YJ, England",no
-16566973,TIMEOUS INTERNATIONAL LIMITED,2025-07-08,active,ltd,46480,"11 Boardwalk Place 11 Boardwalk Place, London, E14 5SE, England",no
-16565675,RAKHI STUDIO LIMITED,2025-07-07,active,ltd,47770;47789;47910,"54 Gainsborough Gardens, Edgware, HA8 5TB, England",no
-16563902,DRIVEHAUS LTD,2025-07-07,active,ltd,45112,"Unit A1, Kent Street, Oldham, OL8 1QP, England",no
-16563740,DAQARE&SONS LTD,2025-07-07,active,ltd,45111;45112,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-16562777,MID DEVON METALS LIMITED,2025-07-07,active,ltd,47770,"21 Bampton Street, Tiverton, EX16 6AA, England",no
-16566277,TAYYABSHAKOOR LTD,2025-07-07,active,ltd,45112,"67 Porter Road, Derby, DE23 6RB, England",no
-SC854800,EL DAHER IMPORT & EXPORT LIMITED,2025-07-07,active,ltd,45112,"24 Beresford Terrace, Ayr, KA7 2EG, United Kingdom",no
-16565667,MINSTREL'S MOTORS UK LTD,2025-07-07,active,ltd,45112,"356 Norwich Road, Ipswich, IP1 4EJ, England",no
-16565815,HORACIO JEWELLERS LTD,2025-07-07,active,ltd,47770;47910,"3rd Floor, 86-90 Paul Street, London, EC2A 4NE, England",yes
-NI731147,CGN MOTORS LTD,2025-07-07,active,ltd,45111;45112,"5 Northland Road, Londonderry, BT48 7HX, Northern Ireland",no
-16563501,SPOT ON CARS SOUTHERN LIMITED,2025-07-07,dissolved,ltd,45190,"Tagus House, 9 Ocean Way, Southampton, Hampshire, SO14 3TJ, United Kingdom",no
-16564287,THE HIVE COLLECTION LTD,2025-07-07,active,ltd,45112,"Hope Mills, Hope Place, Keighley, BD21 5LJ, England",no
-16564216,WE BUY ANY CAR SUFFOLK LTD,2025-07-07,dissolved,ltd,45112,"84 Cullingham Road, Ipswich, Suffolk, IP1 2EG, England",no
-16563081,BRITCARS URBAN LIMITED,2025-07-07,active,ltd,45112,"1 Wroxall Road, Dagenham, RM9 4NJ, England",no
-16562690,ALAAM MOTORTRADE LTD,2025-07-07,dissolved,ltd,45112;45320,"3 Tannery House Tannery Lane, Send, Woking, GU23 7EF, United Kingdom",no
-16565641,40 PRESTIGE LTD,2025-07-07,active,ltd,45112,"Unit 7 Park Road, Bury, BL9 5BQ, England",no
-16566055,7KAY LTD,2025-07-07,active,ltd,45400;47640,"Ar Business Centre, Office 6, 12 The Crofts, Rotherham, S60 2DJ, United Kingdom",no
-16563482,MIDLAND QUALITY CARS LIMITED,2025-07-07,active,ltd,45400,"Flat 37 Baldwin House, Milton Street, Birmingham, B19 2RT, England",no
-16563664,EXTRA CARS LTD,2025-07-07,active,ltd,45112,"Suite 201 Unit 16, Titan Court, Laporte Way, Luton, LU4 8EF, United Kingdom",no
-16564255,IKONIK PRESTIGE CAR RENTALS LTD,2025-07-07,active,ltd,45111;45112;77110,"140 High Street, Smethwick, B66 3AP, England",yes
-16564964,DREAM CARS FOR LIFE LTD,2025-07-07,active,ltd,45112,"38 Devonshire Street, Keighley, West Yorkshire, BD21 2AU, England",no
-16562759,TRADE DIRECT VEHICLES LTD,2025-07-07,active,ltd,45112,"Quadrant Court, 44-45 Calthorpe Road, Edgbaston, Birmingham, United Kingdom (+44), B15 1TH, England",no
-16564763,CROSSAN ELITE LIMITED,2025-07-07,active,ltd,45112,"33 Beach Road, Thornton-Cleveleys, FY5 1EG, England",no
-16562814,PISTON WHEELS LIMITED,2025-07-07,active,ltd,45112,"16 Arkwright Road, Preston, PR1 6BX, England",no
-16565402,PRO GADGET SERVICES LTD,2025-07-07,active,ltd,45112;47421;95120,"59 Indoor Market Hall, The Mall, Luton, LU1 2TB, United Kingdom",no
-16565739,M & U TRADERS LTD,2025-07-07,active,ltd,45112,"55 Cromwell Road, Derby, DE23 6TS, England",no
-16566256,GARDAUK LTD,2025-07-07,active,ltd,47710;47770,"Unit 40, Osborne Mill, Waddington St, Oldham, OL9 6QQ, England",no
-SC854673,EBIKES SCOTLAND LTD,2025-07-07,active,ltd,45400;47640,"Unit F, Schawpark, Main Street, Sauchie, Clackmannanshire, FK10 3JW, Scotland",no
-16562552,HAKS INVESTMENT LTD,2025-07-07,active,ltd,45112;45190;77110,"20 Westville Road, London, W12 9BD, United Kingdom",no
-16564884,ST2 CARS STOKE LTD,2025-07-07,active,ltd,45112,"G23 Regus, Adamson House, Wilmslow Road, Manchester, M20 2YY, England",no
-16562629,DIVING WATCHES LIMITED,2025-07-07,active,ltd,47770,"16562629 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+16825058,DOMENIILE VRANCEI UK LTD,2025-11-01,active,ltd,45112;47540;47910,"Unit 1 Cable Street, Wolverhampton, WV2 2RJ, England",no
 16564602,DRIVEAWAY HIVE LTD,2025-07-07,active,ltd,45112,"Unit 6 Hawkins Lane, Burton-On-Trent, DE14 1DB, England",no
 16563279,IMRAN & SONS LTD,2025-07-07,active,ltd,45112,"75 Bilton Road, Milton Keynes, Buckinghamshire, MK1 1HW, England",no
 16564603,WEBBERS AUTOS LIMITED,2025-07-07,dissolved,ltd,45112,"Unit 8 Bowker House, Lee Mill Bridge, Ivybridge, PL21 9EF, England",yes
