@@ -1,54 +1,4 @@
 company_number,company_name,date_of_creation,company_status,company_type,sic_codes,registered_office_address,agent_address
-16883578,INNOVAZE PHC LTD,2025-12-01,active,ltd,45112;49320;74300,"33 Forsythia Drive, Cardiff, CF23 7HP, Wales",no
-16537085,KP GEMS LTD,2025-06-23,dissolved,ltd,32120;46480,"72 Stradbroke Grove, Ilford, IG5 0DW, England",no
-16537222,AZYMIS LTD,2025-06-23,active,ltd,32120;47910,"Unit 7 Clements Court, Clements Lane, Ilford, IG1 2QY, England",no
-16536274,LOUISE SALAUN LTD,2025-06-23,active,ltd,32120;32990;47910;59200,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-16533978,THE HAMILTON GOLD COMPANY WILTSHIRE LTD,2025-06-22,active,ltd,46770;47770;47910,"16a High Street, Thames Ditton, KT7 0RY, England",no
-16533723,BRIDGEWATER MOTORS TRADE CAR SALES LIMITED,2025-06-22,dissolved,ltd,45112,"16533723 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
-16533765,AARA FASHION LTD,2025-06-22,dissolved,ltd,47770;47910,"73 Rookery Road, Handsworth, Birmingham, B21 9QU, England",no
-16533799,SANGO MOTORS DIRECT LTD,2025-06-22,active,ltd,45112,"26 Bredgar Lewisham Park, London, SE13 6QN, England",no
-16533842,JH CAMPER SOLUTIONS LIMITED,2025-06-22,active,ltd,45190,"30 Pear Tree Road, Shard End, Birmingham, B34 6RZ, England",no
-SC853058,MARQUES CARS LIMITED,2025-06-22,dissolved,ltd,45112,"8 C/O Gilmour Tools Holdings, Baird Avenue, Strutherhill Industrial Estate, Larkhall, South Lanarkshire, ML9 2PJ, Scotland",no
-16533754,GBPUK LIMITED,2025-06-22,active,ltd,47770,"Malvern House, New Road, Solihull, B91 3DL, United Kingdom",no
-16533778,BRANDON MOTOR AUCTIONS LTD,2025-06-22,active,ltd,45112,"Unit 1 Wimbledon Avenue, Brandon, IP27 0NZ, England",no
-SC853073,AUTO EDGE LTD,2025-06-22,active,ltd,45112,"16 Pollock Road, Newton Mearns, Glasgow, G77 6DH, Scotland",no
-16533605,ELEVENTH HOUR WATCHES LTD,2025-06-22,active,ltd,46480,"61 Bridge Street, Kington, HR5 3DJ, United Kingdom",yes
-16533427,MILTON KLEE LTD LTD,2025-06-21,active,ltd,45112,"44 Whitethorns, Newport Pagnell, MK16 0AY, England",no
-16533437,SMARTCARZTRADE LTD,2025-06-21,dissolved,ltd,45112,"7 Braeside, Blackburn, BB2 6DR, England",no
-16533250,THE GRILLZ LAB CO LTD,2025-06-21,dissolved,ltd,32120,"78 Weller Avenue, Manchester, M21 7ST, England",no
-16533462,MOONELA LIMITED,2025-06-21,dissolved,ltd,32120;47910,"Flat D3304 371 Deansgate, Manchester, M15 4US, England",no
-16531854,AIN MOTORS LTD,2025-06-20,active,ltd,45112,"3 Lockwood Road, Kingsley Holt, ST10 2BE, England",no
-16532566,FOSMTB LTD,2025-06-20,active,ltd,47640;47710;47721;47770,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-16533155,TFAD MOTORS LIMITED,2025-06-20,active,ltd,45111;45112;45190;77110,"Flat 306 St. Andrews House, 43 Campus Avenue, Dagenham, RM8 2GN, England",no
-16532477,PPM SALES LTD,2025-06-20,dissolved,ltd,45112,"Flat No 15 13 Freeland Park, Wareham Road, Unit 152818, Poole, Dorset, BH16 6FH, United Kingdom",no
-16533107,HUNCOTE HOUSE LTD,2025-06-20,dissolved,ltd,45190;47990,"15 Haines Road, Huncote, Leicester, LE9 3BU, England",no
-16532809,BUY WISE CARS LIMITED,2025-06-20,active,ltd,45112,"3 Oxted Close, Wolverhampton, WV11 3TB, England",no
-16530716,HOUSE OF JIVANS LTD,2025-06-20,dissolved,ltd,32120;47770,"31 Cope Street, Nottingham, NG7 5AB, England",no
-16530700,ADAMS MOTORS & HIRE LIMITED,2025-06-20,active,ltd,45112;77110,"96 Sheppard Road, Bristol, BS16 2PF, England",no
-16533141,SPRING HILL MOTORS LANCS LIMITED,2025-06-20,active,ltd,45112,"68 Leeds Road, Nelson, BB9 9TD, England",no
-16532938,MOTOCITY LDN LTD,2025-06-20,active,ltd,45400,"Flat 77 Argent House, 1 Handley Page Road, Barking, IG11 0UW, England",no
-16531672,KSMC AUTOS LIMITED,2025-06-20,active,ltd,45112,"3 Cross Green Crescent, Leeds, LS9 0DD, England",no
-16530852,TORQUE TRADING LTD,2025-06-20,active,ltd,45112;46140;46770,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-16532994,PANDY CAR SALE LTD,2025-06-20,active,ltd,45112,"Pandy Garage, Chester Road, Oakenholt, Flint, CH6 5SD, United Kingdom",no
-16531011,TIMEPIECE EMPORIUM LTD,2025-06-20,active,ltd,47770,"Carlile Institute Business Centre, 54 Huddersfield Road, Meltham, West Yorkshire, HD9 4AE, United Kingdom",no
-16531872,7-12 VAN SOLUTIONS LTD,2025-06-20,active,ltd,45112,"7-12 Van Solutions, Apperley Lane, Rawdon, Rawdon, LS19 7DX, United Kingdom",no
-16531833,FH CARS LTD,2025-06-20,active,ltd,45112,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-16531773,FREAK LIKE ME LTD,2025-06-20,active,ltd,32120;47770,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-16532887,ARABIAN CODE LIMITED,2025-06-20,active,ltd,47750;47770;47910,"57 Hillborough Crescent, Houghton Regis, Dunstable, LU5 5NU, England",no
-16532364,EAS CAPITAL LTD,2025-06-20,active,ltd,45111;45112;45190,"37 Durant Road, Hextable, Swanley, BR8 7SR, England",no
-16533078,APE-GARAGE LTD,2025-06-20,dissolved,ltd,45112,"Windsor Trading Estate Unit B3, Windsor Road,, Downham, Ramsden Heath, Billericay, Essex, CM11 1QE, United Kingdom",no
-16531449,KHAS SERVICES LTD,2025-06-20,active,ltd,45112;47910;49410;53202,"Flat1 13 Flat 1 13 Kingsland Road, Stockport, SK3 0NB, England",no
-16530909,HERMETICO EXPORTS LIMITED,2025-06-20,active,ltd,45111;45112;45190,"53 High Street, Pershore, WR10 1EU, England",no
-16532480,MIRAROSHA LTD,2025-06-20,dissolved,ltd,46420;47710;47770,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-16532923,ARZAUTOMOTIVE LTD,2025-06-20,active,ltd,45112;45190,"16 Bingley Avenue Bingley Avenue, Birmingham, B8 2AF, England",no
-16531733,WILD ASTER RETAIL LIMITED,2025-06-20,active,ltd,47770,"10 Upper Grosvenor Road, Tunbridge Wells, Kent, TN1 2EP, United Kingdom",no
-16531607,NUVE JEWELS LTD,2025-06-20,active,ltd,32120,"2 Warkton Lane, Barton Seagrave, Kettering, Northamptonshire, NN15 5AA, United Kingdom",no
-16531354,PREMUIM LUXURY LTD,2025-06-20,active,ltd,46160;46410;46420;46480,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-16531403,CHANX TRADE LTD,2025-06-20,dissolved,ltd,46160;46450;46480;47429,"16531403 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
-16531326,TEUV TECHNOLOGY LTD,2025-06-20,dissolved,ltd,46160;46450;46480;47429,"16531326 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
-16532118,LAMNHUNG LTD,2025-06-20,active,ltd,46470;46480;47599,"16532118 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
-16531373,AEROCHAIN LTD,2025-06-20,dissolved,ltd,46160;46450;46480;47429,"16531373 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
-16531367,OSW TECHNOLOGY LTD,2025-06-20,dissolved,ltd,46160;46450;46480;47429,"16531367 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 16531337,ZHIF TRADE LTD,2025-06-20,dissolved,ltd,46160;46450;46480;47429,"16531337 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 16531409,SHIWE TRADE LTD,2025-06-20,dissolved,ltd,46160;46450;46480;47429,"16531409 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
 16530166,MALVIK LTD,2025-06-19,active,ltd,47770,"78c London Road, King's Lynn, PE30 5EU, England",no
@@ -41547,6 +41497,7 @@ NI735975,TRADEWISE LURGAN LIMITED,2025-12-08,active,ltd,47789,"145 Union Street,
 16896443,THE DARTMOUTH LIGHTING COMPANY LTD,2025-12-08,active,ltd,47599,"Wessex House, Teign Road, Newton Abbot, Devon, TQ12 4AA, United Kingdom",no
 16896997,NOORISH LONDON LTD,2025-12-08,active,ltd,47710;47910,"45 Albemarle Street, 3rd Floor, London, W1S 4JL, United Kingdom",no
 16897828,BAYLEY DISTRIBUTION LTD,2025-12-08,active,ltd,46900;47750;47910;47990,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+16897843,APEXDEVICES LTD,2025-12-08,active,ltd,47710,"15 The Hollow, Mickleover, Derby, DE3 0DH, England",no
 16895225,BELTA SPORTS LIMITED,2025-12-07,active,ltd,47710;47820,"145 Godstone Road, Kenley, CR8 5BL, England",no
 16894707,VYBE SUPREME PRIVATE LTD,2025-12-07,active,ltd,47710;47910,"16 May Street, Bristol, BS15 1JF, England",no
 16894980,SLUV LABELS LTD,2025-12-07,active,ltd,47710,"1 Faraday Netherfield Road, Leeds, LS20 9PY, United Kingdom",no
