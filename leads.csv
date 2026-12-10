@@ -1,2 +1,1 @@
 company_number,company_name,date_of_creation,type,emails,phones,whatsapp_candidate,status,sources,website_url,website_context,person_name,job_title,contact_type,email_source_url,role_source_url,pattern_detected,pattern_sample_count,pattern_confidence,verification_status,fallback_used
-16492016,D GALLERY LIMITED,2025-06-03,watch_showroom,dgalleryuk@gmail.com,+447506800808,yes,lead,officers_api; web_scrape,,,Amalpriya Sivan,director,person_fallback,,,,,,quickemailverification,yes
