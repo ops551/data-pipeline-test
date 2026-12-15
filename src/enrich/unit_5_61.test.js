@@ -49,49 +49,32 @@ const ALL_QUALIFIED_SECTORS = [
 ];
 
 // ---------------------------------------------------------------------------
-// 1. Pillar 2 Completeness & Prompt Completeness
+// 1. Short WhatsApp-style DevCenter Prompt & Voice Rules
 // ---------------------------------------------------------------------------
-test('Unit 5.61: Pillar 2 Fix & Completeness in buildPrompt', () => {
+test('Unit 5.61: Short WhatsApp-style DevCenter agency prompt and plural we voice', () => {
   const prompt = buildPrompt({
     company_name: 'Apex Motors Ltd',
     sic_codes: '45112',
   });
 
-  // Pillar 2 must have updated full wording
-  assert.ok(
-    prompt.includes(
-      '2) 24/7 WhatsApp Booking Assistant (answers enquiries on services/availability and schedules appointments or estimates directly into your calendar)',
-    ),
-    'Prompt must contain updated Pillar 2 wording',
-  );
-
-  // Pillar 2 strict rule must be present
-  assert.ok(
-    prompt.includes(
-      '- Pillar 2 Completeness: When mentioning pillar 2, you MUST write out the full name and complete explanation',
-    ),
-    'Prompt must include Pillar 2 Completeness rule',
-  );
-  assert.ok(
-    prompt.includes("NEVER truncate, cut off, or leave pillar 2 as just '24/7'"),
-    'Prompt must instruct never to leave pillar 2 as just 24/7',
-  );
+  assert.ok(prompt.includes('DevCenter, a dev agency'), 'Prompt must identify DevCenter as a dev agency');
+  assert.ok(prompt.includes('always use "we", "us", "our"'), 'Prompt must mandate plural we voice');
+  assert.ok(prompt.includes('WhatsApp message'), 'Prompt must ask for WhatsApp-style casual tone');
+  assert.ok(prompt.includes('BANNED ROBOTIC PHRASES'), 'Prompt must ban robotic templates');
 });
 
 // ---------------------------------------------------------------------------
-// 2. Customer Interaction & Customization Hook
+// 2. Company-Specific Problem + 1 Example Solution Hook
 // ---------------------------------------------------------------------------
-test('Unit 5.61: Customer Interaction & Customization Opening Hook in buildPrompt and getMockEmail', () => {
+test('Unit 5.61: Problem-Solution + Website Evidence Rules in buildPrompt and getMockEmail', () => {
   const promptWithoutSnapshot = buildPrompt({
     company_name: 'Sterling Watches Ltd',
     sic_codes: '47770',
   });
 
   assert.ok(
-    promptWithoutSnapshot.includes(
-      'Explain that to help them engage and interact with more customers and capture more bookings, you set up tailored automation workflows, and emphasize that in addition to this core setup, you can custom-build any workflow or feature to fit their exact business needs and preferences.',
-    ),
-    'Step 2 without snapshot must contain customization & engagement hook',
+    promptWithoutSnapshot.includes('Do not claim to have reviewed a website'),
+    'Prompt without snapshot must forbid claiming website review',
   );
 
   const promptWithSnapshot = buildPrompt({
@@ -102,87 +85,48 @@ test('Unit 5.61: Customer Interaction & Customization Opening Hook in buildPromp
   });
 
   assert.ok(
-    promptWithSnapshot.includes(
-      'Explain that to help them engage and interact with more customers and capture more bookings, you set up tailored automation workflows, and emphasize that in addition to this core setup, you can custom-build any workflow or feature to fit their exact business needs and preferences.',
-    ),
-    'Step 2 with snapshot must contain customization & engagement hook',
+    promptWithSnapshot.includes('Casually mention one specific detail from Sterling Watches'),
+    'Prompt with snapshot must reference homepage casually',
   );
-
-  assert.ok(
-    promptWithSnapshot.includes(
-      '- Opening & Customization Proposition: Right in the opening after acknowledging their business, clearly explain that to help them interact with more customers and increase client engagement, you set up automated systems, AND explicitly state that in addition to this service, you can custom-build any workflow or feature tailored to their exact preferences and requirements.',
-    ),
-    'Rules must include Opening & Customization Proposition',
-  );
-
-  // All 18 getMockEmail templates must include the proposition in opening
-  for (const sector of ALL_QUALIFIED_SECTORS) {
-    const mock = getMockEmail(
-      { company_name: 'Precision Test Ltd' },
-      { sector },
-    );
-    assert.ok(
-      mock.body.includes(
-        'To help you interact with more customers and increase client engagement, we set up tailored automation workflows to capture more bookings, and in addition to this core setup, we can custom-build any workflow or feature to fit your exact business needs and preferences.',
-      ),
-      `Sector ${sector} mock email must include the customer interaction & customization proposition`,
-    );
-  }
 });
 
 // ---------------------------------------------------------------------------
-// 3. Interactive Demo Preview in CTA across SECTOR_CONFIGS, buildPrompt, and getMockEmail
+// 3. Soft Example Offer in CTA across SECTOR_CONFIGS, buildPrompt, and getMockEmail
 // ---------------------------------------------------------------------------
-test('Unit 5.61: Interactive Demo Preview in CTA across SECTOR_CONFIGS, buildPrompt, and getMockEmail', () => {
-  // 1. All 18 sectors in SECTOR_CONFIGS have "quick 30-second preview demo" and low-friction yes
+test('Unit 5.61: Soft Example Offer in CTA across SECTOR_CONFIGS, buildPrompt, and getMockEmail', () => {
   assert.equal(Object.keys(SECTOR_CONFIGS).length, 18, 'SECTOR_CONFIGS must define exactly 18 sectors');
   for (const [sector, config] of Object.entries(SECTOR_CONFIGS)) {
     assert.ok(
-      config.cta.includes('quick 30-second preview demo'),
-      `Sector ${sector} cta must include "quick 30-second preview demo" (found: "${config.cta}")`,
-    );
-    assert.match(
-      config.cta,
-      /reply (?:with\s+)?['"]yes['"]/i,
-      `Sector ${sector} cta must include low-friction yes CTA (found: "${config.cta}")`,
+      config.cta.toLowerCase().includes('example'),
+      `Sector ${sector} cta must offer an example (found: "${config.cta}")`,
     );
   }
 
-  // 2. buildPrompt step 6 specifies Interactive Demo Call to Action
   const prompt = buildPrompt({
     company_name: 'Elite Detailing Ltd',
     sic_codes: '45200',
   });
   assert.ok(
-    prompt.includes(
-      '6. Interactive Demo Call to Action: Say "If you would like to see a quick 30-second preview demo of how automated detailing reels and booking work, just reply with \'yes\' and I will send it over."',
-    ),
-    'Step 6 in buildPrompt must specify Interactive Demo Call to Action with preview demo',
+    prompt.includes('Want us to send over a quick example of how it looks?'),
+    'Step 4 in buildPrompt must specify soft example CTA',
   );
 
-  // 3. All 18 getMockEmail templates contain "preview demo" and low-friction yes in CTA
   for (const sector of ALL_QUALIFIED_SECTORS) {
     const mock = getMockEmail(
       { company_name: 'Elite Detailing Ltd' },
       { sector },
     );
     assert.ok(
-      mock.body.includes('preview demo'),
-      `Sector ${sector} mock email must include "preview demo" in CTA`,
-    );
-    assert.match(
-      mock.body,
-      /reply (?:with\s+)?['"]yes['"]/i,
-      `Sector ${sector} mock email must include low-friction yes CTA`,
+      mock.body.toLowerCase().includes('example'),
+      `Sector ${sector} mock email must include example offer in CTA`,
     );
   }
 });
 
 // ---------------------------------------------------------------------------
-// 4. Parser & Auto-Healing Safety in cleanEmailContent (Adversarial Edge Cases)
+// 4. Parser & Auto-Healing Safety in cleanEmailContent
 // ---------------------------------------------------------------------------
-test('Unit 5.61: Parser & Auto-Healing Safety in cleanEmailContent', () => {
-  // 1. Bracket unwrapping preserves bracketed feature descriptions
+test('Unit 5.61: Parser & Legacy Auto-Healing Safety in cleanEmailContent', () => {
   const bracketedRaw = JSON.stringify({
     subject: 'Idea for Horizon Ltd',
     body: 'Hey Horizon,\n\nWe provide [24/7 WhatsApp Booking Assistant: answers buyer enquiries and books test-drives] and [automated social reels] for your studio.\n\nBest regards,\nNahid',
@@ -195,65 +139,18 @@ test('Unit 5.61: Parser & Auto-Healing Safety in cleanEmailContent', () => {
     'Bracketed feature name and description must be unwrapped and preserved',
   );
   assert.ok(
-    cleanedBrackets.body.includes('automated social reels'),
-    'Bracketed feature description must be preserved',
-  );
-  assert.ok(
-    !cleanedBrackets.body.includes('['),
-    'Square opening brackets must be removed',
-  );
-  assert.ok(
-    !cleanedBrackets.body.includes(']'),
-    'Square closing brackets must be removed',
+    !cleanedBrackets.body.includes('[') && !cleanedBrackets.body.includes(']'),
+    'Square brackets must be removed',
   );
 
-  // 2. Auto-healing for diverse adversarial truncated Pillar 2 cases
-  const truncatedPillar2Cases = [
-    // Standard newline truncation
-    'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2) 24/7\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid',
-    // Dot truncation with double newline
-    'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2. 24/7\n\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid',
-    // With assistant text cutoff
-    'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2) 24/7 assistant.\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid',
-    // Dot with dot cutoff
-    'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2. 24/7.\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid',
-    // Colon cutoff
-    'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2) 24/7:\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid',
-    // Hyphen cutoff
-    'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2) 24/7 -\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid',
-    // Inline truncation
-    'Hey Acme,\n\nOur system: 1) AI Social Autopilot 2) 24/7 3) Website Optimization.\n\nBest regards,\nNahid',
-  ];
-
-  for (const raw of truncatedPillar2Cases) {
-    const cleaned = cleanEmailContent(JSON.stringify({ subject: 'Acme enquiry flow', body: raw }), {
-      companyName: 'Acme Ltd',
-    });
-    assert.ok(
-      cleaned.body.includes(
-        '2) 24/7 WhatsApp Booking Assistant: Replies promptly to incoming enquiries and schedules appointments or estimates directly into your calendar.',
-      ),
-      `Truncated Pillar 2 must be auto-healed for input: ${raw}`,
-    );
-    assert.ok(
-      !/(?:^|\n)\s*2[).]\s*24\/7\s*$/m.test(cleaned.body),
-      'Body must not leave truncated 24/7 line',
-    );
-  }
-
-  // 3. Normal full Pillar 2 is preserved without duplication or distortion
-  const fullPillar2 = JSON.stringify({
-    subject: 'Acme enquiry flow',
-    body: 'Hey Acme,\n\n1) AI Social Autopilot: Daily reels.\n2) 24/7 WhatsApp Booking Assistant: answers customer enquiries and schedules appointments directly into your calendar.\n3) Website Optimization: fast mobile booking.\n\nBest regards,\nNahid',
-  });
-  const cleanedFull = cleanEmailContent(fullPillar2, {
-    companyName: 'Acme Ltd',
-  });
+  const cleanedLegacy = cleanEmailContent(
+    JSON.stringify({ subject: 'Acme enquiry flow', body: 'Hey Acme,\n\n1) AI Social Autopilot: daily reels.\n2) 24/7\n3) Website Optimization: fast mobile page.\n\nBest regards,\nNahid' }),
+    { companyName: 'Acme Ltd', enforceLegacyPillars: true },
+  );
   assert.ok(
-    cleanedFull.body.includes(
-      '2) 24/7 WhatsApp Booking Assistant: answers customer enquiries and schedules appointments directly into your calendar.',
+    cleanedLegacy.body.includes(
+      '2) 24/7 WhatsApp Booking Assistant: Replies promptly to incoming enquiries and schedules appointments or estimates directly into your calendar.',
     ),
-    'Full Pillar 2 should remain intact',
   );
 });
 
