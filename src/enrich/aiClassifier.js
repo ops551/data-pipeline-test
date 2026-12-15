@@ -263,10 +263,47 @@ async function classifyLuxuryWebsiteWithAi(company = {}, websiteContext = '', op
   };
 }
 
+const OPTION_A_TARGET_CATEGORIES = Object.freeze([
+  'Cars, Supercars, Commercial Vans, Car Dealerships & Vehicle Sourcing/Buying Services',
+  'Motorcycles, Superbikes, Bicycles & E-Bikes',
+  'Yachts, Boats, Motorhomes, RVs & Private Aviation',
+  'Watches, Jewellery, Diamonds, Bullion & Auctions',
+  'Fashion, Clothing, Footwear, Handbags, Perfumes, Cosmetics & Sports/Golf Retail',
+  'Furniture, Lighting, Homeware, Home Decor, Art & Antiques',
+  'Premium Audio Systems & Musical Instruments',
+  'Estate Agencies, Lettings, Hotels, Hospitality Venues & Fitness/Pilates Studios',
+  'Verified Active Business'
+]);
+
+const OPTION_A_TARGET_KEYWORD_PATTERN = /\b(?:cars?|supercars?|sports?\s*cars?|classic\s*cars?|vans?|commercial\s*vehicles?|dealerships?|motors?|automotive|motorcycles?|superbikes?|bicycles?|e-bikes?|bikes?|yachts?|boats?|motorhomes?|rvs?|aviation|private\s*jets?|watches?|jewellery|jewelry|diamonds?|bullion|auctions?|fashion|clothing|apparel|footwear|shoes?|handbags?|perfumes?|cosmetics?|sports?|golf|furniture|lighting|homeware|home\s*decor|art|antiques?|audio|musical\s*instruments?|pens?|estate\s*agenc(?:y|ies)|lettings?|property|real\s*estate|hotels?|hospitality|resorts?|fitness|pilates|gym|retail|luxury|boutique|showroom)\b/i;
+
+const DISQUALIFIED_CATEGORY_PATTERN = /\b(?:none|unknown|kitchen|joinery|cabinetry|interior\s*styling|investment\s*fund|family\s*office|wealth\s*management|asset\s*management|accounting|recruitment|takeaway|fast\s*food|kebab|pizza|burger|curry|saas|software|it\s*consultanc|roofing|plumbing|electrician|scaffolding|dentist|clinic|botox|aesthetic|salon|barber|nail\s*bar|scrap|salvage|car\s*hire|van\s*rental|holding\s*page)\b/i;
+
+/**
+ * Check whether an AI qualifier category label matches approved Option A targets
+ * and does not match any excluded sector.
+ */
+function isQualifiedTargetCategory(category = '') {
+  const clean = String(category || '').trim();
+  if (!clean) return false;
+  if (DISQUALIFIED_CATEGORY_PATTERN.test(clean) || isDisqualifiedLuxuryWebsite(clean)) {
+    return false;
+  }
+  if (
+    TARGET_LUXURY_PRODUCTS.includes(clean) ||
+    OPTION_A_TARGET_CATEGORIES.includes(clean)
+  ) {
+    return true;
+  }
+  return OPTION_A_TARGET_KEYWORD_PATTERN.test(clean);
+}
+
 module.exports = {
   TARGET_LUXURY_PRODUCTS,
+  OPTION_A_TARGET_CATEGORIES,
   LUXURY_DISQUALIFY_PATTERNS,
   isDisqualifiedLuxuryWebsite,
+  isQualifiedTargetCategory,
   buildLuxuryQualificationPrompt,
   parseQualificationResponse,
   resolveQualifierApiKey,
