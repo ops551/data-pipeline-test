@@ -20,7 +20,12 @@ const {
   classifySector,
   getMockEmail
 } = require('./ai');
-const { safeSyncBouncedLeads: defaultSafeSyncBouncedLeads, getResendApiKeys, defaultFetchResendEmails } = require('./bounceSync');
+const {
+  safeSyncBouncedLeads: defaultSafeSyncBouncedLeads,
+  getResendApiKeys,
+  defaultFetchResendEmails,
+  checkResendDomainsHealth
+} = require('./bounceSync');
 
 const MAX_FOLLOWUP_AGE_DAYS = 10;
 const DEFAULT_MAX_DAILY_FOLLOWUPS = 100;
@@ -790,7 +795,10 @@ async function runFollowUpPipeline(options = {}, deps = {}) {
   const remainingDailyCapacity = Math.max(0, dailyCap - sentTodayCount);
   const effectiveLimit = Math.min(limit, remainingDailyCapacity > 0 ? remainingDailyCapacity : limit);
 
-  // ── Pre-flight Bounce Sync: mark bounced leads BEFORE computing eligibility ──
+  // ── Pre-flight Bounce Sync & Domain Health: mark bounced leads & check Resend domains ──
+  if (options.checkDomainHealth !== false && (deps.fetchResendDomains || (!isDryRun && !isMock))) {
+    await checkResendDomainsHealth({ env, logger, mock: isMock }, deps);
+  }
   const syncBouncesFn = deps.syncBounces || deps.safeSyncBouncedLeads || defaultSafeSyncBouncedLeads;
   if (options.skipBounceSync !== true && !isDryRun) {
     try {
