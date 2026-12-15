@@ -708,6 +708,7 @@ async function sendEmail(mailOptions = {}, secondaryOptions = {}, deps = {}) {
       ...((combined.enableHtml !== undefined ? Boolean(combined.enableHtml) : (process.env.ENABLE_HTML_EMAIL === 'true' || (combined.env && combined.env.ENABLE_HTML_EMAIL === 'true')))
         ? { html: mailOptions.html || combined.html || formatHtmlContent(text, combined) }
         : {}),
+      ...(Array.isArray(mailOptions.attachments || combined.attachments) ? { attachments: mailOptions.attachments || combined.attachments } : {}),
       ...(mailOptions.inReplyTo || combined.inReplyTo ? { inReplyTo: mailOptions.inReplyTo || combined.inReplyTo } : {}),
       ...(mailOptions.references || combined.references ? { references: mailOptions.references || combined.references } : {}),
       headers: {
@@ -794,6 +795,7 @@ async function sendEmail(mailOptions = {}, secondaryOptions = {}, deps = {}) {
       ...((combined.enableHtml !== undefined ? Boolean(combined.enableHtml) : (process.env.ENABLE_HTML_EMAIL === 'true' || (combined.env && combined.env.ENABLE_HTML_EMAIL === 'true')))
         ? { html: mailOptions.html || combined.html || formatHtmlContent(text, combined) }
         : {}),
+      ...(Array.isArray(mailOptions.attachments || combined.attachments) ? { attachments: mailOptions.attachments || combined.attachments } : {}),
       ...(mailOptions.inReplyTo || combined.inReplyTo ? { inReplyTo: mailOptions.inReplyTo || combined.inReplyTo } : {}),
       ...(mailOptions.references || combined.references ? { references: mailOptions.references || combined.references } : {}),
       headers: {

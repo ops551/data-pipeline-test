@@ -413,7 +413,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
   // ===========================================================================
   // STAGE 4: Hyper-Specific Sub-Niche Copy Generation & Anti-Spam Compliance
   // ===========================================================================
-  await t.test('Stage 4: Generates hyper-specific sub-niche copy (Reels, Stories, scheduling, WhatsApp/DM booking assistant) with compliant anti-spam signature', async () => {
+  await t.test('Stage 4: Generates concise WhatsApp-style DevCenter agency copy with compliant anti-spam signature', async () => {
     const testCases = [
       {
         sector: 'car_showroom',
@@ -424,7 +424,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. James Sterling',
           website_url: 'https://premiercars.co.uk'
         },
-        expectedCopy: ['Reels', 'Stories', 'scheduled', 'WhatsApp', 'test-drive']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'test-drives']
       },
       {
         sector: 'aesthetics_clinic',
@@ -435,7 +435,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. Sarah Jenkins',
           website_url: 'https://glowaesthetics.co.uk'
         },
-        expectedCopy: ['Reels', 'Stories', 'scheduled', 'WhatsApp', 'consultation']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'consultations']
       },
       {
         sector: 'watch_showroom',
@@ -446,7 +446,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Alex Mercer',
           website_url: 'https://precisionwatches.co.uk'
         },
-        expectedCopy: ['Reels', 'timepiece', 'Stories', 'scheduled', 'viewing']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'timepiece', 'viewings']
       },
       {
         sector: 'kitchen_interior',
@@ -457,7 +457,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Marcus Vance',
           website_url: 'https://elitekitchens.co.uk'
         },
-        expectedCopy: ['Reels', 'Stories', 'scheduled', 'assistant', 'design visit']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'home visits']
       },
       {
         sector: 'estate_agent',
@@ -468,7 +468,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'David Ross',
           website_url: 'https://vanguardlettings.co.uk'
         },
-        expectedCopy: ['Reels', 'Stories', 'scheduled', 'WhatsApp', 'viewing']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'viewings']
       },
       {
         sector: 'dentistry',
@@ -479,7 +479,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. Claire Bennett',
           website_url: 'https://apexdental.co.uk'
         },
-        expectedCopy: ['Reels', 'Stories', 'scheduled', 'WhatsApp', 'assessments']
+        expectedCopy: ['DevCenter', 'dev agency', 'WhatsApp', 'assessments']
       },
       {
         sector: 'wedding_events',
@@ -490,7 +490,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Tom Bradley',
           website_url: 'https://metroweddings.co.uk'
         },
-        expectedCopy: ['Cinematic', 'Reels', 'WhatsApp', 'viewings']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'viewings']
       }
     ];
 

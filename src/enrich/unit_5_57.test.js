@@ -118,7 +118,7 @@ test('Unit 5.57: appendLead seamlessly migrates and populates type in leads.csv'
   assert.equal(parsed[1].type, 'bike_showroom', 'Second row must contain classified type');
 });
 
-test('Unit 5.57: All 18 sectors in SECTOR_CONFIGS define complete 3-pillar offerings', () => {
+test('Unit 5.57: All 18 sectors in SECTOR_CONFIGS define concise problem-example DevCenter offerings', () => {
   const sectors = Object.keys(SECTOR_CONFIGS);
   assert.equal(sectors.length, 18, 'Must define all 18 sectors');
 
@@ -133,37 +133,17 @@ test('Unit 5.57: All 18 sectors in SECTOR_CONFIGS define complete 3-pillar offer
       `Sector ${sector} subject must not start with generic "Quick question about": "${sampleSubject}"`
     );
 
-    // Pillar 1: Social Media Autopilot (Reels / Stories)
-    assert.match(
-      config.pitch,
-      /Reels|Stories/i,
-      `Sector ${sector} pitch must reference Pillar 1 (Reels/Stories)`
-    );
-
-    // Pillar 2: 24/7 WhatsApp & Booking Assistant
-    assert.match(
-      config.pitch,
-      /24\/7|WhatsApp|booking|enquiries|enquiry/i,
-      `Sector ${sector} pitch must reference Pillar 2 (WhatsApp/Booking)`
-    );
-
-    // Pillar 3: Website & Mobile Optimization
-    assert.match(
-      config.pitch,
-      /mobile|website|pages|storefront|catalog/i,
-      `Sector ${sector} pitch must reference Pillar 3 (Website/Mobile optimization)`
-    );
-
-    // CTA: Low-friction 30-second preview
+    assert.ok(config.problem && config.problem.length > 10, `Sector ${sector} must define problem`);
+    assert.ok(config.exampleSolution && config.exampleSolution.length > 10, `Sector ${sector} must define exampleSolution`);
     assert.match(
       config.cta,
-      /30-second preview.*reply with 'yes'/i,
-      `Sector ${sector} CTA must use low-friction 30-second preview`
+      /quick example/i,
+      `Sector ${sector} CTA must ask to send a quick example`
     );
   }
 });
 
-test('Unit 5.57: All 18 mock email bodies return 3 numbered points with zero forbidden spam words', () => {
+test('Unit 5.57: All 18 mock email bodies are concise WhatsApp-style DevCenter pitches with zero forbidden spam words', () => {
   const sectors = Object.keys(SECTOR_CONFIGS);
 
   for (const sector of sectors) {
@@ -173,10 +153,8 @@ test('Unit 5.57: All 18 mock email bodies return 3 numbered points with zero for
       website_url: 'https://acmetest.co.uk'
     }, { sector });
 
-    // Must have 1., 2., 3. numbered structure
-    assert.match(mock.body, /1\./, `Sector ${sector} mock email must contain Pillar 1`);
-    assert.match(mock.body, /2\./, `Sector ${sector} mock email must contain Pillar 2`);
-    assert.match(mock.body, /3\./, `Sector ${sector} mock email must contain Pillar 3`);
+    assert.ok(mock.body.includes('DevCenter, a dev agency'), `Sector ${sector} mock email must include DevCenter`);
+    assert.ok(!/(?:^|\n)\s*1\.\s/m.test(mock.body), `Sector ${sector} mock email must not use 3-pillar list`);
 
     // Verify zero forbidden spam words
     for (const forbidden of FORBIDDEN_SPAM_WORDS) {
@@ -193,16 +171,16 @@ test('Unit 5.57: All 18 mock email bodies return 3 numbered points with zero for
   }
 });
 
-test('Unit 5.57: buildPrompt enforces mandatory 3-pillar directive in prompt instructions', () => {
+test('Unit 5.57: buildPrompt enforces WhatsApp-style DevCenter directive in prompt instructions', () => {
   const prompt = buildPrompt({
     company_name: 'Omega Test Ltd',
     sic_codes: '47110'
   });
 
-  assert.ok(prompt.includes('3. Value Proposition (Must clearly present our 3 distinct growth pillars on separate lines):'));
-  assert.ok(prompt.includes('1) AI Social Media Autopilot'));
-  assert.ok(prompt.includes('2) 24/7 WhatsApp Booking Assistant'));
-  assert.ok(prompt.includes('3) Dynamic High-Speed Mobile Website & Booking Optimization'));
+  assert.ok(prompt.includes('DevCenter'));
+  assert.ok(prompt.includes('dev agency'));
+  assert.ok(prompt.includes('WhatsApp message'));
+  assert.ok(prompt.includes('45 and 80 words'));
 });
 
 test('Unit 5.57: FOLLOWUP_SECTOR_TEMPLATES covers all 18 sectors with 3-pillar alignment', () => {

@@ -73,7 +73,7 @@ test('Unit 5.79: generateFollowUpEmail includes quoted pitch in text and html fo
   // 3. Quoted text with "> " prefix
   assert.ok(email.text.includes('wrote:'));
   assert.ok(email.text.includes('> Hey Xhanluka,'));
-  assert.ok(email.text.includes('> I recently checked out Hubdub Camper'));
+  assert.ok(email.text.includes('> Saw Hubdub Camper'));
   assert.ok(email.quotedText.length > 0, 'quotedText field must be populated');
 
   // 4. HTML blockquote present
