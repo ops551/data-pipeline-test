@@ -359,17 +359,21 @@ async function runEnrichment(options = {}) {
         } catch(e) {}
       }
       
+      const verifyEmailFn = options.verifyEmailFn || verifyEmail;
+      const hasValidMxFn = options.hasValidMxFn || hasValidMx;
+      const checkCatchAllFn = options.checkCatchAllFn || checkCatchAll;
+
       let isCatchAll = false;
       let catchAllUnknown = false;
       if (domain) {
-        const catchAllCheck = await checkCatchAll(domain);
+        const catchAllCheck = await checkCatchAllFn(domain);
         isCatchAll = catchAllCheck.isCatchAll;
         catchAllUnknown = catchAllCheck.unknown;
       }
 
       let hadExhaustedEmail = false;
       const trackingVerifyEmail = async (email) => {
-        const res = await verifyEmail(email);
+        const res = await verifyEmailFn(email);
         if (res && res.reason === 'all_apis_exhausted') {
           hadExhaustedEmail = true;
         }
@@ -494,11 +498,35 @@ async function runEnrichment(options = {}) {
            }
          }
          
-         if (bestGeneric) {
+         let verifiedByProbe = false;
+         if (!bestGeneric && domain && !isCatchAll && !hadExhaustedEmail) {
+           const domainHasMx = await hasValidMxFn(domain);
+           if (domainHasMx) {
+             for (const prefix of ['info', 'hello', 'sales', 'contact']) {
+               const candidateGeneric = `${prefix}@${domain}`;
+               const probeRes = await trackingVerifyEmail(candidateGeneric);
+               const isTrustedProbe = Boolean(
+                 probeRes &&
+                 probeRes.status === 'valid_domain' &&
+                 TRUSTED_DELIVERABILITY_STATUSES.has(String(probeRes.reason || '').trim().toLowerCase())
+               );
+               if (isTrustedProbe) {
+                 bestGeneric = candidateGeneric;
+                 vStatus = probeRes.reason || 'quickemailverification';
+                 verifiedByProbe = true;
+                 console.log(`  Verified common business inbox via MX+API probe: ${bestGeneric} (${vStatus})`);
+                 break;
+               }
+               if (hadExhaustedEmail) break;
+             }
+           }
+         }
+
+         if (bestGeneric && !verifiedByProbe) {
            let domainIsCatchAll = isCatchAll;
            const genericDomain = (bestGeneric.split('@')[1] || '').toLowerCase();
            if (!domainIsCatchAll && genericDomain && genericDomain !== domain) {
-             const catchAllCheck = await checkCatchAll(genericDomain);
+             const catchAllCheck = await checkCatchAllFn(genericDomain);
              domainIsCatchAll = catchAllCheck.isCatchAll;
            }
 
@@ -507,14 +535,14 @@ async function runEnrichment(options = {}) {
              (validCandidates && validCandidates.includes(bestGeneric))
            );
 
-           const mxValid = await hasValidMx(genericDomain);
+           const mxValid = await hasValidMxFn(genericDomain);
 
            if (!mxValid) {
              console.log(`  Extracted generic email ${bestGeneric} domain has no valid MX records. Discarding.`);
              bestGeneric = '';
              vStatus = '';
            } else {
-             const v = await verifyEmail(bestGeneric);
+             const v = await verifyEmailFn(bestGeneric);
              if (v && v.reason === 'all_apis_exhausted') {
                hadExhaustedEmail = true;
              }

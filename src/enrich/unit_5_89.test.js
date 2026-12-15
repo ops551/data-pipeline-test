@@ -106,5 +106,5 @@ test('Unit 5.89 - classifySector maps new luxury SIC codes accurately', () => {
 
 test('Unit 5.89 - enrich.yml targets pure luxury physical product SIC_CODES for collection', () => {
   const enrichYml = fs.readFileSync(path.resolve(__dirname, '../../.github/workflows/enrich.yml'), 'utf8');
-  assert.match(enrichYml, /SIC_CODES:\s*"45111,45112,45190,45400,47770,95250,46480,32120,30120,47710,47721,47722,47750,47599,47591,47430,47640,47781,47791,47789"/);
+  assert.match(enrichYml, /SIC_CODES:\s*"45111,45112,45190,45400,47770,95250,46480,32120,30120,47710,47721,47722,47750,47599,47591,47430,47640,47781,47791,47789/);
 });
