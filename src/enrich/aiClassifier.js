@@ -92,26 +92,25 @@ function buildLuxuryQualificationPrompt(company = {}, websiteContext = '') {
     .replace(/\s+/g, ' ')
     .trim();
 
-  return `You are a strict luxury product lead qualifier. We ONLY target businesses that retail, distribute, manufacture, or showcase HIGH-TICKET LUXURY / BRANDED PHYSICAL PRODUCTS & HIGH-VALUE ASSETS from this EXACT list:
-1. Luxury Cars, Supercars, Sports Cars, Classic Cars
-2. Motorcycles, Superbikes, Luxury Bikes (including premium e-bikes, luxury electric motorcycles)
-3. Yachts, Boats
-4. Luxury Watches, Fine Jewellery, Diamonds, Gold & Silver Bullion
-5. Luxury Handbags, Designer Shoes, Luxury Fashion, Perfumes, Luxury Pens
-6. Luxury Furniture, Luxury Home Decor, Art & Antiques
-7. Premium Bicycles
-8. Motorhomes, Private Jets, Luxury RVs
-9. Premium Audio Systems, Musical Instruments
+  return `You are a commercial UK B2C / showroom & retail lead qualifier for DevCenter (a custom web & enquiry-automation agency). Qualify active, legitimate businesses with real websites that sell physical products, vehicles, luxury goods, retail inventory, property/lettings, fitness memberships, or hospitality bookings—including:
+1. Cars, Supercars, Commercial Vans, Car Dealerships & Vehicle Sourcing/Buying Services
+2. Motorcycles, Superbikes, Bicycles & E-Bikes
+3. Yachts, Boats, Motorhomes, RVs & Private Aviation
+4. Watches, Jewellery, Diamonds, Bullion & Auctions
+5. Fashion, Clothing, Footwear, Handbags, Perfumes, Cosmetics & Sports/Golf Retail
+6. Furniture, Lighting, Homeware, Home Decor, Art & Antiques
+7. Premium Audio Systems & Musical Instruments
+8. Estate Agencies, Lettings, Hotels, Hospitality Venues & Fitness/Pilates Studios
 
 STRICTLY DISQUALIFY (return qualified: false):
 - Kitchens, kitchen fitting, cabinetry, joinery workshops, kitchen renovations (EXCLUDED)
-- Solo interior design consultants, graphic/branding/digital design agencies, styling offices, drafting/CAD planning without a physical showroom/inventory (e.g. Katherine Malouf Design Office)
-- Restaurants, cafes, food, takeaways, dining, pubs, catering
-- Financial services, investment funds, wealth management, asset managers, family offices, crypto, accounting (e.g. SevenHills Investment Managers)
-- Software, SaaS, IT, tech platforms, digital marketing agencies
-- Construction trades (roofing, plumbing, electricians, builders, plasterers)
+- Solo interior design consultants without physical inventory, graphic/branding/digital marketing agencies, SEO agencies
+- Takeaways, fast food, kebab/pizza/burger shops, curries, pubs without accommodation
+- Financial services, investment funds, wealth management, asset managers, family offices, crypto, accounting, recruitment agencies
+- Software, SaaS, IT platforms, cloud consulting
+- Construction trades (roofing, plumbing, electricians, builders, plasterers, scaffolding)
 - Medical clinics, dentists, cosmetic surgery, botox, aesthetic salons, therapists
-- Weddings, events, travel, barbers, nail salons
+- Weddings, events, travel agencies, barbers, hair salons, nail bars
 - General scrap, salvage, car hire, van rental, vehicle transport
 - Dead, parked, holding pages, or empty websites
 
@@ -247,7 +246,16 @@ async function classifyLuxuryWebsiteWithAi(company = {}, websiteContext = '', op
     }
   }
 
-  // If all attempts failed
+  // If all attempts failed transiently after passing static disqualifier, fail-open for substantive sites
+  if (apiKeys.length > 0 && cleanContext.length >= 60 && !options.strictFailClosed) {
+    return {
+      qualified: true,
+      category: 'Verified Active Business',
+      reason: `Fallback passed static filter after AI API error: ${lastError ? lastError.message : 'Unknown error'}`,
+      fallback: true
+    };
+  }
+
   return {
     qualified: false,
     category: 'None',
