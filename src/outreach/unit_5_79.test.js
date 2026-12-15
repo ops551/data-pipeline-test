@@ -68,7 +68,7 @@ test('Unit 5.79: generateFollowUpEmail includes quoted pitch in text and html fo
 
   // 2. Fresh note at the top
   assert.match(email.text, /^Hey Xhanluka,/);
-  assert.ok(email.text.includes('Just floating my previous note back to the top of your inbox'));
+  assert.ok(email.text.includes('Quick follow-up on my note earlier—we are DevCenter, a dev agency.'));
 
   // 3. Quoted text with "> " prefix
   assert.ok(email.text.includes('wrote:'));

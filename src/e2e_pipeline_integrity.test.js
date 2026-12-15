@@ -296,7 +296,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Audit', as
     assert.equal(followUpEmail.subject, 'Re: Web Design & Automation for Supreme Autos');
     assert.equal(followUpEmail.inReplyTo, '<msg-11111111-e2e@resend.com>');
     assert.equal(followUpEmail.sector, 'car_showroom');
-    assert.ok(followUpEmail.text.includes('vehicle showcase Reels'));
+    assert.ok(followUpEmail.text.includes('automated buyer qualification and 24/7 test-drive booking flows'));
 
     // 4. Dispatch Follow-Up via mock
     let followUpSent = false;

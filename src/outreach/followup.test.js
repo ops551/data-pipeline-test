@@ -339,9 +339,9 @@ test('generateFollowUpEmail crafts Touch 2 (Quick Bump) for Non-Tech Persona', (
 
   // Content verification
   assert.match(email.text, /^Hey Sarah,/);
-  assert.match(email.text, /floating my previous note back to the top/);
-  assert.match(email.text, /dish highlight Reels, daily special Stories, and 24\/7 WhatsApp table reservations/);
-  assert.match(email.text, /Worth a brief 5-minute chat/);
+  assert.match(email.text, /Quick follow-up on my note earlier—we are DevCenter, a dev agency/);
+  assert.match(email.text, /automated private dining enquiries and 24\/7 WhatsApp table bookings/);
+  assert.match(email.text, /Worth sending that over\?/);
 
   // Signature trust verification
   assert.match(email.text, /Web Design & Business Automation/);
@@ -368,7 +368,7 @@ test('generateFollowUpEmail crafts Touch 2 (Quick Bump) for Tech Persona', () =>
   assert.equal(email.isTech, true);
   assert.match(email.text, /^Hey Alex,/);
   assert.match(email.text, /buried under client deadlines/);
-  assert.match(email.text, /backend API integrations and workload overflow/);
+  assert.match(email.text, /handling backend API integrations and engineering overflow/);
   assert.match(email.text, /Backend & Automation Developer/);
 });
 
@@ -393,7 +393,7 @@ test('generateFollowUpEmail crafts Touch 3 (Breakup Note) with polite closure', 
   assert.match(email.text, /^Hey Apex Architecture,/);
   assert.match(email.text, /closing the loop/);
   assert.match(email.text, /will not follow up further/);
-  assert.match(email.text, /feel free to reach out anytime/);
+  assert.match(email.text, /feel free to reply anytime/);
 });
 
 // -----------------------------------------------------------------------------

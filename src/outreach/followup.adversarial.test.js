@@ -676,7 +676,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'car_showroom',
       expectedIsTech: false,
-      expectedTouch2Text: /automating vehicle showcase Reels, social scheduling, and 24\/7 test-drive bookings/i
+      expectedTouch2Text: /automated buyer qualification and 24\/7 test-drive booking flows/i
     },
     {
       candidate: {
@@ -690,7 +690,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'bike_showroom',
       expectedIsTech: false,
-      expectedTouch2Text: /bike walkaround Reels, exhaust sound clips, and automated test-ride bookings/i
+      expectedTouch2Text: /automated rider enquiry capture and calendar test-ride bookings/i
     },
     {
       candidate: {
@@ -704,7 +704,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'dentistry',
       expectedIsTech: false,
-      expectedTouch2Text: /smile makeover reveal Reels, patient review Stories, and assessment bookings/i
+      expectedTouch2Text: /after-hours cosmetic enquiry capture and smile assessment booking/i
     },
     {
       candidate: {
@@ -718,7 +718,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'fitness',
       expectedIsTech: false,
-      expectedTouch2Text: /transformation Reels, daily motivation Stories, and automated trial pass bookings/i
+      expectedTouch2Text: /automated trial pass sign-ups and WhatsApp member onboarding/i
     },
     {
       candidate: {
@@ -732,7 +732,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'pet_grooming',
       expectedIsTech: false,
-      expectedTouch2Text: /grooming transformation Reels, daily salon Stories, and 24\/7 WhatsApp slot booking/i
+      expectedTouch2Text: /automated breed sizing intake and 24\/7 WhatsApp appointment booking/i
     },
     {
       candidate: {
@@ -746,7 +746,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'tech',
       expectedIsTech: true,
-      expectedTouch2Text: /handling backend API integrations and workload overflow/i
+      expectedTouch2Text: /handling backend API integrations and engineering overflow/i
     }
   ];
 
@@ -755,7 +755,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
     assert.equal(email.sector, tc.expectedSector, `Expected sector ${tc.expectedSector} but got ${email.sector}`);
     assert.equal(email.isTech, tc.expectedIsTech, `Expected isTech ${tc.expectedIsTech} but got ${email.isTech}`);
     assert.match(email.text, tc.expectedTouch2Text);
-    assert.match(email.text, /Worth a brief 5-minute chat sometime this week\?/);
+    assert.match(email.text, /Worth sending that over\?/);
     // Strictly zero WhatsApp in signature
     assert.doesNotMatch(email.text, /WhatsApp:/i);
     assert.doesNotMatch(email.text, /\+880/);
@@ -774,7 +774,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
   const emailTouch3 = generateFollowUpEmail(watchCandidateTouch3);
   assert.equal(emailTouch3.sector, 'watch_showroom');
   assert.equal(emailTouch3.due_touch, 3);
-  assert.match(emailTouch3.text, /timepiece showcase automation & private boutique viewing systems/i);
+  assert.match(emailTouch3.text, /collector enquiry automation and private boutique viewing systems/i);
   assert.match(emailTouch3.text, /closing the loop/i);
   assert.match(emailTouch3.text, /will not follow up further/i);
   assert.doesNotMatch(emailTouch3.text, /WhatsApp:/i);
