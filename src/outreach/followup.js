@@ -33,147 +33,147 @@ const TOUCH_INTERVALS = Object.freeze({
 const FOLLOWUP_SECTOR_TEMPLATES = Object.freeze({
   car_showroom: Object.freeze({
     sector: 'car_showroom',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'automating vehicle showcase Reels, social scheduling, and 24/7 test-drive bookings',
-    hook: 'automating vehicle showcase Reels, social scheduling, and 24/7 test-drive bookings',
-    breakupPhrase: 'vehicle showcase automation & test-drive booking systems',
-    touch3Phrase: 'vehicle showcase automation & test-drive booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated buyer qualification and 24/7 test-drive booking flows',
+    hook: 'automated buyer qualification and 24/7 test-drive booking flows',
+    breakupPhrase: 'vehicle enquiry automation and test-drive booking systems',
+    touch3Phrase: 'vehicle enquiry automation and test-drive booking systems'
   }),
   watch_showroom: Object.freeze({
     sector: 'watch_showroom',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'macro wrist-roll video Reels, social scheduling, and private VIP boutique viewings',
-    hook: 'macro wrist-roll video Reels, social scheduling, and private VIP boutique viewings',
-    breakupPhrase: 'timepiece showcase automation & private boutique viewing systems',
-    touch3Phrase: 'timepiece showcase automation & private boutique viewing systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'private boutique viewing booking and automated collector enquiry capture',
+    hook: 'private boutique viewing booking and automated collector enquiry capture',
+    breakupPhrase: 'collector enquiry automation and private boutique viewing systems',
+    touch3Phrase: 'collector enquiry automation and private boutique viewing systems'
   }),
   bike_showroom: Object.freeze({
     sector: 'bike_showroom',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'bike walkaround Reels, exhaust sound clips, and automated test-ride bookings',
-    hook: 'bike walkaround Reels, exhaust sound clips, and automated test-ride bookings',
-    breakupPhrase: 'motorbike showcase automation & test-ride booking systems',
-    touch3Phrase: 'motorbike showcase automation & test-ride booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated rider enquiry capture and calendar test-ride bookings',
+    hook: 'automated rider enquiry capture and calendar test-ride bookings',
+    breakupPhrase: 'rider enquiry automation and test-ride booking systems',
+    touch3Phrase: 'rider enquiry automation and test-ride booking systems'
   }),
   detailing: Object.freeze({
     sector: 'detailing',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: '50/50 paint correction Reels, ceramic coating showcases, and 24/7 WhatsApp bay booking',
-    hook: '50/50 paint correction Reels, ceramic coating showcases, and 24/7 WhatsApp bay booking',
-    breakupPhrase: 'detailing studio content automation & WhatsApp slot booking',
-    touch3Phrase: 'detailing studio content automation & WhatsApp slot booking'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated package Q&A and 24/7 WhatsApp bay slot booking',
+    hook: 'automated package Q&A and 24/7 WhatsApp bay slot booking',
+    breakupPhrase: 'detailing studio workflow automation and WhatsApp slot booking',
+    touch3Phrase: 'detailing studio workflow automation and WhatsApp slot booking'
   }),
   aesthetics_clinic: Object.freeze({
     sector: 'aesthetics_clinic',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'treatment transformation Reels, open cancellation Stories, and consultation bookings',
-    hook: 'treatment transformation Reels, open cancellation Stories, and consultation bookings',
-    breakupPhrase: 'aesthetic clinic growth automation & consultation booking systems',
-    touch3Phrase: 'aesthetic clinic growth automation & consultation booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated treatment triage and direct consultation booking workflows',
+    hook: 'automated treatment triage and direct consultation booking workflows',
+    breakupPhrase: 'aesthetic clinic booking automation and consultation workflows',
+    touch3Phrase: 'aesthetic clinic booking automation and consultation workflows'
   }),
   dentistry: Object.freeze({
     sector: 'dentistry',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'smile makeover reveal Reels, patient review Stories, and assessment bookings',
-    hook: 'smile makeover reveal Reels, patient review Stories, and assessment bookings',
-    breakupPhrase: 'dental practice patient booking & smile transformation showcases',
-    touch3Phrase: 'dental practice patient booking & smile transformation showcases'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'after-hours cosmetic enquiry capture and smile assessment booking',
+    hook: 'after-hours cosmetic enquiry capture and smile assessment booking',
+    breakupPhrase: 'dental practice patient booking and assessment automation',
+    touch3Phrase: 'dental practice patient booking and assessment automation'
   }),
   kitchen_interior: Object.freeze({
     sector: 'kitchen_interior',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'room reveal Reels, craftsmanship Stories, and home design visit bookings',
-    hook: 'room reveal Reels, craftsmanship Stories, and home design visit bookings',
-    breakupPhrase: 'bespoke interior project showcases & design visit automation',
-    touch3Phrase: 'bespoke interior project showcases & design visit automation'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated project intake and home design visit booking flows',
+    hook: 'automated project intake and home design visit booking flows',
+    breakupPhrase: 'bespoke interior intake automation and design visit scheduling',
+    touch3Phrase: 'bespoke interior intake automation and design visit scheduling'
   }),
   estate_agent: Object.freeze({
     sector: 'estate_agent',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'property walkthrough Reels, listing Stories, and automated viewing bookings',
-    hook: 'property walkthrough Reels, listing Stories, and automated viewing bookings',
-    breakupPhrase: 'property walkthrough automation & viewing booking systems',
-    touch3Phrase: 'property walkthrough automation & viewing booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated listing enquiry routing and calendar viewing bookings',
+    hook: 'automated listing enquiry routing and calendar viewing bookings',
+    breakupPhrase: 'property enquiry automation and viewing booking systems',
+    touch3Phrase: 'property enquiry automation and viewing booking systems'
   }),
   fitness: Object.freeze({
     sector: 'fitness',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'transformation Reels, daily motivation Stories, and automated trial pass bookings',
-    hook: 'transformation Reels, daily motivation Stories, and automated trial pass bookings',
-    breakupPhrase: 'fitness studio member acquisition & trial pass booking automation',
-    touch3Phrase: 'fitness studio member acquisition & trial pass booking automation'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated trial pass sign-ups and WhatsApp member onboarding',
+    hook: 'automated trial pass sign-ups and WhatsApp member onboarding',
+    breakupPhrase: 'fitness studio lead capture and trial booking automation',
+    touch3Phrase: 'fitness studio lead capture and trial booking automation'
   }),
   wedding_events: Object.freeze({
     sector: 'wedding_events',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'cinematic wedding highlight Reels, date availability checker, and viewing bookings',
-    hook: 'cinematic wedding highlight Reels, date availability checker, and viewing bookings',
-    breakupPhrase: 'wedding venue showcase automation & date booking systems',
-    touch3Phrase: 'wedding venue showcase automation & date booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'live date availability checks and automated venue viewing bookings',
+    hook: 'live date availability checks and automated venue viewing bookings',
+    breakupPhrase: 'wedding venue availability automation and date booking systems',
+    touch3Phrase: 'wedding venue availability automation and date booking systems'
   }),
   pet_grooming: Object.freeze({
     sector: 'pet_grooming',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'grooming transformation Reels, daily salon Stories, and 24/7 WhatsApp slot booking',
-    hook: 'grooming transformation Reels, daily salon Stories, and 24/7 WhatsApp slot booking',
-    breakupPhrase: 'pet grooming appointment automation & salon showcase systems',
-    touch3Phrase: 'pet grooming appointment automation & salon showcase systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated breed sizing intake and 24/7 WhatsApp appointment booking',
+    hook: 'automated breed sizing intake and 24/7 WhatsApp appointment booking',
+    breakupPhrase: 'pet grooming appointment automation and intake systems',
+    touch3Phrase: 'pet grooming appointment automation and intake systems'
   }),
   ecommerce: Object.freeze({
     sector: 'ecommerce',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'product showcase Reels, 24/7 WhatsApp cart recovery, and mobile checkout speed',
-    hook: 'product showcase Reels, 24/7 WhatsApp cart recovery, and mobile checkout speed',
-    breakupPhrase: 'e-commerce showcase Reels & WhatsApp checkout recovery systems',
-    touch3Phrase: 'e-commerce showcase Reels & WhatsApp checkout recovery systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: '24/7 WhatsApp buyer Q&A, checkout recovery, and mobile storefront speed',
+    hook: '24/7 WhatsApp buyer Q&A, checkout recovery, and mobile storefront speed',
+    breakupPhrase: 'e-commerce conversion fixes and WhatsApp checkout recovery systems',
+    touch3Phrase: 'e-commerce conversion fixes and WhatsApp checkout recovery systems'
   }),
   trades: Object.freeze({
     sector: 'trades',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'before-and-after job Reels, 24/7 on-site WhatsApp quoting, and seamless mobile job booking',
-    hook: 'before-and-after job Reels, 24/7 on-site WhatsApp quoting, and seamless mobile job booking',
-    breakupPhrase: 'trade showcase Reels & 24/7 WhatsApp estimate booking systems',
-    touch3Phrase: 'trade showcase Reels & 24/7 WhatsApp estimate booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: '24/7 on-site WhatsApp estimate capture and mobile job booking',
+    hook: '24/7 on-site WhatsApp estimate capture and mobile job booking',
+    breakupPhrase: 'trade workflow automation and 24/7 WhatsApp estimate booking systems',
+    touch3Phrase: 'trade workflow automation and 24/7 WhatsApp estimate booking systems'
   }),
   hospitality: Object.freeze({
     sector: 'hospitality',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'dish highlight Reels, daily special Stories, and 24/7 WhatsApp table reservations',
-    hook: 'dish highlight Reels, daily special Stories, and 24/7 WhatsApp table reservations',
-    breakupPhrase: 'dining showcase Reels & WhatsApp table reservation systems',
-    touch3Phrase: 'dining showcase Reels & WhatsApp table reservation systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: 'automated private dining enquiries and 24/7 WhatsApp table bookings',
+    hook: 'automated private dining enquiries and 24/7 WhatsApp table bookings',
+    breakupPhrase: 'hospitality enquiry automation and WhatsApp table reservation systems',
+    touch3Phrase: 'hospitality enquiry automation and WhatsApp table reservation systems'
   }),
   healthcare: Object.freeze({
     sector: 'healthcare',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'patient education Reels, 24/7 WhatsApp appointment bookings, and intake form automation',
-    hook: 'patient education Reels, 24/7 WhatsApp appointment bookings, and intake form automation',
-    breakupPhrase: 'clinic educational Reels & 24/7 WhatsApp patient booking systems',
-    touch3Phrase: 'clinic educational Reels & 24/7 WhatsApp patient booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: '24/7 WhatsApp appointment booking and digital patient intake automation',
+    hook: '24/7 WhatsApp appointment booking and digital patient intake automation',
+    breakupPhrase: 'clinic digital intake and 24/7 WhatsApp patient booking systems',
+    touch3Phrase: 'clinic digital intake and 24/7 WhatsApp patient booking systems'
   }),
   b2b: Object.freeze({
     sector: 'b2b',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'insight Reels, 24/7 WhatsApp consultation booking, and automated client onboarding',
-    hook: 'insight Reels, 24/7 WhatsApp consultation booking, and automated client onboarding',
-    breakupPhrase: 'firm case study Reels & client onboarding automation',
-    touch3Phrase: 'firm case study Reels & client onboarding automation'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: '24/7 WhatsApp consultation booking and automated client onboarding',
+    hook: '24/7 WhatsApp consultation booking and automated client onboarding',
+    breakupPhrase: 'client intake portals and onboarding automation',
+    touch3Phrase: 'client intake portals and onboarding automation'
   }),
   tech: Object.freeze({
     sector: 'tech',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried under client deadlines.',
-    touch2Hook: 'handling backend API integrations and workload overflow',
-    hook: 'handling backend API integrations and workload overflow',
-    breakupPhrase: 'backend automation & API integrations',
-    touch3Phrase: 'backend automation & API integrations'
+    touch2Intro: 'Quick follow-up on my note earlier—still buried under client deadlines? We are DevCenter, a dev agency.',
+    touch2Hook: 'handling backend API integrations and engineering overflow',
+    hook: 'handling backend API integrations and engineering overflow',
+    breakupPhrase: 'backend automation and API integrations',
+    touch3Phrase: 'backend automation and API integrations'
   }),
   general: Object.freeze({
     sector: 'general',
-    touch2Intro: 'Just floating my previous note back to the top of your inbox in case it got buried.',
-    touch2Hook: 'showcase Reels, 24/7 WhatsApp enquiry booking, and fast mobile website conversion',
-    hook: 'showcase Reels, 24/7 WhatsApp enquiry booking, and fast mobile website conversion',
-    breakupPhrase: 'service showcase Reels & WhatsApp appointment booking systems',
-    touch3Phrase: 'service showcase Reels & WhatsApp appointment booking systems'
+    touch2Intro: 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.',
+    touch2Hook: '24/7 WhatsApp enquiry booking and fast mobile website conversion',
+    hook: '24/7 WhatsApp enquiry booking and fast mobile website conversion',
+    breakupPhrase: 'custom web workflows and WhatsApp appointment booking systems',
+    touch3Phrase: 'custom web workflows and WhatsApp appointment booking systems'
   })
 });
 
@@ -587,38 +587,47 @@ function generateFollowUpEmail(candidate, options = {}) {
   let body = '';
   if (touch === 2) {
     const defaultIntro = isTech
-      ? 'Just floating my previous note back to the top of your inbox in case it got buried under client deadlines.'
-      : 'Just floating my previous note back to the top of your inbox in case it got buried.';
+      ? 'Quick follow-up on my note earlier—still buried under client deadlines? We are DevCenter, a dev agency.'
+      : 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.';
     const intro = sectorTemplate.touch2Intro || defaultIntro;
     const hook = sectorTemplate.touch2Hook || sectorTemplate.hook;
     const qualifier = isTech ? 'if relevant' : 'if helpful';
 
     body = [
       intro,
-      `Would love to share a quick 2-minute overview on ${hook} ${qualifier}.`,
-      'Worth a brief 5-minute chat sometime this week?'
+      `Happy to share a 1-page example of how we build ${hook} ${qualifier}.`,
+      'Worth sending that over?'
     ].join('\n\n');
   } else {
     // Touch 3: Breakup Note
     const defaultBreakup = isTech
-      ? 'backend automation & API integrations'
-      : 'web infrastructure & business automation';
+      ? 'backend automation and API integrations'
+      : 'custom web workflows and enquiry automation';
     const breakupPhrase = sectorTemplate.breakupPhrase || sectorTemplate.touch3Phrase || defaultBreakup;
 
     body = [
-      'Wanted to follow up one last time before closing the loop. I realize you might be focused on other priorities right now, so I will not follow up further.',
-      `If you ever need a hand with ${breakupPhrase} down the road, feel free to reach out anytime.`
+      'Quick final note from DevCenter before closing the loop—I know priorities fill up fast, so I will not follow up further.',
+      `If you ever need help with ${breakupPhrase} down the line, feel free to reply anytime.`
     ].join('\n\n');
   }
 
   const senderName = options.senderName || 'Nahid';
   const roleTitle = isTech ? 'Backend & Automation Developer' : 'Web Design & Business Automation';
+  const portfolioUrl = options.website !== undefined
+    ? options.website
+    : (process.env.PORTFOLIO_URL !== undefined
+      ? process.env.PORTFOLIO_URL
+      : (process.env.SENDER_WEBSITE !== undefined
+        ? process.env.SENDER_WEBSITE
+        : 'https://nahid-yf63.onrender.com/'));
   const signatureLines = [
     'Best regards,',
     senderName,
-    roleTitle,
-    'Portfolio: https://nahid-yf63.onrender.com/'
+    roleTitle
   ];
+  if (portfolioUrl && String(portfolioUrl).trim()) {
+    signatureLines.push(`Portfolio: ${String(portfolioUrl).trim()}`);
+  }
   const signature = signatureLines.join('\n');
 
   const freshText = `${greeting}\n\n${body}\n\n${signature}`;
@@ -642,7 +651,7 @@ function generateFollowUpEmail(candidate, options = {}) {
 
     if (priorBody && priorBody.trim()) {
       const priorDate = candidate.touch1_sent_at || leadRec.sent_at || candidate.touch2_sent_at || options.previousSentAt;
-      const priorSenderEmail = options.previousSenderEmail || options.senderEmail || leadRec.sender_account || 'nahid@nahid.usasocialhubofficial.com';
+      const priorSenderEmail = options.previousSenderEmail || options.senderEmail || leadRec.sender_account || 'founder@engineers.nahidbuilds.cloud';
       const cleanSenderEmail = String(priorSenderEmail).replace(/^.*<([^>]+)>.*$/, '$1').trim();
       const attribution = formatAttribution(priorDate, senderName, cleanSenderEmail);
 
@@ -675,6 +684,25 @@ function generateFollowUpEmail(candidate, options = {}) {
     isTech,
     sector
   };
+}
+
+function getFollowUpAttachments(candidate, options = {}, env = process.env) {
+  if (!candidate || candidate.due_touch !== 2 || options.includeAttachment === false) {
+    return undefined;
+  }
+  const rawPath = options.attachmentPath || (env && env.FOLLOWUP_ATTACHMENT_PATH) || '';
+  if (!rawPath || !String(rawPath).trim()) {
+    return undefined;
+  }
+  const resolved = path.isAbsolute(rawPath) ? rawPath : path.join(process.cwd(), rawPath);
+  if (!fs.existsSync(resolved)) {
+    return undefined;
+  }
+  return [{
+    filename: path.basename(resolved),
+    path: resolved,
+    contentType: resolved.toLowerCase().endsWith('.pdf') ? 'application/pdf' : undefined
+  }];
 }
 
 function getDailyFollowUpCount(followUpsPath = DEFAULT_FOLLOWUPS_PATH, now = new Date()) {
@@ -856,6 +884,7 @@ async function runFollowUpPipeline(options = {}, deps = {}) {
       const activeAccount = pool[currentAccountIndex];
       try {
         logger.log(`[FollowUp] [${i + 1}/${candidates.length}] Sending Touch ${candidate.due_touch} (Follow-up #${candidate.followup_number}) to ${recipient} via [Account #${currentAccountIndex + 1}: ${activeAccount.from}]...`);
+        const attachments = getFollowUpAttachments(candidate, options, env);
         const sendResult = await sendEmailFn(
           {
             to: recipient,
@@ -865,6 +894,7 @@ async function runFollowUpPipeline(options = {}, deps = {}) {
             inReplyTo: emailData.inReplyTo,
             references: emailData.references,
             enableHtml: true, // Enables Resend 1x1 Open Tracking Pixel injection!
+            ...(attachments ? { attachments } : {}),
             headers: {
               'X-Campaign': 'uk-companies-followup',
               'X-Touch-Number': String(candidate.due_touch),
@@ -973,5 +1003,6 @@ module.exports = {
   formatAttribution,
   formatFollowUpHtml,
   generateFollowUpEmail,
+  getFollowUpAttachments,
   runFollowUpPipeline
 };

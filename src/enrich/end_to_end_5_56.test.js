@@ -850,14 +850,14 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
 
         // Touch 2 Intro
         assert.ok(
-          followUp.text.includes('Just floating my previous note back to the top of your inbox in case it got buried.'),
-          'Must include standard Touch 2 bump intro'
+          followUp.text.includes('Quick follow-up on my note earlier—we are DevCenter, a dev agency.'),
+          'Must include DevCenter Touch 2 bump intro'
         );
 
         // Touch 2 Call to Action
         assert.ok(
-          followUp.text.includes('Worth a brief 5-minute chat sometime this week?'),
-          'Must include soft 5-minute chat CTA'
+          followUp.text.includes('Worth sending that over?'),
+          'Must include soft example CTA'
         );
 
         // Anti-spam signature: Nahid, Web Design & Business Automation, Website, GitHub, NO WhatsApp
@@ -875,18 +875,18 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
       // Specific Sub-Niche Touch 2 Hooks
       // Car showroom hook
       assert.ok(
-        generatedFollowUps[0].text.includes('automating vehicle showcase Reels, social scheduling, and 24/7 test-drive bookings'),
-        'Car showroom follow-up must contain vehicle showcase Reels & test-drive hook'
+        generatedFollowUps[0].text.includes('automated buyer qualification and 24/7 test-drive booking flows'),
+        'Car showroom follow-up must contain buyer qualification & test-drive hook'
       );
       // Fine dining restaurant hook
       assert.ok(
-        generatedFollowUps[1].text.includes('dish highlight Reels, daily special Stories, and 24/7 WhatsApp table reservations'),
-        'Restaurant follow-up must contain dining Reels & table reservation hook'
+        generatedFollowUps[1].text.includes('automated private dining enquiries and 24/7 WhatsApp table bookings'),
+        'Restaurant follow-up must contain dining & table reservation hook'
       );
       // Watch atelier hook
       assert.ok(
-        generatedFollowUps[2].text.includes('macro wrist-roll video Reels, social scheduling, and private VIP boutique viewings'),
-        'Watch atelier follow-up must contain wrist-roll Reels & VIP boutique viewing hook'
+        generatedFollowUps[2].text.includes('private boutique viewing booking and automated collector enquiry capture'),
+        'Watch atelier follow-up must contain collector enquiry & VIP boutique viewing hook'
       );
 
       // Step 6.3: Execute simulated follow-up pipeline run

@@ -29,6 +29,13 @@ function stripExternalLinks(content) {
   protect(/(?:WhatsApp(?:\s+number)?:\s*)?\+880\s*1615[- ]?753465(?!\d)/gi);
   // Protect official website (with boundary check)
   protect(/https?:\/\/(?:www\.)?nahid-yf63\.onrender\.com(?:\/)?(?=[\s<>"'/?#\)]|$)/gi);
+  protect(/https?:\/\/(?:www\.)?nahidbuilds\.cloud(?:\/[^\s<>"'\)]*)?/gi);
+  if (process.env.PORTFOLIO_URL) {
+    const escapedPortfolio = String(process.env.PORTFOLIO_URL).trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (escapedPortfolio) {
+      protect(new RegExp(escapedPortfolio, 'gi'));
+    }
+  }
   // Protect official GitHub (with boundary check)
   protect(/https?:\/\/(?:www\.)?github\.com\/Nahid625(?:\/)?(?=[\s<>"'/?#\)]|$)/gi);
 
