@@ -9,7 +9,7 @@ name: Enrichment Automation
         description: "Number of companies to enrich per run"
         required: false
         type: string
-        default: "50"
+        default: "120"
   repository_dispatch:
     types:
       - enrich-run
@@ -31,7 +31,7 @@ jobs:
 
     env:
       GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-      ENRICH_BATCH_SIZE: ${{ inputs.batch_size || '50' }}
+      ENRICH_BATCH_SIZE: ${{ inputs.batch_size || '120' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}

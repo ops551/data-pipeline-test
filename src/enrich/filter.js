@@ -82,6 +82,9 @@ function filterCandidates(
     const compNum = String(company.company_number || '').trim();
     if (!compNum || excludedNumbers.has(compNum)) continue;
 
+    const status = String(company.company_status || '').trim().toLowerCase();
+    if (status && status !== 'active') continue;
+
     const daysOld = getDaysOld(company.date_of_creation);
     if (daysOld < 0 || daysOld < minDaysOld || daysOld > maxDaysOld) continue;
 
@@ -93,6 +96,7 @@ function filterCandidates(
     
     candidates.push({
       ...company,
+      _daysOld: daysOld,
       agent_address: isAgent ? 'yes' : 'no'
     });
   }
@@ -108,8 +112,15 @@ function filterCandidates(
     'agent_address'
   ];
 
-  // Prioritize Tier 1 prime luxury physical product niches first (Rank 2 Showrooms/Assets > Rank 1 Luxury Retail > Rank 0 Legacy), then freshest candidates
+  // Prioritize recent active companies (<= 540 days old) ahead of stale >18m leftovers,
+  // then Tier 1 prime luxury physical product niches first (Rank 2 > Rank 1 > Rank 0), then freshest dates.
+  const FRESH_CUTOFF_DAYS = 540;
   candidates.sort((a, b) => {
+    const freshA = (typeof a._daysOld === 'number' && a._daysOld <= FRESH_CUTOFF_DAYS) ? 1 : 0;
+    const freshB = (typeof b._daysOld === 'number' && b._daysOld <= FRESH_CUTOFF_DAYS) ? 1 : 0;
+    if (freshB !== freshA) {
+      return freshB - freshA;
+    }
     const scoreA = getSicPriority(a.sic_codes);
     const scoreB = getSicPriority(b.sic_codes);
     if (scoreB !== scoreA) {
