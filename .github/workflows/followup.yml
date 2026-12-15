@@ -55,7 +55,7 @@ jobs:
       DISABLE_QUOTA_ALERTS: "true"
       QUOTA_ALERT_EMAIL: "off"
       DISABLE_ALERTS: "true"
-      PORTFOLIO_URL: ""
+      PORTFOLIO_URL: "https://nahidbuilds.cloud"
       FOLLOWUP_ATTACHMENT_PATH: "assets/devcenter-example.pdf"
       SMTP_PASS: ${{ secrets.SMTP_PASS }}
       IMAP_USER: ${{ secrets.SMTP_USER }}

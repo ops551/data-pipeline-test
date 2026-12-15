@@ -61,7 +61,7 @@ jobs:
       QUOTA_ALERT_EMAIL: "off"
       DISABLE_ALERTS: "true"
       ENABLE_HTML_EMAIL: "true"
-      PORTFOLIO_URL: ""
+      PORTFOLIO_URL: "https://nahidbuilds.cloud"
       OUTREACH_LIMIT: "1"
       OUTREACH_DRY_RUN: ${{ inputs.dry_run || 'false' }}
       TEST_EMAIL: ${{ github.event_name == 'workflow_dispatch' && inputs.test_email || '' }}
