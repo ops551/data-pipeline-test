@@ -192,7 +192,9 @@ async function runEnrichment(options = {}) {
                       p.includes('/team') ||
                       p.includes('/people') ||
                       p.includes('/leadership') ||
-                      p.includes('/staff')
+                      p.includes('/staff') ||
+                      p.includes('/get-in-touch') ||
+                      p.includes('/enquiry')
                     ) {
                       if (!/\.(jpg|jpeg|png|gif|webp|svg|pdf|css|js|woff|woff2)$/i.test(p)) {
                         subpageLinks.add(resolved.toString());
@@ -205,12 +207,12 @@ async function runEnrichment(options = {}) {
               const prioritized = [...subpageLinks].sort((a, b) => {
                 const score = (u) => {
                   if (u.includes('team') || u.includes('leadership')) return 3;
-                  if (u.includes('contact')) return 2;
+                  if (u.includes('contact') || u.includes('get-in-touch') || u.includes('enquiry')) return 2;
                   if (u.includes('about')) return 1;
                   return 0;
                 };
                 return score(b) - score(a);
-              }).slice(0, 2);
+              }).slice(0, 3);
 
               for (const subUrl of prioritized) {
                 console.log(`  Inspecting subpage: ${subUrl}`);

@@ -56,7 +56,7 @@ test('Unit 5.18: GitHub Actions Enrichment Workflow', async (t) => {
     const inputs = triggers.workflow_dispatch.inputs || {};
     assert.ok(inputs.batch_size, 'workflow_dispatch must declare batch_size input');
     assert.strictEqual(inputs.batch_size.type, 'string');
-    assert.strictEqual(inputs.batch_size.default, '50');
+    assert.strictEqual(inputs.batch_size.default, '120');
     assert.strictEqual(inputs.batch_size.required, false);
     assert.strictEqual(inputs.batch_size.description, 'Number of companies to enrich per run');
 
@@ -89,7 +89,7 @@ test('Unit 5.18: GitHub Actions Enrichment Workflow', async (t) => {
 
     const env = enrichJob.env || {};
     assert.strictEqual(env.GH_TOKEN, '${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}');
-    assert.strictEqual(env.ENRICH_BATCH_SIZE, "${{ inputs.batch_size || '50' }}");
+    assert.strictEqual(env.ENRICH_BATCH_SIZE, "${{ inputs.batch_size || '120' }}");
     assert.strictEqual(env.COMPANIES_HOUSE_API_KEY, '${{ secrets.COMPANIES_HOUSE_API_KEY }}');
     assert.strictEqual(env.DAYS_BACK_MIN, '30');
     assert.strictEqual(env.DAYS_BACK_MAX, '1460');

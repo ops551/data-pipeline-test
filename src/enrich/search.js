@@ -34,7 +34,13 @@ const DIRECTORY_DOMAINS = [
   'connells.co.uk',
   'countrywide.co.uk',
   'dentalplans.com',
-  'bark.com'
+  'bark.com',
+  'pappers.co.uk',
+  'northdata.de',
+  'northdata.com',
+  'companieshousedata.co.uk',
+  'companieslist.co.uk',
+  'globaldatabase.com'
 ];
 
 const SOCIAL_DOMAINS = [
@@ -127,6 +133,18 @@ function isBlocked(domain) {
   return false;
 }
 
+function wordMatchesDomain(word, domainSld) {
+  if (!word || !domainSld) return false;
+  if (domainSld.includes(word)) return true;
+  if (/^jewel(?:ler|lers|lery|ry|s)?$/i.test(word)) {
+    return domainSld.includes('jewel');
+  }
+  if (word.length > 4 && word.endsWith('s')) {
+    return domainSld.includes(word.slice(0, -1));
+  }
+  return false;
+}
+
 function isLikelyCompanyWebsite(domain, companyName) {
   if (!companyName || !domain) return false;
   if (isBlocked(domain)) return false;
@@ -159,9 +177,9 @@ function isLikelyCompanyWebsite(domain, companyName) {
   // 2. Multi-word match: If company has multiple core words, require at least 2 matching words
   // AND prevent generic industry-word overlap (e.g. "truecar.com" matching "TRUE NORTH CAR SALES LTD")
   if (coreWords.length >= 2) {
-    const matchingWords = coreWords.filter(w => d.includes(w));
+    const matchingWords = coreWords.filter(w => wordMatchesDomain(w, d));
     const distinctiveWords = coreWords.filter(w => !GENERIC_INDUSTRY_WORDS.has(w));
-    const matchingDistinctive = distinctiveWords.filter(w => d.includes(w));
+    const matchingDistinctive = distinctiveWords.filter(w => wordMatchesDomain(w, d));
     if (coreWords.length >= 3 && distinctiveWords.length >= 2 && matchingDistinctive.length < 2) {
       return false;
     }
@@ -303,21 +321,10 @@ function extractUkPostcode(address) {
   return match ? match[1].toUpperCase() : '';
 }
 
-async function searchCompany(scraper, company) {
-  const postCode = extractUkPostcode(company.registered_office_address);
-  const cleanAddr = company.registered_office_address || '';
-  const fallbackToken = cleanAddr ? cleanAddr.split(',').slice(-2, -1)[0]?.trim() : '';
-  const location = postCode || (fallbackToken && !/^(?:england|wales|scotland|united kingdom)$/i.test(fallbackToken) ? fallbackToken : '');
-  const query = `${company.company_name} ${location}`.trim();
-  
-  const res = await scraper.search(query);
-  
-  let has_website = false;
-  let websiteUrl = '';
-  const socialUrls = [];
-  
-  const links = Array.isArray(res?.links) ? res.links : (Array.isArray(res) ? res : []);
+function collectSearchLinks(links, companyName) {
   const websiteCandidates = [];
+  const socialUrls = [];
+
   for (const link of links) {
     if (isAdOrTrackingUrl(link)) continue;
     const domain = getDomain(link);
@@ -326,14 +333,56 @@ async function searchCompany(scraper, company) {
     if (isSocialOrDirectory(domain) && !domain.includes("gov.uk")) {
       socialUrls.push(link);
     } else if (!isDirectory(domain) && !domain.includes('gov.uk')) {
-      if (isLikelyCompanyWebsite(domain, company.company_name)) {
-        has_website = true;
+      if (isLikelyCompanyWebsite(domain, companyName)) {
         websiteCandidates.push({ link, domain });
       }
     }
   }
 
+  return { websiteCandidates, socialUrls };
+}
+
+async function searchCompany(scraper, company) {
+  const postCode = extractUkPostcode(company.registered_office_address);
+  const cleanAddr = company.registered_office_address || '';
+  const fallbackToken = cleanAddr ? cleanAddr.split(',').slice(-2, -1)[0]?.trim() : '';
+  const location = postCode || (fallbackToken && !/^(?:england|wales|scotland|united kingdom)$/i.test(fallbackToken) ? fallbackToken : '');
+  const query = `${company.company_name} ${location}`.trim();
+  
+  let res = await scraper.search(query);
+  
+  let has_website = false;
+  let websiteUrl = '';
+  const socialUrls = [];
+  
+  const links = Array.isArray(res?.links) ? res.links : (Array.isArray(res) ? res : []);
+  let { websiteCandidates, socialUrls: firstSocials } = collectSearchLinks(links, company.company_name);
+  socialUrls.push(...firstSocials);
+
+  // Clean trading-name fallback when registered postcode/LTD search returns results/directories but no official website
+  const hasSearchResultPayload = links.length > 0 || Boolean(res && typeof res.html === 'string' && res.html.length > 0);
+  if (websiteCandidates.length === 0 && hasSearchResultPayload && postCode) {
+    const cleanTradingName = String(company.company_name || '')
+      .replace(/\b(ltd\.?|limited|plc\.?|llp\.?|cic\.?|inc\.?|corp\.?)\b/gi, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (cleanTradingName) {
+      const fallbackQuery = `${cleanTradingName} UK`;
+      const fallbackRes = await scraper.search(fallbackQuery).catch(() => null);
+      const fbLinks = Array.isArray(fallbackRes?.links) ? fallbackRes.links : (Array.isArray(fallbackRes) ? fallbackRes : []);
+      if (fbLinks.length > 0) {
+        const fbMatches = collectSearchLinks(fbLinks, company.company_name);
+        websiteCandidates = fbMatches.websiteCandidates;
+        socialUrls.push(...fbMatches.socialUrls);
+        if (fallbackRes?.html && res && typeof res === 'object') {
+          res = { ...res, html: `${res.html || ''}\n${fallbackRes.html}` };
+        }
+      }
+    }
+  }
+
   if (websiteCandidates.length > 0) {
+    has_website = true;
     const scoreLink = ({ link, domain }) => {
       let score = 0;
       if (domain.endsWith('.co.uk') || domain.endsWith('.uk')) score += 10;
@@ -349,7 +398,7 @@ async function searchCompany(scraper, company) {
   return {
     has_website,
     websiteUrl,
-    searchResHtml: res.html,
+    searchResHtml: res?.html,
     socialUrls: [...new Set(socialUrls)]
   };
 }
