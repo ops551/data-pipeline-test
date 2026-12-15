@@ -127,7 +127,7 @@ const NEGATIVE_DISQUALIFY_PATTERNS = Object.freeze([
   /\b(?:digital marketing|marketing agency|seo agency|web design(?:er|ers|ing)?|website design(?:er|ers|ing)?|digital agency|lead generation)\b/i,
   /\b(?:roofing|plumbing|electrician|scaffolding|builders|plastering|drainage|boiler|(?:auto|car|vehicle) repair|accident repair)\b/i,
   /\b(?:takeaway|take-away|pizza|kebab|burger|fast food|fish and chips|fish & chips|shawarma|sharwarma|fried chicken|peri peri|dessert shop|waffle|desserts?|sandwich bar|sandwich shop|catering equipment)\b/i,
-  /\b(?:salvage|scrap|breakers?|towing|recovery|vehicle recovery|car transport|raffle|competitions?|car hire|van hire|car rental)\b/i,
+  /\b(?:salvage|scrap|breakers?|towing|recovery|vehicle recovery|car transport|raffle|competitions?|(?:car|auto|van|vehicle|plant|tool|equipment|chauffeur)\s*(?:hire|rental))\b/i,
   // Clinics, dentistry, medical, cosmetic surgery, botox, dermatology
   /\b(?:clinic|clinics|aesthetics?|dentist|dentists|dental|dentistry|teeth|orthodontic|orthodontics|dermatology|dermatologist|botox|fillers?|skin clinic|laser clinic|surgery|cosmetic surgery|plastic surgery|doctor|medical|healthcare|wellness clinic|wellness studio|wellness hub|therapy|aesthetician)\b/i,
   // Weddings, events, occasions, party rentals

@@ -57,8 +57,48 @@ const BLOCKED_DOMAINS = new Set([
   'blacks.co.uk', 'millets.co.uk', 'gooutdoors.co.uk', 'jd-sports.co.uk',
   'savills.com', 'rightmove.co.uk', 'zoopla.co.uk', 'onthemarket.com', 'foxtons.co.uk', 'knightfrank.com', 'hamptons.co.uk', 'purplebricks.co.uk', 'connells.co.uk', 'countrywide.co.uk',
   'mytempurl.co', 'tempurl.host', 'wixsite.com', 'squarespace.com', 'weebly.com', 'godaddysites.com',
-  'dentalplans.com', 'bark.com'
+  'dentalplans.com', 'bark.com',
+  // Large third-party marketplaces & aggregators that often bid on UK dealer/brand names
+  'truecar.com', 'autotrader.com', 'autotrader.co.uk', 'cargurus.com', 'cargurus.co.uk',
+  'motors.co.uk', 'carwow.co.uk', 'pistonheads.com', 'chrono24.com', 'chrono24.co.uk',
+  'watchfinder.co.uk', '1stdibs.com', 'artsy.net', 'the-saleroom.com', 'easyliveauction.com'
 ]);
+
+const NON_UK_COUNTRY_TLDS = new Set([
+  'jp', 'dk', 'ch', 'de', 'fr', 'cn', 'ru', 'in', 'br', 'es', 'it', 'nl',
+  'se', 'no', 'fi', 'pl', 'au', 'nz', 'ca', 'za', 'mx', 'kr', 'tw', 'hk',
+  'sg', 'ae', 'tr', 'be', 'at', 'pt', 'gr', 'cz', 'ro', 'hu', 'vn', 'th',
+  'id', 'my', 'ph', 'ua', 'cl', 'ar', 'co.jp', 'com.au', 'co.nz', 'com.br'
+]);
+
+const NON_COMMERCIAL_UK_TLDS = ['.org.uk', '.ac.uk', '.gov.uk', '.nhs.uk', '.police.uk', '.mod.uk', '.sch.uk'];
+
+const GENERIC_INDUSTRY_WORDS = new Set([
+  'car', 'cars', 'auto', 'autos', 'motor', 'motors', 'sales', 'vehicle', 'vehicles',
+  'watch', 'watches', 'jewellery', 'jewelry', 'diamonds', 'diamond', 'luxury', 'london',
+  'shop', 'store', 'online', 'gallery', 'studio', 'studios', 'design', 'designs',
+  'interiors', 'interior', 'home', 'homes', 'property', 'estate', 'agents', 'bespoke'
+]);
+
+function isForeignOrNonCommercialDomain(domain) {
+  if (!domain || typeof domain !== 'string') return true;
+  const d = domain.trim().toLowerCase();
+  for (const suffix of NON_COMMERCIAL_UK_TLDS) {
+    if (d.endsWith(suffix)) return true;
+  }
+  const parts = d.split('.');
+  const last1 = parts[parts.length - 1] || '';
+  const last2 = parts.length >= 2 ? `${parts[parts.length - 2]}.${last1}` : '';
+  return NON_UK_COUNTRY_TLDS.has(last1) || NON_UK_COUNTRY_TLDS.has(last2);
+}
+
+function isAdOrTrackingUrl(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== 'string') return false;
+  return (
+    /[?&](?:utm_medium=cpc|utm_source=bing|msclkid=|gclid=|fbclid=)/i.test(rawUrl) ||
+    /^https?:\/\/(?:www\.)?(?:googleadservices\.com|(?:bing|google)\.com\/(?:aclk|ck\/a))/i.test(rawUrl)
+  );
+}
 
 const STOPWORDS = new Set([
   'the', 'and', 'for', 'with', 'our', 'all', 'new', 'big', 'pro', 'one', 'top', 'best',
@@ -78,6 +118,7 @@ function getSld(domain) {
 
 function isBlocked(domain) {
   if (!domain) return true;
+  if (isForeignOrNonCommercialDomain(domain)) return true;
   for (const b of BLOCKED_DOMAINS) {
     if (domain === b || domain.endsWith(`.${b}`)) {
       return true;
@@ -116,8 +157,14 @@ function isLikelyCompanyWebsite(domain, companyName) {
   }
 
   // 2. Multi-word match: If company has multiple core words, require at least 2 matching words
+  // AND prevent generic industry-word overlap (e.g. "truecar.com" matching "TRUE NORTH CAR SALES LTD")
   if (coreWords.length >= 2) {
     const matchingWords = coreWords.filter(w => d.includes(w));
+    const distinctiveWords = coreWords.filter(w => !GENERIC_INDUSTRY_WORDS.has(w));
+    const matchingDistinctive = distinctiveWords.filter(w => d.includes(w));
+    if (coreWords.length >= 3 && distinctiveWords.length >= 2 && matchingDistinctive.length < 2) {
+      return false;
+    }
     if (matchingWords.length >= 2) {
       const matchedLength = matchingWords.reduce((acc, w) => acc + w.length, 0);
       if (matchedLength >= d.length * 0.5 || d.length <= matchedLength + 4) {
@@ -270,7 +317,9 @@ async function searchCompany(scraper, company) {
   const socialUrls = [];
   
   const links = Array.isArray(res?.links) ? res.links : (Array.isArray(res) ? res : []);
+  const websiteCandidates = [];
   for (const link of links) {
+    if (isAdOrTrackingUrl(link)) continue;
     const domain = getDomain(link);
     if (!domain || isBlocked(domain)) continue;
 
@@ -279,9 +328,20 @@ async function searchCompany(scraper, company) {
     } else if (!isDirectory(domain) && !domain.includes('gov.uk')) {
       if (isLikelyCompanyWebsite(domain, company.company_name)) {
         has_website = true;
-        if (!websiteUrl) websiteUrl = link;
+        websiteCandidates.push({ link, domain });
       }
     }
+  }
+
+  if (websiteCandidates.length > 0) {
+    const scoreLink = ({ link, domain }) => {
+      let score = 0;
+      if (domain.endsWith('.co.uk') || domain.endsWith('.uk')) score += 10;
+      if (/\/en-us(?:\/|$|\?)/i.test(link)) score -= 5;
+      return score;
+    };
+    websiteCandidates.sort((a, b) => scoreLink(b) - scoreLink(a));
+    websiteUrl = websiteCandidates[0].link;
   }
 
   // To maximise leads, we return social URLs even if we suspect a website exists,
@@ -326,6 +386,8 @@ module.exports = {
   getDomain,
   getSld,
   isBlocked,
+  isForeignOrNonCommercialDomain,
+  isAdOrTrackingUrl,
   isLikelyCompanyWebsite,
   extractWebsiteContext,
   DIRECTORY_DOMAINS,
