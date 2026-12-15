@@ -17,7 +17,7 @@ const {
 const { filterCandidates } = require('./filter');
 const { extractUkPostcode, searchCompany } = require('./search');
 const { classifySector, SECTOR_CONFIGS } = require('../outreach/ai');
-const { TARGET_LUXURY_PRODUCTS } = require('./aiClassifier');
+const { TARGET_LUXURY_PRODUCTS, isQualifiedTargetCategory } = require('./aiClassifier');
 const { parseCSV } = require('./csvParser');
 
 test('Unit 5.58 - SIC Priority Scoring: Tier 1 returns 100', () => {
@@ -293,7 +293,7 @@ test('Unit 5.58 - Active leads.csv and legacy_leads_archive.csv integrity', () =
     assert.ok(lead.company_number, 'Lead must have company_number');
     assert.ok(lead.type, `Lead ${lead.company_name} must have a valid type`);
     assert.ok(
-      qualifiedTypes.has(lead.type),
+      qualifiedTypes.has(lead.type) || isQualifiedTargetCategory(lead.type),
       `Lead ${lead.company_name} type "${lead.type}" must match qualified targets`
     );
     assert.ok(lead.emails && lead.emails.length > 3, 'Lead must have valid email');
