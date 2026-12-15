@@ -165,6 +165,7 @@ test('Unit 5.72: runOutreachPipeline auto-prunes skipped non-target SIC leads an
         subject: `Showcase for ${company.company_name}`,
         body: 'Hello, best regards Nahid'
       }),
+      classifyLuxuryWebsiteWithAi: async () => ({ qualified: true, reason: 'mocked' }),
       sendEmail: async (mailOptions) => {
         sentRecipients.push(mailOptions.to);
         return { success: true, messageId: '<msg-72-test>' };
@@ -202,6 +203,7 @@ test('Unit 5.72: runOutreachPipeline auto-prunes skipped non-target SIC leads an
         subject: `Showcase for ${company.company_name}`,
         body: 'Hello, best regards Nahid'
       }),
+      classifyLuxuryWebsiteWithAi: async () => ({ qualified: true, reason: 'mocked' }),
       sendEmail: async (mailOptions) => {
         sentRecipients.push(mailOptions.to);
         return { success: true, messageId: '<msg-72-test-2>' };

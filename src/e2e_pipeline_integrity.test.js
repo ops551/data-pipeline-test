@@ -75,12 +75,13 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Audit', as
     assert.ok(url.includes('incorporated_to=2026-07-27'));
     assert.ok(url.includes('sic_codes=45111%2C74100'));
 
-    // 3. Simulated harvest & CSV persistence
+    // 3. Simulated harvest & CSV persistence (keep dates inside live 90-200 day window for Stage 2)
+    const daysAgoIso = (days) => new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
     const mockCompanies = [
       {
         company_number: '11111111',
         company_name: 'SUPREME AUTOS LTD',
-        date_of_creation: '2026-05-15',
+        date_of_creation: daysAgoIso(140),
         company_status: 'active',
         company_type: 'ltd',
         sic_codes: ['45111'],
@@ -89,7 +90,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Audit', as
       {
         company_number: '22222222',
         company_name: 'APEX BESPOKE INTERIORS LTD',
-        date_of_creation: '2026-06-01',
+        date_of_creation: daysAgoIso(125),
         company_status: 'active',
         company_type: 'ltd',
         sic_codes: ['74100'],
@@ -98,7 +99,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Audit', as
       {
         company_number: '33333333',
         company_name: 'DORMANT SHELL SPV LTD',
-        date_of_creation: '2026-05-20',
+        date_of_creation: daysAgoIso(135),
         company_status: 'active',
         company_type: 'ltd',
         sic_codes: ['99999', '64201'], // Excluded dormant / holding codes
@@ -245,6 +246,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Audit', as
     }, {
       sendEmail: mockSender,
       verifyConnection: mockVerifyConnection,
+      classifyLuxuryWebsiteWithAi: async () => ({ qualified: true, reason: 'mocked' }),
       logger: { log: () => {}, warn: () => {}, error: () => {} }
     });
 
