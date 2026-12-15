@@ -20,7 +20,7 @@ const {
   classifySector,
   getMockEmail
 } = require('./ai');
-const { safeSyncBouncedLeads: defaultSafeSyncBouncedLeads } = require('./bounceSync');
+const { safeSyncBouncedLeads: defaultSafeSyncBouncedLeads, getResendApiKeys, defaultFetchResendEmails } = require('./bounceSync');
 
 const MAX_FOLLOWUP_AGE_DAYS = 10;
 const DEFAULT_MAX_DAILY_FOLLOWUPS = 100;
@@ -195,6 +195,53 @@ function getCompanyFromMap(map, compNum) {
   return map[compNum] || {};
 }
 
+function hasRemoteFollowUpSince(remoteMap, recipientEmail, sinceDate) {
+  if (!(remoteMap instanceof Map) || !recipientEmail || !(sinceDate instanceof Date)) return false;
+  const entries = remoteMap.get(String(recipientEmail).trim().toLowerCase());
+  if (!Array.isArray(entries) || entries.length === 0) return false;
+  const sinceMs = sinceDate.getTime() - 60 * 1000; // 1-min clock skew tolerance
+  return entries.some(item => item.sentAtMs >= sinceMs && /^re:\s*/i.test(String(item.subject || '').trim()));
+}
+
+async function fetchRecentRemoteFollowUps(pool = [], env = process.env, deps = {}, options = {}) {
+  const logger = deps.logger || options.logger || console;
+  const fetchFn = deps.fetchResendEmails || defaultFetchResendEmails;
+  const keys = new Set(getResendApiKeys(options, env) || []);
+
+  for (const cfg of Array.isArray(pool) ? pool : []) {
+    const pass = cfg && cfg.pass ? String(cfg.pass).trim() : '';
+    const host = cfg && cfg.host ? String(cfg.host).toLowerCase() : '';
+    if (pass && (host.includes('resend') || /^re_/.test(pass))) {
+      keys.add(pass);
+    }
+  }
+
+  const byRecipient = new Map();
+  for (const key of keys) {
+    try {
+      const list = await fetchFn(key, options);
+      if (!Array.isArray(list)) continue;
+      for (const item of list) {
+        const subject = String(item && item.subject || '').trim();
+        if (!/^re:\s*/i.test(subject)) continue;
+        const sentAtMs = item && item.created_at ? new Date(item.created_at).getTime() : NaN;
+        if (isNaN(sentAtMs)) continue;
+        const recipients = Array.isArray(item.to) ? item.to : [item.to];
+        for (const rawTo of recipients) {
+          const cleanTo = String(rawTo || '').trim().toLowerCase();
+          if (!cleanTo) continue;
+          if (!byRecipient.has(cleanTo)) byRecipient.set(cleanTo, []);
+          byRecipient.get(cleanTo).push({ sentAtMs, subject, id: item.id || null });
+        }
+      }
+    } catch (err) {
+      logger.warn(`[FollowUp] Remote Resend dedup check warning: ${err.message}`);
+    }
+  }
+
+  return byRecipient;
+}
+
 function getEligibleFollowUps(
   sentLeadsPath = DEFAULT_SENT_LEADS_PATH,
   followUpsPath = DEFAULT_FOLLOWUPS_PATH,
@@ -217,6 +264,7 @@ function getEligibleFollowUps(
   const isTargetSic = typeof options.isTargetSic === 'function' ? options.isTargetSic : defaultIsTargetSic;
   const isDisqualified = typeof options.isDisqualifiedCompany === 'function' ? options.isDisqualifiedCompany : defaultIsDisqualifiedCompany;
   const filterNonTargetSics = options.filterNonTargetSics !== false;
+  const remoteFollowUpsByRecipient = options.remoteFollowUpsByRecipient instanceof Map ? options.remoteFollowUpsByRecipient : null;
 
   let companiesMap = options.companiesMap;
   if (!companiesMap) {
@@ -251,6 +299,7 @@ function getEligibleFollowUps(
       agedOutCount: 0,
       missingMessageIdCount: 0,
       nonTargetSicCount: 0,
+      remoteDedupSkippedCount: 0,
       touch2Count: 0,
       touch3Count: 0
     };
@@ -270,6 +319,7 @@ function getEligibleFollowUps(
   let agedOutCount = 0;
   let missingMessageIdCount = 0;
   let nonTargetSicCount = 0;
+  let remoteDedupSkippedCount = 0;
   const eligibleCandidates = [];
   const seenCandidates = new Set();
 
@@ -344,6 +394,10 @@ function getEligibleFollowUps(
 
     // Case A: Eligible for Touch 2 (Follow-up 1)
     if (!touch1Fup) {
+      if (hasRemoteFollowUpSince(remoteFollowUpsByRecipient, sentTo, touch1Date)) {
+        remoteDedupSkippedCount++;
+        continue;
+      }
       if (leadAgeMs >= touch2DelayMs) {
         seenCandidates.add(candidateKey);
         eligibleCandidates.push({
@@ -366,6 +420,10 @@ function getEligibleFollowUps(
     if (touch1Fup && !touch2Fup) {
       const touch2Date = new Date(touch1Fup.sent_at);
       if (!isNaN(touch2Date.getTime())) {
+        if (hasRemoteFollowUpSince(remoteFollowUpsByRecipient, sentTo, touch2Date)) {
+          remoteDedupSkippedCount++;
+          continue;
+        }
         const touch2AgeMs = now.getTime() - touch2Date.getTime();
         if (touch2AgeMs >= touch3DelayMs) {
           seenCandidates.add(candidateKey);
@@ -404,6 +462,7 @@ function getEligibleFollowUps(
     agedOutCount,
     missingMessageIdCount,
     nonTargetSicCount,
+    remoteDedupSkippedCount,
     touch2Count,
     touch3Count
   };
@@ -722,6 +781,11 @@ async function runFollowUpPipeline(options = {}, deps = {}) {
     }
   }
 
+  let remoteFollowUpsByRecipient = null;
+  if (!isDryRun && !testEmail && options.checkRemoteDuplicates !== false && (deps.fetchResendEmails || !isMock)) {
+    remoteFollowUpsByRecipient = await fetchRecentRemoteFollowUps(pool, env, deps, options);
+  }
+
   const eligibilityResult = getEligibleFollowUps(sentLeadsPath, followUpsPath, {
     now,
     limit: effectiveLimit,
@@ -731,9 +795,13 @@ async function runFollowUpPipeline(options = {}, deps = {}) {
     companiesPath: options.companiesPath,
     companiesMap: options.companiesMap,
     isTargetSic: deps.isTargetSic || options.isTargetSic,
-    filterNonTargetSics: options.filterNonTargetSics
+    filterNonTargetSics: options.filterNonTargetSics,
+    remoteFollowUpsByRecipient
   });
 
+  if (eligibilityResult.remoteDedupSkippedCount > 0) {
+    logger.log(`[FollowUp] Skipped ${eligibilityResult.remoteDedupSkippedCount} candidate(s) already followed up in Resend API.`);
+  }
   if (eligibilityResult.nonTargetSicCount > 0) {
     logger.log(`[FollowUp] skipped non-target SIC: ${eligibilityResult.nonTargetSicCount}`);
   }
@@ -897,6 +965,8 @@ module.exports = {
   DEFAULT_MAX_DAILY_FOLLOWUPS,
   TOUCH_INTERVALS,
   FOLLOWUP_SECTOR_TEMPLATES,
+  hasRemoteFollowUpSince,
+  fetchRecentRemoteFollowUps,
   getEligibleFollowUps,
   getDailyFollowUpCount,
   formatThreadSubject,

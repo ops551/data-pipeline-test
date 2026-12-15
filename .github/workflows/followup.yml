@@ -96,12 +96,12 @@ jobs:
       - name: Check CSV changes
         id: check_changes
         run: |
-          if [ -n "$(git status --porcelain follow_ups.csv)" ]; then
+          if [ -n "$(git status --porcelain follow_ups.csv sent_leads.csv)" ]; then
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
-            echo "Changes detected in follow_ups.csv."
+            echo "Changes detected in follow_ups.csv or sent_leads.csv."
           else
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
-            echo "No changes detected in follow_ups.csv."
+            echo "No changes detected in follow_ups.csv or sent_leads.csv."
           fi
 
       - name: Commit and Push Directly
@@ -109,8 +109,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add follow_ups.csv
-          git commit -m "chore(followup): append sent follow-up touches [run ${{ github.run_id }}]"
+          git add follow_ups.csv sent_leads.csv
+          git commit -m "chore(followup): append sent follow-up touches and bounce updates [run ${{ github.run_id }}]"
+          pushed=false
           for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && break || sleep 3
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              pushed=true
+              break
+            fi
+            sleep 3
           done
+          if [ "$pushed" != "true" ]; then
+            echo "::error::Failed to push follow_ups.csv and sent_leads.csv to main after 3 attempts."
+            exit 1
+          fi
