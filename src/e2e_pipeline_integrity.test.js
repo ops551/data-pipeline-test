@@ -246,6 +246,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Audit', as
     }, {
       sendEmail: mockSender,
       verifyConnection: mockVerifyConnection,
+      classifyLuxuryWebsiteWithAi: async () => ({ qualified: true, reason: 'mocked' }),
       logger: { log: () => {}, warn: () => {}, error: () => {} }
     });
 
