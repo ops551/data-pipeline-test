@@ -270,12 +270,20 @@ async function syncBouncesFromImap(options = {}, deps = {}) {
   const imapUser = options.user || process.env.IMAP_USER || process.env.SMTP_USER || null;
   const imapPass = options.pass || process.env.IMAP_PASS || process.env.SMTP_PASS || null;
 
-  if (isMock || !imapUser || !imapPass) {
-    logger.log(`[BounceSync] Skipping IMAP sync (${!imapUser || !imapPass ? 'missing credentials' : 'mock mode'}).`);
+  const isResendCredential = (
+    !deps.createImapClient &&
+    (String(imapUser || '').trim().toLowerCase() === 'resend' || /^re_[a-zA-Z0-9_]+$/.test(String(imapPass || '').trim()))
+  );
+
+  if (isMock || !imapUser || !imapPass || isResendCredential) {
+    const skipReason = !imapUser || !imapPass
+      ? 'credentials_missing'
+      : (isResendCredential ? 'non_imap_credentials' : 'mock_mode');
+    logger.log(`[BounceSync] Skipping IMAP sync (${skipReason}).`);
     return {
       success: true,
       skipped: true,
-      reason: !imapUser || !imapPass ? 'credentials_missing' : 'mock_mode',
+      reason: skipReason,
       count: 0,
       modifiedSentLeads: 0,
       modifiedFollowUps: 0,
@@ -617,6 +625,87 @@ async function safeSyncBouncedLeads(options = {}, deps = {}) {
   return combined;
 }
 
+function defaultFetchResendDomains(apiKey, options = {}) {
+  return new Promise((resolve, reject) => {
+    const https = require('node:https');
+    const req = https.request({
+      hostname: 'api.resend.com',
+      path: '/domains',
+      method: 'GET',
+      headers: {
+        'Authorization': `Bearer ${apiKey}`,
+        'User-Agent': 'RecentUKCompanies-DomainHealth/1.0'
+      },
+      timeout: options.timeoutMs || 10000
+    }, (res) => {
+      let body = '';
+      res.on('data', chunk => { body += chunk; });
+      res.on('end', () => {
+        if (res.statusCode >= 200 && res.statusCode < 300) {
+          try {
+            const data = JSON.parse(body);
+            resolve(Array.isArray(data.data) ? data.data : []);
+          } catch (e) {
+            reject(new Error(`Failed to parse Resend domains response: ${e.message}`));
+          }
+        } else {
+          reject(new Error(`Resend domains API returned status ${res.statusCode}: ${body.slice(0, 200)}`));
+        }
+      });
+    });
+
+    req.on('timeout', () => {
+      req.destroy();
+      reject(new Error('Resend domains API request timed out'));
+    });
+
+    req.on('error', (err) => {
+      reject(err);
+    });
+
+    req.end();
+  });
+}
+
+async function checkResendDomainsHealth(options = {}, deps = {}) {
+  const logger = options.logger || console;
+  const env = options.env || process.env;
+  const isMock = Boolean(options.mock || process.env.SMTP_MOCK === 'true' || process.env.RESEND_MOCK === 'true');
+  const apiKeys = deps.getResendApiKeys ? deps.getResendApiKeys(options, env) : getResendApiKeys(options, env);
+
+  if ((isMock && !deps.fetchResendDomains) || apiKeys.length === 0) {
+    return { healthy: true, skipped: true, domains: [], warnings: [] };
+  }
+
+  const fetchDomainsFn = deps.fetchResendDomains || defaultFetchResendDomains;
+  const domains = [];
+  const warnings = [];
+
+  for (const key of apiKeys) {
+    try {
+      const list = await fetchDomainsFn(key, options);
+      for (const dom of Array.isArray(list) ? list : []) {
+        const status = String(dom.status || '').toLowerCase();
+        domains.push({ name: dom.name, status, open_tracking: dom.open_tracking, click_tracking: dom.click_tracking });
+        if (status && status !== 'verified') {
+          const msg = `Resend domain "${dom.name}" status is "${dom.status}" (check DNS/Tracking records).`;
+          warnings.push(msg);
+          logger.warn(`[DomainHealth] ${msg}`);
+        }
+      }
+    } catch (err) {
+      logger.warn(`[DomainHealth] Resend domain check warning: ${err.message}`);
+    }
+  }
+
+  return {
+    healthy: warnings.length === 0,
+    skipped: false,
+    domains,
+    warnings
+  };
+}
+
 module.exports = {
   DEFAULT_STATE_PATH,
   DEFAULT_EXCLUDED_EMAILS,
@@ -627,6 +716,8 @@ module.exports = {
   syncBouncesFromImap,
   getResendApiKeys,
   defaultFetchResendEmails,
+  defaultFetchResendDomains,
+  checkResendDomainsHealth,
   syncBouncesFromResend,
   safeSyncBouncedLeads
 };
