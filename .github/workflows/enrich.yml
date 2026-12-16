@@ -89,7 +89,15 @@ jobs:
       - name: Collect recent companies
         run: npm start
 
+      - name: Enforce minimum enrich batch size
+        run: |
+          if [ "${ENRICH_BATCH_SIZE:-120}" -lt 120 ] 2>/dev/null; then
+            echo "ENRICH_BATCH_SIZE=120" >> "$GITHUB_ENV"
+          fi
+
       - name: Enrich companies
+        env:
+          MIN_DAYS_OLD: "75"
         run: npm run enrich
 
       - name: Check CSV changes
