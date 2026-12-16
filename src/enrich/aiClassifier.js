@@ -46,7 +46,9 @@ const LUXURY_DISQUALIFY_PATTERNS = Object.freeze([
   // Financial services, investment funds, family offices, asset management (e.g. SevenHills)
   /\b(?:investment\s*fund|family\s*office|fund\s*manager|aifm|wealth\s*management|asset\s*management|institutional\s*investor)\b/i,
   // Restaurants, cafes, food, takeaways, dining, pubs, catering
-  /\b(?:restaurant|restaurants|dining|cafe|cafes|takeaway|takeaways|bistro|food\s*menu|a\s*la\s*carte|starters?\s*and\s*desserts?|dishes|curry|pizza|kebab|noodle|burger|fast food|fish and chips|shawarma|fried chicken|peri peri|dessert shop|sandwich bar|sandwich shop|catering equipment)\b/i
+  /\b(?:restaurant|restaurants|dining|cafe|cafes|takeaway|takeaways|bistro|food\s*menu|a\s*la\s*carte|starters?\s*and\s*desserts?|dishes|curry|pizza|kebab|noodle|burger|fast food|fish and chips|shawarma|fried chicken|peri peri|dessert shop|sandwich bar|sandwich shop|catering equipment)\b/i,
+  // Non-UK foreign-language storefronts (e.g. Brazilian Portuguese scooter/retail sites)
+  /\b(?:n[aã]o\s*exige\s*cnh|triciclo\s*el[eé]trico|moto\s*scooter\s*el[eé]trica|bicicleta\s*el[eé]trica|rastreie\s*seu\s*pedido|parcelamento\s*sem\s*juros|frete\s*gr[aá]tis\s*para\s*todo\s*o\s*brasil|central\s*de\s*atendimento|whatsapp\s*de\s*atendimento)\b/i
 ]);
 
 function isDisqualifiedLuxuryWebsite(text = '') {
@@ -112,6 +114,7 @@ STRICTLY DISQUALIFY (return qualified: false):
 - Medical clinics, dentists, cosmetic surgery, botox, aesthetic salons, therapists
 - Weddings, events, travel agencies, barbers, hair salons, nail bars
 - General scrap, salvage, car hire, van rental, vehicle transport
+- Non-UK / foreign-language or non-GBP websites (e.g. Brazilian Portuguese, German/French/Spanish-only pages, BRL R$, PHP ₱, USD-only without UK delivery/GBP £)
 - Dead, parked, holding pages, or empty websites
 
 Evaluate this company:

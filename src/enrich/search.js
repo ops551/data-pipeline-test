@@ -386,7 +386,7 @@ async function searchCompany(scraper, company) {
     const scoreLink = ({ link, domain }) => {
       let score = 0;
       if (domain.endsWith('.co.uk') || domain.endsWith('.uk')) score += 10;
-      if (/\/en-us(?:\/|$|\?)/i.test(link)) score -= 5;
+      if (/\/(?:en-us|de|fr|es|pt|it|nl|br)(?:\/|$|\?)/i.test(link)) score -= 5;
       return score;
     };
     websiteCandidates.sort((a, b) => scoreLink(b) - scoreLink(a));
