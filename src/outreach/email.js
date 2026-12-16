@@ -597,10 +597,29 @@ function ensureSignature(content, options = {}) {
   ).trim();
   const escapedSender = senderName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+  const portfolioCandidate = String(
+    options.website ||
+    options.portfolio ||
+    process.env.PORTFOLIO_URL ||
+    process.env.SENDER_WEBSITE ||
+    ''
+  ).trim();
+
+  const hasKnownPortfolio =
+    text.includes('nahid-yf63.onrender.com') ||
+    text.includes('nahidbuilds.cloud') ||
+    (portfolioCandidate && text.includes(portfolioCandidate));
+
+  const hasDevCenterRoleLine = new RegExp(
+    `best regards,[\\r\\n]+${escapedSender}[\\r\\n]+(?:Web Design & Business Automation|Backend & Automation Developer)`,
+    'i'
+  ).test(text);
+
   if (
     text.includes('+8801615753465') ||
-    text.includes('nahid-yf63.onrender.com') ||
+    hasKnownPortfolio ||
     text.includes('github.com/Nahid625') ||
+    hasDevCenterRoleLine ||
     (options.includeCoordinates === false &&
       (text.toLowerCase().includes(`best regards,\n${senderName}`.toLowerCase()) ||
         new RegExp(`best regards,[\\r\\n]+${escapedSender}`, 'i').test(text)))
