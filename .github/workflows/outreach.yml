@@ -111,6 +111,10 @@ jobs:
             exit 1
           fi
 
+      - name: Sync latest CSVs before outreach
+        run: |
+          git pull --rebase --autostash origin main
+
       - name: Run outreach
         run: npm run outreach
 
@@ -133,6 +137,12 @@ jobs:
           git add *.csv
           git commit -m "chore(outreach): auto-replenish and update sent leads [run ${{ github.run_id }}]"
           for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && break || sleep 3
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 3
           done
+          echo "::error::Failed to push outreach CSV changes after 3 attempts"
+          exit 1
 

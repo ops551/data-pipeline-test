@@ -7,9 +7,14 @@ const {
   moveLeadToSent: defaultMoveLeadToSent,
   purgeSentFromLeads: defaultPurgeSentFromLeads,
   removeLead: defaultRemoveLead,
+  readSentRecipients: defaultReadSentRecipients,
   DEFAULT_LEADS_PATH,
   DEFAULT_SENT_LEADS_PATH
 } = require('./csv');
+const {
+  getResendApiKeys,
+  defaultFetchResendEmails
+} = require('./bounceSync');
 const {
   generateEmail: defaultGenerateEmail,
   buildSignature,
@@ -45,6 +50,41 @@ const TRUSTED_DELIVERABILITY_STATUSES = new Set([
   'verifalia',
   'exact_match'
 ]);
+
+/**
+ * Fetches recipient emails that already received an initial (non-follow-up)
+ * outreach message in Resend to prevent duplicate sends across concurrent runs.
+ */
+async function fetchRecentInitialResendRecipients(env = process.env, deps = {}, options = {}) {
+  const logger = deps.logger || options.logger || console;
+  const fetchFn = deps.fetchResendEmails || defaultFetchResendEmails;
+  const keys = getResendApiKeys(options, env) || [];
+  const recipients = new Set();
+
+  for (const key of keys) {
+    try {
+      const list = await fetchFn(key, options);
+      if (!Array.isArray(list)) continue;
+      for (const item of list) {
+        const subject = String((item && item.subject) || '').trim();
+        if (!subject || /^re:\s*/i.test(subject) || /\[Alert\]|\[Spam Block\]|Quota Exhausted/i.test(subject)) {
+          continue;
+        }
+        const toList = Array.isArray(item.to) ? item.to : [item.to];
+        for (const rawTo of toList) {
+          const clean = String(rawTo || '').trim().toLowerCase();
+          if (clean && clean.includes('@')) {
+            recipients.add(clean);
+          }
+        }
+      }
+    } catch (err) {
+      logger.warn(`[Outreach] Remote Resend dedup check warning: ${err.message}`);
+    }
+  }
+
+  return recipients;
+}
 
 function parseCliArgs(argv = process.argv.slice(2)) {
   const options = {};
@@ -201,6 +241,26 @@ async function runOutreachPipeline(options = {}, deps = {}) {
     }
   }
 
+  const readSentRecipientsFn = activeDeps.readSentRecipients || defaultReadSentRecipients;
+  const sentRecipientsSet = typeof readSentRecipientsFn === 'function'
+    ? readSentRecipientsFn(sentLeadsPath)
+    : new Set();
+
+  let remoteSentRecipients = new Set();
+  const shouldCheckRemote =
+    !dryRun &&
+    !testEmail &&
+    options.checkRemoteDuplicates !== false &&
+    (typeof activeDeps.fetchResendEmails === 'function' ||
+      (!mock && !options.transporter && !activeDeps.sendEmail));
+  if (shouldCheckRemote) {
+    remoteSentRecipients = await fetchRecentInitialResendRecipients(
+      options.env || process.env,
+      { ...activeDeps, logger },
+      options
+    );
+  }
+
   // Read pending leads using getPendingLeads({ leadsPath, sentLeadsPath, channel: 'email', limit })
   const leads = getLeads({
     leadsPath,
@@ -349,6 +409,18 @@ async function runOutreachPipeline(options = {}, deps = {}) {
       }
     }
 
+    const normalizedLeadEmail = leadEmail.toLowerCase();
+    if (!testEmail && (remoteSentRecipients.has(normalizedLeadEmail) || sentRecipientsSet.has(normalizedLeadEmail))) {
+      const reason = remoteSentRecipients.has(normalizedLeadEmail)
+        ? 'already sent in Resend API'
+        : 'already recorded in sent_leads.csv';
+      logger.warn(`Skipping lead ${companyName} (${companyNum}): ${leadEmail} ${reason}.`);
+      if (!dryRun) {
+        removeLeadFn(companyNum, { leadsPath });
+      }
+      continue;
+    }
+
     let isSending = false;
     try {
       // 1. Enrich company data
@@ -443,6 +515,10 @@ async function runOutreachPipeline(options = {}, deps = {}) {
         }
 
         sentCount++;
+        if (!testEmail) {
+          sentRecipientsSet.add(normalizedLeadEmail);
+          remoteSentRecipients.add(normalizedLeadEmail);
+        }
       }
     } catch (leadErr) {
       if (leadErr.blockedContent) {
