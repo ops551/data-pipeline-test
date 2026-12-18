@@ -108,7 +108,7 @@ test('Unit 3.5: GitHub Actions Outreach Workflow', async (t) => {
       env.TEST_EMAIL,
       "${{ github.event_name == 'workflow_dispatch' && inputs.test_email || '' }}"
     );
-    assert.strictEqual(env.OUTREACH_LIMIT, '5', 'each run must send up to five queued leads safely');
+    assert.strictEqual(env.OUTREACH_LIMIT, '1', 'each run must send at most one email');
     assert.ok(
       steps.some((step) => step.name === 'Validate SMTP credentials'),
       'manual test runs must validate the configured SMTP credentials'
