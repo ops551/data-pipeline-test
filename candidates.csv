@@ -1,124 +1,4 @@
 company_number,company_name,date_of_creation,company_status,company_type,sic_codes,registered_office_address,agent_address
-17165517,JEANNE-NU LIMITED,2026-04-17,active,ltd,47750,"5 Brayford Square, London, E1 0SG, England",yes
-17164140,CLAY PIGEON EVENTS LTD,2026-04-17,active,ltd,47640,"14 Tealby Close, Northwich, CW9 5QN, United Kingdom",no
-17164081,LEO CREW LTD,2026-04-17,active,ltd,47710;47910,"198 Caulfield Road, London, E6 2DQ, United Kingdom",no
-17164492,WESSEX GROWCRAFT LTD,2026-04-17,active,ltd,32990;47599;47910,"49 Station Road, Polegate, East Sussex, BN26 6EA, United Kingdom",no
-17163472,XINANDLOTUS LTD,2026-04-17,active,ltd,47789;47910,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
-17163790,LASER YOU BURY LTD,2026-04-17,active,ltd,47750,"47-51 Market Street, Bury, BL8 3LL, United Kingdom",no
-17163967,NESS SKIN LIMITED,2026-04-17,active,ltd,47750,"204-206 Wilden Lane, Stourport-On-Severn, DY13 9JR, England",no
-17164190,DIRECT HOME BEDS LTD,2026-04-17,active,ltd,47599,"815 Warwick Road, Tyseley, Birmingham, West Midlands, B11 2EL, United Kingdom",no
-17164969,FKD LIMITED,2026-04-17,active,ltd,47640,"36 Fitton Street, Nuneaton, CV11 5RY, England",no
-17164523,THATA'S LITTLE FINDS LTD,2026-04-17,active,ltd,47710,"Flat 16, Gravel Pit Farm, Linford End, Harlow, CM19 4LX, United Kingdom",no
-17165132,MAN ON COW LTD,2026-04-17,active,ltd,47710,"Cornmill Cottage Pepper Street, Mobberley, Knutsford, WA16 6JL, England",no
-17165798,THE MILO MODE LTD,2026-04-17,active,ltd,47710,"6 Elm Park Drive, Finchampstead, Wokingham, Berkshire, RG40 4RW, United Kingdom",no
-17165805,TACTLABEL CLOTHING LTD,2026-04-17,active,ltd,47710;47910,"17 Woodward Road, Dagenham, RM9 4SJ, England",no
-17162383,GORC LTD,2026-04-16,active,ltd,47710;47990;93120;93199,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-17160731,KINDORA BEAUTY LTD,2026-04-16,active,ltd,47750,"81 Windward Avenue, Fleetwood, FY7 6FE, United Kingdom",no
-17161785,URBAN SOVEREIGN CLOTHING LIMITED,2026-04-16,active,ltd,46420;47710;47910,"Unit 2 California Close, Morecambe, LA3 3FU, England",no
-17162345,UNI STORES LTD,2026-04-16,active,ltd,47710,"129 College Road, Stoke-On-Trent, ST4 2EF, England",no
-17161003,OUDBAE LTD,2026-04-16,active,ltd,47750;47890;47990,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17161812,THREADANDVERSE LTD,2026-04-16,active,ltd,47710,"48 Charles Street, Leicester, LE1 1FB, England",no
-17162822,SAFAA’S COLLECTION LTD,2026-04-16,active,ltd,47710,"316 Derby Street, Bolton, BL3 6LF, England",no
-17162872,HEADBOARD WAREHOUSE LTD,2026-04-16,active,ltd,31090;46470;47599,"Unit 4, Upper Livingstone Mills, Howard Street, Batley, WF17 6JH, England",no
-17160819,FINE FISHING TACKLE LIMITED,2026-04-16,active,ltd,47640,"Ava Lodge, Castle Terrace, Berwick Upon Tweed, Northumberland, TD15 1NP, England",no
-17162717,NOVA LIVING MIDLANDS LTD,2026-04-16,active,ltd,47599,"152 Station Road, Birmingham, B33 8BT, United Kingdom",no
-17161946,ALL THE OTHER DETAILS LTD,2026-04-16,active,ltd,47599,"14a Macroom Road, London, W9 3HY, United Kingdom",no
-17163004,BDA KITCHENS LTD,2026-04-16,active,ltd,47599,"15 Llay Court Estate, Llay, Wrexham, LL12 0PN, Wales",no
-17161675,OVERCAST PRODUCTS LTD,2026-04-16,active,ltd,47640,"C/O Knight Brown Accountants, 3 Crewe Road, Sandbach, Cheshire, CW11 4NE, United Kingdom",no
-17161634,HAOWEN INTERNATIONAL LIMITED,2026-04-16,active,ltd,46420;46900;47640;47910,"61 Bridge Street, Kington, HR5 3DJ, United Kingdom",yes
-17162078,SODA GUITARS LTD,2026-04-16,active,ltd,32200;47591,"36 College Street, Petersfield, GU31 4AF, England",no
-17162276,HEALING WAVE SOUNDS LTD,2026-04-16,active,ltd,47591,"Thorngrove House, Common Mead Lane, Gillingham, SP8 4RE, England",no
-17160825,MAISON NOOR LTD,2026-04-16,active,ltd,47710;47750;47910;47990,"249 Victoria Dock Road, London, E16 3BT, England",no
-17160843,COCO-DESIGNS X LTD,2026-04-16,active,ltd,47710,"Demar House 14 Church Road, East Wittering, Chichester, West Sussex, PO20 8PS, England",no
-17161465,BAMBOO RIOT LIMITED,2026-04-16,active,ltd,47710,"82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",yes
-NI739852,DEAD ON DARTS LTD,2026-04-16,active,ltd,47640,"Jim Baker Stadium, 20b, Ballysavage Road, Ballyclare, BT39 0DX, Northern Ireland",no
-17162863,SOGECAP LIMITED,2026-04-16,active,ltd,46420;47710,"30 Barlby Road, London, W10 6AR, England",no
-17161635,UNDERGOLFED LTD,2026-04-16,active,ltd,47640,"32 Bosman Drive, Windlesham, GU20 6JW, England",no
-17160806,TROUBLE GUM LIMITED,2026-04-16,active,ltd,47710,"27 Mortimer Street, London, Greater London, W1T 3BL, England",no
-17162463,UNIQUE LINES LTD,2026-04-16,active,ltd,47710,"128 City Road, London, EC1V 2NX, United Kingdom",yes
-17161381,BILAN STORE INTERNATIONAL LIMITED,2026-04-16,active,ltd,47710,"90 Albert Road, Yiewsley, West Drayton, UB7 8ES, England",no
-17159370,JSR FULFILMENT LIMITED,2026-04-15,active,ltd,46499;47789,"33 Keble Grove, Walsall, WS1 3TB, England",no
-17159491,MBIITA BEAUTY LTD,2026-04-15,active,ltd,20420;46450;47750,"483 Green Lanes, London, N13 4FG, England",no
-17159884,MYTOMES LIMITED,2026-04-15,active,ltd,47710,"2 The Byeway, Rickmansworth, WD3 1JW, England",no
-17160244,THE WIG BAR & CO. LTD,2026-04-15,active,ltd,47750,"66 Paul Street, London, England, EC2A 4NA, United Kingdom",yes
-17160297,STRAY COLLECTIVE LIMITED,2026-04-15,active,ltd,47710,"40 Birch Close, Benfleet, SS7 4NE, England",no
-17160325,ELIXYR LONDON LIMITED,2026-04-15,active,ltd,47750,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17160456,MUNDAY GOLF LIMITED,2026-04-15,active,ltd,47640;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17159685,ORDUNATI LTD,2026-04-15,active,ltd,47710;47820,"66 Paul Street, London, EC2A 4NA, United Kingdom",yes
-17159815,SPECTRUM SPORTS LTD,2026-04-15,active,ltd,32300;47640,"159 Malvern Road, Worcester, WR2 4NN, England",no
-17160206,LETS BUY MORE LIMITED,2026-04-15,active,ltd,47710,"Flat 1 122 Whetstone Lane, Birkenhead, CH41 2TQ, United Kingdom",no
-17160429,DEFINITIVE STYLE LTD,2026-04-15,active,ltd,47710,"Cleavesty House Cleavesty Lane, East Keswick, Leeds, LS17 9EZ, England",no
-17159071,MYAMDESIGNS LTD,2026-04-15,active,ltd,47789,"26 Hindrey Road, London, E5 8HG, United Kingdom",no
-17158329,ICON MENSWEAR MOBILES & ACCESSORIES LTD,2026-04-15,active,ltd,47421;47510;47710;47721,"258 High Street, Erdington, Birmingham, B23 6SN, United Kingdom",no
-17158403,DEEN4TOTS LTD,2026-04-15,active,ltd,47789,"Flat 9, 2, Groove House, Stylus Place, Hayes, UB3 1AD, United Kingdom",no
-17159318,LAKAZ LAVI LTD,2026-04-15,active,ltd,47710,"The 3rd Floor Langdon House, Langdon Road, Swansea, SA1 8QY, United Kingdom",no
-17159583,TREBLE BUSY GROUP LTD,2026-04-15,active,ltd,47789,"66 Paul Street, London, England, EC2A 4NA, United Kingdom",yes
-17160343,SLE ORGANIC LIMITED,2026-04-15,active,ltd,47750;47890;47910,"60 Tottenham Court Road, Office 1207 Tottenham Court Road, Fitzrovia, London, W1T 2EW, England",no
-17158577,TAMMY CLOTHING LTD,2026-04-15,active,ltd,46160;46420;47710;47820,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17160369,GREEN BEAN FRAMING LTD,2026-04-15,active,ltd,47789,"31-32 The Maltings, St. Albans, AL1 3HL, England",no
-17158244,SHAMRIRI LIMITED,2026-04-15,active,ltd,47789,"66 Paul Street, London, England, EC2A 4NA, United Kingdom",yes
-17159325,COURAGE LEGAL LTD,2026-04-15,active,ltd,47430;69101;69102,"Dept 2710a, 196 High Road, Wood Green, London, N22 8HH, United Kingdom",no
-17159292,BBPOD UK LTD,2026-04-15,active,ltd,47640,"St. Ann's House, 18 St. Ann's Street, Kings Lynn, Norfolk, PE30 1LT, United Kingdom",no
-17159295,MKS FURNISHING LIMITED,2026-04-15,active,ltd,46470;47599,"Unit 2 1 Empire Mews, London, SW16 2BF, England",no
-SC886458,PRELOVED CLOTHING SCOTLAND LTD,2026-04-15,active,ltd,47710,"35 Wellwynd, C/O Jaxx Accountancy, Airdrie, North Lanarkshire, ML6 0BN, Scotland",no
-SC886471,BODYHOOD LTD,2026-04-15,active,ltd,47710;47910,"0/1, 4 Pendeen Crescent, Glasgow, G33 4TH, United Kingdom",no
-17158316,PACE ASCENT LTD,2026-04-15,active,ltd,20420;46450;47750;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-NI739803,SABLE + SUEDE LTD,2026-04-15,active,ltd,47789,"29 Carrickfergus Road, Ballynure, Ballyclare, BT39 9PX, Northern Ireland",no
-17160561,CASTLEFORD FUELS LTD,2026-04-15,active,ltd,47789,"18 Wesley Street, Castleford, West Yorkshire, WF10 1AE, England",no
-17158248,RAVESOCKS LTD,2026-04-15,active,ltd,47710;47910,"Ty Haf Park View, Abercynon, Mountain Ash, CF45 4TP, Wales",no
-17158841,PUBLIC FASHION LTD,2026-04-15,active,ltd,47710,"James House, 40 Lagland Street, Poole, BH15 1QG, England",no
-17159231,AURA FURNITURE LTD,2026-04-15,active,ltd,46470;47599;47910,"29 Sutton Road, Barking, IG11 7YD, England",no
-17158252,KICKSANDSTEPS LTD,2026-04-15,active,ltd,47789;47799;47910,"271 Lincoln Road North Lincoln Road North, Birmingham, B27 6RY, England",no
-17159507,AFRO ASHRI LTD,2026-04-15,active,ltd,47750,"167-169 Great Portland Street 5th Floor, London, W1W 5PF, England",yes
-17158939,NARDMAG LTD,2026-04-15,active,ltd,47789,"208, Page Road Feltham, England, TW14 8DN, United Kingdom",no
-17159655,TAV PRASAD LTD,2026-04-15,active,ltd,47599,"121 Beavers Lane, Hounslow, TW4 6HF, England",no
-17160192,JINTAI E-COMMERCE (UK) LIMITED,2026-04-15,active,ltd,46420;46900;47710;47820,"Office Suite 29a, 3/F., 23 Wharf Street, London, SE8 3GG, England",yes
-17160366,BOTANICAL NATURE LTD,2026-04-15,active,ltd,47750;47910,"124 City Road, London, EC1V 2NX, United Kingdom",yes
-17160646,ARMADA ACTIVE LIMITED,2026-04-15,active,ltd,47640,"Edwinstowe House High Street, Edwinstowe, Mansfield, NG21 9PR, England",no
-17160641,ADNAN HOUSE OF FASHION LTD,2026-04-15,active,ltd,47710,"221 Ladypool Road, Birmingham, B12 8LG, England",no
-17159187,DRACO GRILLS LTD,2026-04-15,active,ltd,47599,"Unit 6a Lys Mill, Howe Road, Watlington, Oxfordshire, OX49 5EQ, United Kingdom",no
-NI739791,STOVE CULTURE LTD,2026-04-15,active,ltd,47789,"19 Ballymagerny Road, Loughgall, Co. Armagh, BT61 8PL, United Kingdom",no
-17156608,MSQUASHPRO LTD,2026-04-14,active,ltd,46499;47640;47910;85510,"Flat 32 Danescroft Brent Street, London, NW4 2QH, England",no
-17157237,CUFFS & COLLARS LTD,2026-04-14,active,ltd,47710,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-SC886287,OLAALAA LTD,2026-04-14,active,ltd,47750,"Centurion Court, North Esplanade West, Aberdeen, AB11 5QH, United Kingdom",no
-17155977,SOTIBAR LIMITED,2026-04-14,active,ltd,47710,"The Fold, 114 Station Road, Sidcup, Kent, DA15 7AE, United Kingdom",no
-SC886291,LEOKIDS LTD,2026-04-14,active,ltd,47710;47910;47990,"5 South Charlotte Street, Edinburgh, EH2 4AN, Scotland",yes
-17157068,SANCTUARY OF LONDON LTD,2026-04-14,active,ltd,47710,"102 High Road Leyton, London, E15 2BX, England",no
-17158071,Y360 LTD,2026-04-14,active,ltd,47789,"117 Geffrye Street, London, E2 8JA, United Kingdom",no
-17156526,NEW ARIETE ARREDAMENTI LTD,2026-04-14,active,ltd,46470;46650;47599,"20 Wenlock Road, London, N1 7GU, England",yes
-17158205,SOMETHING BLUE RESORT LIMITED,2026-04-14,active,ltd,14190;47710;47910,"6 Reed Close, London, SE12 8UD, England",no
-17157348,JB GOLF SUPPLIES LTD,2026-04-14,active,ltd,47640,"24 Ordsall Road, Retford, DN22 7PN, England",no
-17155926,CAMP SIGHT LTD,2026-04-14,active,ltd,47789,"16 Mallard Buildings Station Road, New Milton, BH25 6HY, United Kingdom",no
-17156887,DE AZEVEDO LTD,2026-04-14,active,ltd,47710,"Flat 602 Corsair House 13 Henley Cross, London, SE3 9RZ, England",no
-17157275,DAILY IN GLOBAL LTD,2026-04-14,active,ltd,47510;47540;47710;47722,"Office 18232 182-184 High Street North, East Ham, London, E6 2JA, United Kingdom",no
-17157572,ANMOL FABRICS LIMITED,2026-04-14,active,ltd,47710,"535 Stratford Road, Sparkhill, Birmingham, B11 4LP, England",no
-17157048,MOSS LIVING (NORFOLK) LTD,2026-04-14,active,ltd,47599,"Norwich Accountancy, 19 Upper King Street, Norwich, Norfolk, NR3 1RB, United Kingdom",no
-17157181,LANKELEISI EBIKE LIMITED,2026-04-14,active,ltd,47640,"L220, Beaconside Business Village,, Stafford Enterprise Park,Weston Road,, Stafford,, ST18 0BF, United Kingdom",no
-17157746,GYMFEAR LTD,2026-04-14,active,ltd,47640,"Flat 4 135 Stroud Road, Gloucester, GL1 5JL, United Kingdom",no
-17158159,THE NIGHT NOOK LTD,2026-04-14,active,ltd,13921;47599,"Peacehaven, The Turnpike, Norwich, NR16 1SP, England",no
-17157794,HIERO CLOTHING LTD,2026-04-14,active,ltd,47710,"Mercury House, 19-21 Chapel Street, Marlow, Buckinghamshire, SL7 3HN, United Kingdom",no
-17157591,VERA BOTANICS LTD,2026-04-14,active,ltd,47750,"12a, Bridge Street Pinner, England, HA5 3JE, United Kingdom",no
-17157963,HAUS OF LENGTHS LTD,2026-04-14,active,ltd,47750;47910,"15 Queens Road, Buckhurst Hill, IG9 5BZ, England",no
-17155937,ROVIK LTD,2026-04-14,active,ltd,47722,"10 Henbury Street, Manchester, Greater Manchester, M14 7JE, United Kingdom",no
-SC886234,DYNAMO ESSENCE LTD,2026-04-14,active,ltd,47750,"30 Clyde Tower Clyde Tower, Motherwell, ML1 2TG, Scotland",no
-17155843,HERITAGE PERFUME LTD,2026-04-14,active,ltd,47750,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17157137,LAURA JEANNE LIMITED,2026-04-14,active,ltd,46420;47710,"Mutfords, Hare Street, Buntingford, SG9 0ED, England",no
-17157981,VELIN TRADING LIMITED,2026-04-14,active,ltd,46450;46900;47750;47910,"346 Harrow View, Harrow, HA2 6QQ, England",no
-17156494,THE POPPY SENDELL SHOW LTD,2026-04-14,active,ltd,47710;47910,"87 Erpingham Road, London, SW15 1BJ, England",no
-17157014,KYVAN LTD,2026-04-14,active,ltd,47789,"66 Paul Street, London, England, EC2A 4NA, United Kingdom",yes
-17157492,REBEL WAKEFIELD LIMITED,2026-04-14,active,ltd,47710,"23 Church Drive, Ravenshead, Nottingham, NG15 9FG, England",no
-17155776,PHAKAMILE GLOBAL TECHNOLOGIES LTD,2026-04-14,active,ltd,47710;47910;47990,"65 London Wall, London, EC2M 5TU, United Kingdom",no
-17157602,ALL HEART MARINE UK LTD,2026-04-14,active,ltd,47640,"Tekstone Ltd Verrechia Building, Limberline Rd, Hilsea, Portsmouth, Hampshire, PO3 5JF, United Kingdom",no
-17157298,HALIFAX BULLION LTD,2026-04-14,active,ltd,47789;47910,"45 Silverstream House, 4th Floor, 45 Fitzroy Street, Fitzrovia, London, W1T 6EB, England",no
-17157820,SUNFLOWERRAES LTD,2026-04-14,active,ltd,47710;47910;85590,"Unit 1 Old Sarum House The Plocks, Blandford Forum, Dorset, DT11 7AA, United Kingdom",no
-17155331,SUPER BADMINTON LIMITED,2026-04-13,active,ltd,47640;93110;93120;93199,"5 Stewart Close, Coventry, CV4 9YD, England",no
-17152713,SANSKAAR LIMITED,2026-04-13,active,ltd,47710;47820;47910,"7 Lumley Walk, Leeds, LS4 2NR, England",no
-17154263,J-BEAUTY BRANDS LTD,2026-04-13,active,ltd,46450;47750;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
-17152931,DUBAI-STYLOVE LTD,2026-04-13,active,ltd,46450;47750;47910,"20 Merlin Drive, Swinton, Manchester, M27 8JH, England",no
-17153606,AMAYA MENSWEAR LTD,2026-04-13,active,ltd,47710,"16 Kennard Road, London, N11 3JL, United Kingdom",no
-17154318,SCARLET AND ROSE LIMITED,2026-04-13,active,ltd,47710,"33 The Spinney, Sidcup, DA14 5NE, England",no
-17153195,QINTAAR TRADERS LTD,2026-04-13,active,ltd,47710,"4 St Lawrences Road, Coventry, CV6 7AA, United Kingdom",no
-17153929,CODEE COLLECTIVE LTD,2026-04-13,active,ltd,47710;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 17152803,DAXIE DIARIES LIMITED,2026-04-13,active,ltd,47710;47910,"Suite 146 272 Kensington High Street, London, W8 6ND, United Kingdom",no
 17153329,POOLE RENOVATION LTD,2026-04-13,active,ltd,47520;47710;47910,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 17153337,KLEAN COSMETICS LTD,2026-04-13,active,ltd,47750,"130 Keats Way, Hitchin, SG4 0DS, England",no
@@ -10403,7 +10283,7 @@ SC854250,SUBTIDAL DIVING LTD,2025-07-01,active,ltd,47640;47789;72190,"St Abbs Ma
 16549058,YUSRA SHOP LIMITED,2025-06-30,active,ltd,47710,"28 Derwent Grove, Birmingham, B30 2UX, England",no
 16551364,ETILEIR LTD,2025-06-30,active,ltd,47710;47910,"Silverstream House, 45 Fitzroy Street, London, W1T 6EB, England",yes
 16551579,MAHULU LIMITED,2025-06-30,active,ltd,47640,"1 Rowlands View, Utkinton, Tarporley, CW6 0LN, England",no
-16551850,DRIPP. APPAREL UK LIMITED,2025-06-30,active,ltd,47710,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+16551850,DRIPP. APPAREL UK LIMITED,2025-06-30,active,ltd,47710,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 16548977,AYAMSI LTD,2025-06-30,active,ltd,47710,"Ayamsi 124 City Road City Road, London, EC1V 2NX, England",no
 16550037,SOLID ANGLING SOLUTIONS LTD,2025-06-30,active,ltd,47640,"108 Carlton House Maundrell Road, Calne, SN11 9PU, England",no
 SC854111,THE BAG HUB LIMITED,2025-06-30,active,ltd,47722,"229 High Street, Perth, PH1 5PB, Scotland",no
@@ -28916,7 +28796,7 @@ SC875603,RUN EIGHT LTD,2026-01-18,active,ltd,10832;93130,"14 Darnaway Drive, Gle
 16969586,HORIZON CONSULTING PARTNERS LTD,2026-01-17,active,ltd,93130,"121 South Road, Erdington, Birmingham, B23 6EN, England",no
 SC875530,AURA WELLNESS DUNNING LTD,2026-01-16,active,ltd,93130,"Drum Of Garvock, Dunning, Perth, PH2 9BY, Scotland",no
 16968405,GLOBAL UK PROCESSING LTD,2026-01-16,active,ltd,96090,"27 Old Gloucester Street, London, WC1N 3AX, United Kingdom",yes
-16966915,ELITE ENTERTAINMENT SERVICES LIMITED,2026-01-16,active,ltd,81100;96090,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+16966915,ELITE ENTERTAINMENT SERVICES LIMITED,2026-01-16,active,ltd,81100;96090,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 16967307,SPARKED CONNECTION LTD,2026-01-16,active,ltd,96090,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
 16967315,DUNHAM PARTNERS LIMITED,2026-01-16,active,ltd,68310,"29 Clarence Road, Hale, Altrincham, WA15 8SE, England",no
 16967392,R78 LIMITED,2026-01-16,active,ltd,96090,"128 City Road, London, EC1V 2NX, United Kingdom",yes
@@ -37165,7 +37045,7 @@ SC857582,CLOCKSTON SELF STORAGE LTD,2025-08-01,active,ltd,52103;96090,"55 East R
 SC857550,COMPLETE BUILDING COMPLIANCE LTD,2025-08-01,active,ltd,96090,"32 Cairnhill Circus, Glasgow, City Of Glasgow, G52 3NH, Scotland",no
 16621594,TRIHART LTD,2025-08-01,active,ltd,96090,"1 Prestwood Gardens, Chapeltown, Sheffield, South Yorkshire, S35 1WP, United Kingdom",no
 16621769,LAND OF LIGHTS LIMITED,2025-08-01,active,ltd,96090,"81 Burton Road, Derby, Derbyshire, DE1 1TJ, United Kingdom",no
-16623010,FLEXI MUSCLES LTD,2025-08-01,active,ltd,47910;93130;93199,"128 City Road, London, EC1V 2NX",no
+16623010,FLEXI MUSCLES LTD,2025-08-01,active,ltd,47910;93130;93199,"128 City Road, London, EC1V 2NX",yes
 16623295,OATH AND EVER LIMITED,2025-08-01,active,ltd,96090,"626 Taylorson Street South, Salford, M5 3FN, England",no
 16620934,WEST BRIDGFORD COLTS SENIORS LIMITED,2025-08-01,active,ltd,93120,"The Regatta Way Sports Ground Regatta Way, West Bridgford, Nottingham, NG2 5AT, England",no
 16621078,VRS HOME LIMITED,2025-08-01,active,ltd,96090,"Jubilee House, East Beach, Lytham St. Annes, Lancashire, FY8 5FT, United Kingdom",no
@@ -42164,7 +42044,7 @@ SC820694,NEELAUK LIMITED,2024-08-27,active,ltd,45112;47910,"505 Parkhouse Road, 
 15908009,SK CAR SALES LTD,2024-08-20,active,ltd,45112,"53 Oberon Way, Cottingley, Bingley, BD16 1WH, England",no
 15907788,PD SPECIALIST CARS LIMITED,2024-08-20,active,ltd,45112,"Tig Accountants Metropolitan House, Swalwell, Newcastle Upon Tyne, NE16 3AS, United Kingdom",no
 15908304,CJ MOTORZ LTD,2024-08-20,active,ltd,45112,"16 Bowdon Avenue, Manchester, M14 7HD, England",no
-15906149,ALWAYS READY TRADING LIMITED,2024-08-20,active,ltd,45112,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+15906149,ALWAYS READY TRADING LIMITED,2024-08-20,active,ltd,45112,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 NI720177,PREMIER PLANT & COMMERCIAL LIMITED,2024-08-20,active,ltd,45190;46610,"38 Derryloughan Road, Coalisland, Dungannon, BT71 4QR, Northern Ireland",no
 15907292,GALAXY ENTERPRISES AND SOLUTIONS LTD,2024-08-20,active,ltd,32130;46480;74100,"169 Greenhaven Drive, London, SE28 8FU, England",no
 15906231,VSPEED TECHNOLOGY LIMITED,2024-08-20,active,ltd,29100;45111;45310;46720,"41 Devonshire Street Ground Floor Office 1, London, W1G 7AJ, United Kingdom",yes
@@ -45875,7 +45755,7 @@ SC789276,BRAE GALLERY LTD,2023-11-14,active,ltd,47781,"79 High Street, Nairn, IV
 15277617,A REHMAN MOTORS LTD,2023-11-13,active,ltd,45112,"78 Cross Flatts Crescent, Leeds, LS11 7JP, England",no
 15279383,MEDITERRANEAN LUXURY CARPENTRY LTD,2023-11-13,active,ltd,30120;33150,"3 Anderson Court, Newnham Road, Cambridge, Cambridgeshire, CB3 9EZ, England",yes
 15280474,RAY C MOTORS LIMITED,2023-11-13,active,ltd,45111;45112,"80 Harehills Avenue, Leeds, LS8 4EX, England",no
-15281073,ARCHCO ASSETS LIMITED,2023-11-13,active,ltd,45112,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+15281073,ARCHCO ASSETS LIMITED,2023-11-13,active,ltd,45112,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 15280664,AHM LEASING LTD,2023-11-13,active,ltd,45111;45190,"Ahm Business Centre, Neville Road, Bradford, BD4 8TU, England",no
 15279742,MAUDE MOTOR COMPANY LIMITED,2023-11-13,active,ltd,45112,"3 Feast Field, Horsforth, Leeds, West Yorkshire, LS18 4TJ, England",no
 15280940,AB JOHNSONS VENTURES LTD,2023-11-13,active,ltd,45112,"72 Winters Way, Waltham Abbey, EN9 3HP, England",no
@@ -46605,7 +46485,7 @@ SC783477,MARY JANE FINE JEWELLERY LIMITED,2023-09-22,active,ltd,47770,"113 Main 
 15144049,AC WATCH REPAIRS LTD,2023-09-18,active,ltd,95250,"4 Dellcot Close, Salford, Lancashire, M6 7PE, United Kingdom",no
 15146393,PETE MOTORS LIMITED,2023-09-18,active,ltd,45112,"10 Hart Lane, Hugglescote, Coalville, LE67 2JL, England",no
 15145022,A S S LTD,2023-09-18,active,ltd,45112;66220,"20 Park Drive, Manchester, M16 0AH, England",no
-15145175,MS RECYCLING LTD,2023-09-18,active,ltd,45112,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+15145175,MS RECYCLING LTD,2023-09-18,active,ltd,45112,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 15146410,EVERLAST MOTORS LTD,2023-09-18,active,ltd,45112;77110,"280 Watery Lane Middleway Bordesley 280 Watery Lane Middleway, Bordesley, Birmingham, B9 4HF, England",no
 15144554,RACHHANN LIMITED,2023-09-18,active,ltd,47770;47799;47820,"111 Hitchin Road, Luton, LU2 0EW, England",no
 15145147,SOUTHERN HUB LTD,2023-09-18,active,ltd,45112;45190;49410;52290,"20 Austen Gardens, Newbury, RG14 7UB, England",no
@@ -46961,7 +46841,7 @@ NI700642,DCCG LTD,2023-08-18,active,ltd,45190,"The Yard, Rocks Chapel Road, Down
 15081618,MS CARS (PETERBOROUGH) LTD,2023-08-18,active,ltd,45112,"20 Westmoreland Gardens, Peterborough, PE1 5HU, England",no
 15081712,ELITE VAN & PLANT SALES LIMITED,2023-08-18,active,ltd,45190,"8 The Lindens, Stock, Ingatestone, CM4 9NH, England",no
 SC779559,IDA LEGENDS LTD,2023-08-18,active,ltd,47770;47910,"125 Rose Street, Edinburgh, EH2 3DT, Scotland",no
-15082932,ÀNISHERE DESIGNS JEWELRY LIMITED,2023-08-18,active,ltd,47770,"128 City Road, London, EC1V 2NX",no
+15082932,ÀNISHERE DESIGNS JEWELRY LIMITED,2023-08-18,active,ltd,47770,"128 City Road, London, EC1V 2NX",yes
 15081371,400 MOTORS LTD,2023-08-18,active,ltd,45112,"302 Barnsley Road, Sheffield, S4 7AH, England",no
 15082969,BYLUXE LTD,2023-08-18,active,ltd,46480,"Lawrence House, 37 Normanton Road, Derby, DE1 2GJ, England",no
 15081109,ISSI PAY LTD,2023-08-18,active,ltd,47770,"First Floor, 215 Seaside, Eastbourne, East Sussex, BN22 7NR, United Kingdom",no
@@ -51633,7 +51513,7 @@ NI728691,SK UNIFORMS & WORKWEAR LTD,2025-04-17,active,ltd,46160;46420;47710;4772
 16395570,CALNE TRADING LIMITED,2025-04-17,active,ltd,47599;78200,"46 The Pippin, Calne, SN11 8JG, England",no
 16393816,THALIA COLLECTIVE LTD,2025-04-17,active,ltd,47710,"3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE, United Kingdom",yes
 NI728676,CROWN SPORTS & SERVICES LTD,2025-04-17,active,ltd,47640;77210;93110;93199,"19 Grace Avenue, Flat 3, Belfast, Antrim, BT5 5JH, United Kingdom",no
-16394235,LUXURY VENTURE GROUP LIMITED,2025-04-17,active,ltd,47710,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+16394235,LUXURY VENTURE GROUP LIMITED,2025-04-17,active,ltd,47710,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 16395289,J&J NEXUS LTD,2025-04-17,active,ltd,47750,"Lytchett House,13 Freeland Park, Wareham Road, Poo Lytchett House, 13 Freeland Park, Wareham Road, Poole, Dorset, BH16 6FA, England",no
 16394662,GLOBAL TRADE NEXUS LTD,2025-04-17,active,ltd,47650;47789;47910,"15 Walmesley Court Walmesley Road, Leigh, Manchester, WN7 1YL, England",no
 16391692,KLARITY TRADING LTD,2025-04-16,active,ltd,47789;96090,"384 Parr Lane, Bury, BL9 8LU, England",no
@@ -52091,7 +51971,7 @@ SC843422,CROWNE RETAIL LTD,2025-03-31,active,ltd,47750,"127 Ballochmyle Wynd, Co
 16349606,FEA CURATED LTD,2025-03-28,active,ltd,46900;47710;47750;47910,"128 City Road, London, EC1V 2NX, United Kingdom",yes
 16349937,PINGAI TRADING LTD,2025-03-28,active,ltd,46160;46190;47750;47910,"Suite 34191 61 Bridge Street, Kington, Herefordshire, HR5 3DJ, United Kingdom",no
 16351025,STEWART MARINE PROJECTS LTD,2025-03-28,active,ltd,47640;77210,"C/O Kingston Accountants Ltd 87 Chancery Lane, Ground Floor, London, WC2A 1ET, United Kingdom",no
-16350120,SPARTAN SMART ACCESSORIES LTD,2025-03-28,active,ltd,45310;45320;46420;47710,"128 City Road, London, EC1V 2NX",no
+16350120,SPARTAN SMART ACCESSORIES LTD,2025-03-28,active,ltd,45310;45320;46420;47710,"128 City Road, London, EC1V 2NX",yes
 16351256,GEEKS OF THE GALAXY LIMITED,2025-03-28,active,ltd,47789,"51 Cheapside, Spennymoor, Durham, DL16 6QF, England",no
 16349947,BETWEEN OCEANS LIMITED,2025-03-28,active,ltd,20411;20420;46450;47750,"Unit 1 Granary Business Centre North Street, Hellingly, Hailsham, BN27 4DU, England",no
 16350586,CREATE OPPORTUNITIES TODAY LTD,2025-03-28,active,ltd,47640;47910,"2nd Floor College House, 17 King Edwards Road, London, HA4 7AE, United Kingdom",no
@@ -59722,7 +59602,7 @@ SC797467,ELIXIR OF CHAOS LTD,2024-02-01,active,ltd,47640;47910,"Office 378 3 Fit
 15455362,BRIXTON BEDROOM LIMITED,2024-01-31,active,ltd,47599,"274-280 Brixton Road, Camberwell, London, SW9 6AG, England",no
 15455386,SADDLESDANE EQUESTRIAN SUPPLIES LIMITED,2024-01-31,active,ltd,47789,"Leeside Ashford Road, Badlesmere, Faversham, Kent, ME13 0NX, United Kingdom",no
 15457486,THE GOLF SUBSCRIPTION COMPANY LTD,2024-01-31,active,ltd,47640;47799;47910;77210,"32 32 Belsize Avenue, London, W13 9TF, England",no
-15456690,AWRANUS COMPANY LIMITED,2024-01-31,active,ltd,47710;47910,"128 City Road, London, EC1V 2NX",no
+15456690,AWRANUS COMPANY LIMITED,2024-01-31,active,ltd,47710;47910,"128 City Road, London, EC1V 2NX",yes
 15456471,FENRIR AND FREYA LTD,2024-01-31,active,ltd,47710,"The Old Forge London Road, Brampton, Beccles, NR34 8EL, England",no
 15455849,CARDINAL MERCHANDISE LTD,2024-01-31,active,ltd,47710,"Guilfoyle Sage & Co, 21 Gold Tops, Newport, NP20 4PG, Wales",no
 15458313,CRUZ HANDWEAR LIMITED,2024-01-31,active,ltd,47640,"57 Harrowlands Park, Dorking, RH4 2RA, England",no
@@ -65039,7 +64919,7 @@ SC753525,THE INK BALM LTD,2022-12-20,active,ltd,47750,"12 Keith Street, Kincardi
 14550235,PETRA SPORTING LIMITED,2022-12-20,active,ltd,47710,"Flat 7 Calder Court, 3 Butter Hill, Carshalton, SM5 2TW, United Kingdom",no
 14550604,AVNI'S SAREES LTD,2022-12-20,active,ltd,47710,"21 Mount Drive, Harrow, HA2 7RW, England",no
 14550681,SNEAKACREP LONDON LTD,2022-12-20,active,ltd,47721;47910,"Flat 14 Hunsdon House, Brooke Road, London, E5 8AT, England",no
-14550260,CALLENDRE LIMITED,2022-12-20,active,ltd,46420;47710;47820,"128 City Road, London, EC1V 2NX",no
+14550260,CALLENDRE LIMITED,2022-12-20,active,ltd,46420;47710;47820,"128 City Road, London, EC1V 2NX",yes
 16544449,LUXURY HOTEL MANAGEMENT LIMITED,2025-06-26,active,ltd,55100;96090,"Khepri Corporate Services Ltd 4th Floor,, 95 Chancery Lane, London, WC2A 1DT, United Kingdom",no
 16544367,CASA CRUNCHY LIMITED,2025-06-26,active,ltd,56101,"251 Staines Road, Hounslow, TW3 3JJ, England",no
 16543288,EEZYBUILD LTD,2025-06-26,active,ltd,74100,"165 The Broadway, London, SW19 1NE, England",no
@@ -76537,13 +76417,46 @@ NI693752,OAK DRIVE COMPANY LIMITED,2023-01-16,active,ltd,55100,"69-72 Ebrington 
 14592220,NEON HOTEL LTD,2023-01-14,active,ltd,55100,"15 Yates Street, Blackpool, FY1 2DB, England",no
 14590975,PHOENIX EIGHT LIFESTYLE LTD,2023-01-13,active,ltd,46190;55100,"1 Waterhouse Place, Merry Hill Road, Bushey, WD23 1GR, England",no
 SC755274,SUTHERLAND REAL ESTATE LTD,2023-01-13,active,ltd,55100,"The Westings Inn, Wormadale, Whiteness, Shetland, ZE2 9LJ, Scotland",no
+14589349,CARIBBEAN HOTEL SERVICES LIMITED,2023-01-12,active,ltd,55100,"Crockmore House, Fawley, Henley On Thames, Oxfordshire, RG9 6HY, England",no
+14587370,NORTHERN 2023 LTD,2023-01-12,active,ltd,55100,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+14588600,KN HOTEL LTD,2023-01-12,active,ltd,55100,"104 Albert Road, Blackpool, FY1 4PR, England",no
+14588935,THE ALBION FRESHWATER LTD,2023-01-12,active,ltd,55100,"Sentry Mead, Madeira Road, Totland Bay, PO39 0BJ, United Kingdom",no
 14585680,THE OLD STABLES DUNFIELD LTD,2023-01-11,active,ltd,55100,"Unit D1 Wagon Yard, London Road, Marlborough, SN8 1LH, United Kingdom",no
 14581324,HOMES BY HAYWARDS LTD,2023-01-10,active,ltd,55100,"22 High Mead, Rayleigh, SS6 7DU, England",no
 14582739,THE NEW APOLLO HOTEL LTD,2023-01-10,active,ltd,55100,"29 Chisholm Street, Manchester, M11 2LF, England",no
+14583011,HOTEL 119 LTD,2023-01-10,active,ltd,55100,"183 Woodland Road, Darlington, DL3 9ND, England",no
+14581865,LAKE DISTRICT RETREATS LIMITED,2023-01-10,active,ltd,55100,"Ashlack Estate, Ickentwaite, Ulverston, LA12 8LD, United Kingdom",no
+14582759,ONE EIGHT HOTELS LONDON LTD,2023-01-10,active,ltd,55100,"2nd Floor Connaught House, 1-3 Mount Street, (Entrance Via Davies Street), London, W1K 3NB, United Kingdom",no
 NI693572,THECOUNTRYSIDEVIEW LTD,2023-01-09,active,ltd,55100,"25 Peters Road, Dungiven, Londonderry, BT47 4QZ, Northern Ireland",no
+SC754614,TAYLOR ACCOMODATION LTD,2023-01-09,active,ltd,55100,"The Business Centre, 165 Brook Street, Broughty Ferry, Dundee, DD5 1DJ, Scotland",no
+14580063,ICE HOTELS LTD,2023-01-09,active,ltd,55100,"95 Ashbourne Rd Ashbourne Road, Mackworth, Derby, Derbyshire, DE22 4LZ, England",no
+14580380,AFGROMAN33 LTD,2023-01-09,active,ltd,55100,"114 Vallance Road, London, E1 5BW, United Kingdom",no
+SC754653,WE STEP LIMITED,2023-01-09,active,ltd,55100,"43 Lanark Road, Edinburgh, EH14 1TL, Scotland",no
+14578637,LINEN HIRE CORNWALL LTD,2023-01-09,active,ltd,55100,"Unit S1 Tregath Business Park Tregath Business Park, Camelford, Camelford, PL32 9TX, United Kingdom",no
+14579025,THE LAUNDRY ROOM CORNWALL LTD,2023-01-09,active,ltd,55100;96010,"1 Unit 1 Tregath Business Park, Camelford, Cornwall, PL32 9TX, United Kingdom",no
+14579863,DUA HOLLY LIMITED,2023-01-09,active,ltd,55100,"Office 1 Ickenham House 2-4 High Road, Ickenham, Uxbridge, UB10 8LJ, England",no
+NI693532,SLIEVE GULLION GLAMPING LTD,2023-01-07,active,ltd,55100,"26 Lower Foughill Road, Jonesborough, Newry, BT35 8SQ, Northern Ireland",no
 14575950,FREDRICK'S HOTEL & SPA (MAIDENHEAD) LTD,2023-01-06,active,ltd,55100,"Heath House, West Drayton Road, Hillingdon, UB8 3LA, United Kingdom",no
 14574279,ENCHANTED MILL AND POND HOUSE LTD,2023-01-06,active,ltd,55100,"Mill Cottage 125 Westbrook, Bromham, Chippenham, SN15 2EE, United Kingdom",no
 14575286,THE ALMA ROOMS LTD,2023-01-06,active,ltd,55100,"The Eastfield, 219 Henleaze Road, Bristol, BS9 4NQ, United Kingdom",no
+14575977,A40 INNS LIMITED,2023-01-06,active,ltd,55100,"Unit 1c Eagle Industrial Estate, Church Green, Witney, OX28 4YR, England",no
+14572113,KE HOTELS (LUTON) LTD,2023-01-05,active,ltd,55100,"Aston House, Cornwall Avenue, London, N3 1LF, United Kingdom",yes
+14570530,GYDERS PROPERTY SOLUTIONS LTD,2023-01-04,active,ltd,55100;68310,"124 City Road, London, EC1V 2NX, United Kingdom",yes
+SC754304,RICHMOND HOTEL FA LIMITED,2023-01-04,active,ltd,55100,"5 Main Street, Fort Augustus, PH32 4BD, Scotland",no
+14571078,ANGEL HOUSE ACCOMMODATION LTD,2023-01-04,active,ltd,55100,"569a Christchurch Road Christchurch Road, Bournemouth, BH1 4AH, England",no
+14570909,LYNDHURST STAY LTD,2023-01-04,active,ltd,55100,"Southgate Office Village 286-A Chase Road, Block E, London, Greater London, N14 6HF, England",no
+NI693441,LEGENDERRY HOSPITALITY LIMITED,2023-01-03,active,ltd,55100;56101,"15 Hollyhall Road, Londonderry, BT48 0JU, Northern Ireland",no
+14568349,JZ LINEN&LAUNDRY SERVICES LTD,2023-01-03,active,ltd,55100;96010,"Stanley House, Bramble Road, Swindon, SN2 8ER, England",no
+14568758,PRIMED HOMES LTD,2023-01-03,active,ltd,55100,"25 Swan Mead, Luton, LU4 0YP, England",no
+SC753989,DONNINI (KYLESTROME) LTD,2022-12-30,active,ltd,55100,"Hartfield House, 1 Racecourse View, Ayr, KA7 2TS, Scotland",no
+14563249,BARDAY HOTELS LTD,2022-12-30,active,ltd,55100,"59 Bayswater Road, Birmingham, B20 3AJ, England",no
+14559038,URBAN INN HOLDINGS LIMITED,2022-12-28,active,ltd,55100,"36-38 Dickson Road, Blackpool, Lancashire, FY1 2AJ, United Kingdom",no
+14557883,LUDLOW ESTATES LTD,2022-12-27,active,ltd,55100,"40 Ludlow Avenue, Luton, Bedfordshire, LU1 3RW, United Kingdom",no
+14557802,SPECTRUM APTS LIMITED,2022-12-26,active,ltd,55100,"20 Wenlock Road, London, N1 7GU, England",yes
+14556000,TY GWYN HOUSE LTD,2022-12-23,active,ltd,55100,"Ty Gwyn Guest House, 119, Trehafod Road, Pontypridd, Mid Glamorgan, CF37 2LY, United Kingdom",no
+14557001,FENWICK SUNRISE HOTEL LTD,2022-12-23,active,ltd,55100,"13-15 Fenwick Street, Liverpool, L2 7LS, England",no
+14556897,SENNA INTERNATIONAL LIMITED,2022-12-23,active,ltd,55100,"217 The Reach 39 Leeds Street, Liverpool, Merseyside, L3 2DD, England",no
+14554425,SHELDON HOTEL LIMITED,2022-12-22,active,ltd,55100,"The Sheldon B&B, 9-11 Burlington Place, Eastbourne, BN21 4AS, England",no
 16544728,EQUINE EQUATION SOLUTIONS LTD,2025-06-26,active,ltd,96090,"Monica House, St Augustines Road, Wisbech, Cambs, PE13 3AD, United Kingdom",no
 16544305,HOWE VENTURES LTD,2025-06-26,active,ltd,96090,"3 Barnes Wallis Way, Buckshaw Village, Chorley, PR7 7JA, England",no
 16543490,SBEE98 LIMITED,2025-06-26,active,ltd,96090,"34 Godwin Road, London, E7 0LE",no
@@ -77416,7 +77329,7 @@ NI730362,LANARK BUSINESS PARK MANAGEMENT COMPANY LTD,2025-06-11,active,ltd,96090
 SC851700,URBAN TRANSITION LTD,2025-06-10,active,ltd,96090,"Rodmharie Downies Village, Portlethen, Aberdeen, AB12 4QX, Scotland",no
 16507256,PAWS & PLAY DOGGY DAY CARE LTD,2025-06-10,active,ltd,96090,"Units 10/11 Halliwell Business Park, Rossini Street, Bolton, BL1 8DL, England",no
 16507773,POPPYREX LTD,2025-06-10,active,ltd,96090,"Suite A, 82 James Carter Road, Mildenhall, Suffolk, IP28 7DE, England",no
-16509203,RISING STARS AGENCY UK LTD,2025-06-10,active,ltd,96090,"128 City Road, London, EC1V 2NX",no
+16509203,RISING STARS AGENCY UK LTD,2025-06-10,active,ltd,96090,"128 City Road, London, EC1V 2NX",yes
 16508396,REACHHIGH LTD,2025-06-10,active,ltd,46900;96090,"Suite 105 1 Bedford Row, London, WC1R 4BU, England",yes
 16508857,PAUL HAYLOCK DOG TRAINING LTD,2025-06-10,active,ltd,96090,"C/O Taxgem Ltd, 67 Hough Lane, Leyland, PR25 2SA, United Kingdom",no
 16507329,EIGHT REFORMER STUDIO LIMITED,2025-06-10,active,ltd,93130,"1 & 2 Heritage Park Hayes Way, Cannock, Staffordshire, WS11 7LT, England",no
@@ -86741,7 +86654,7 @@ SC826728,SYNTHETIC SPORTS CONSULTANCY LTD,2024-10-23,active,ltd,96090,"C/O Horiz
 16037794,UJAAN LTD,2024-10-23,active,ltd,96090,"122 Perth Road, Ilford, IG2 6AS, England",no
 16037336,LLANDINAM COMMUNITY INTEREST COMPANY,2024-10-23,active,private-limited-guarant-nsc,96090,"Cross Chambers, 9 High Street, Newtown, Powys, SY16 2NY, United Kingdom",no
 16036587,PERFECT AURORA LIMITED,2024-10-23,active,ltd,74909;96090,"40 Churchill Road East, Wells, BA5 3HU, England",no
-16036989,SO BOXING LTD,2024-10-23,active,ltd,96090,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+16036989,SO BOXING LTD,2024-10-23,active,ltd,96090,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 16037793,SKYBOUND AERIAL STUDIOS LTD,2024-10-23,active,ltd,93110;93130,"40 Westfield Avenue, Woking, GU22 9PG, United Kingdom",no
 16035936,BALA JUDO CLUB LTD,2024-10-23,active,private-limited-guarant-nsc,93120,"Tŷ’R Ysgol, Ffordd Heulog, Llan Ffestiniog, Gwynedd, LL41 4NF, United Kingdom",no
 16037341,BRIGHT BRIDGE ARTS LTD,2024-10-23,active,ltd,96090,"Bartle House, 9 Oxford Court, Manchester, M2 3WQ, England",yes
@@ -87222,7 +87135,7 @@ SC825388,KKR ENTERPRISES LIMITED,2024-10-09,active,ltd,93130,"30 Old Mill Road, 
 16007855,FITME PILATES LTD,2024-10-09,active,ltd,93130,"15 High Street, Welwyn, AL6 9EE, England",no
 16008050,GROOVE REFORMER PILATES LTD,2024-10-09,active,ltd,93130,"6  Thorold Place, Kirk Sandall, Doncaster, South Yorkshire, DN3 1NU, England",no
 16008199,"ABS PROMO CO., LTD",2024-10-09,active,ltd,46190;46900;47910;96090,"7 Copperfield Road, Coventry, West Midlands, England, CV2 4AQ, United Kingdom",yes
-16007479,GEORGE COWLEY CONSULTING LTD,2024-10-09,active,ltd,70221;96090,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",no
+16007479,GEORGE COWLEY CONSULTING LTD,2024-10-09,active,ltd,70221;96090,"1 Allied Business Centre, Coldharbour Lane, Harpenden, AL5 4UT, England",yes
 16006805,X-STREAM CAMS LTD,2024-10-09,active,ltd,96090,"Office 16, Egerton House Tower Road, 2 Tower Road, Birkenhead, CH41 1FN, United Kingdom",no
 SC825353,ECOEARNER ENERGY LIMITED,2024-10-09,active,ltd,96090,"48 West George Street, Glasgow, G2 1BP, Scotland",yes
 16007467,PROTECTING OUR PARK LIMITED,2024-10-09,active,ltd,96090,"6 Pitfield Way, Nether Alderley, Macclesfield, SK10 4YW, England",no
@@ -91878,7 +91791,7 @@ SC811686,SATALITE 2 LTD,2024-05-27,active,ltd,96090,"North Main Street, Carronsh
 15741849,THE LOCKER ROOM LDN LTD,2024-05-25,active,ltd,96090,"104 Propeller Crescent, Croydon, CR0 4FZ",no
 15741715,COAST & COUNTRY DRIFFIELD LIMITED,2024-05-25,active,ltd,68310,"Medina House, 2 Station Avenue, Bridlington, East Riding Of Yorkshire, YO16 4LZ, England",no
 15741942,APSLEY REAL ESTATE LIMITED,2024-05-25,active,ltd,68310,"Building 7 Fifth Floor, Chiswick High Road, London, W4 5YG, England",no
-15742317,TEMSIITY UK & TEMSIITY LTD,2024-05-25,active,ltd,96090,"128 City Road, London, EC1V 2NX",no
+15742317,TEMSIITY UK & TEMSIITY LTD,2024-05-25,active,ltd,96090,"128 City Road, London, EC1V 2NX",yes
 15741748,DEANSTAND INTERNATIONAL LIMITED,2024-05-25,active,ltd,96090,"82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, England",yes
 15741841,NOVA LEE XO LIMITED,2024-05-25,active,ltd,96090,"Datum House, Electra Way, Crewe, Cheshire, CW1 6ZF, England",no
 15741050,FUREVER FRIENDS PET SERVICES LTD,2024-05-25,active,ltd,96090,"Unit 1 Kippax Mill, Goodshawfold Road, Rossendale, BB4 8XN, England",no
@@ -96110,12 +96023,107 @@ SC755781,BODYFIT TRAINING STUDIO LTD,2023-01-18,active,ltd,93130,"Flat 0/2 Dunea
 14590059,COACH ELLA LTD,2023-01-13,active,ltd,85590;93130,"Unit 3-4 Cranmere Court Lustleigh Close, Marsh Barton Trading Estate, Exeter, EX2 8PW, England",no
 14591075,CYSTER FITNESS LTD,2023-01-13,active,ltd,93130,"128 City Road, London, EC1V 2NX, United Kingdom",yes
 14589736,OVER POWER FITNESS (ST NEOTS) LTD,2023-01-12,active,ltd,93130,"14 Otter Way, Eaton Socon, St. Neots, PE19 8LB, England",no
+14588827,ABS-SOLUTE FITNESS UK LTD,2023-01-12,active,ltd,93130,"14588827 - COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",no
+14589497,TARA STONE ESTATE AGENCY LTD,2023-01-12,active,ltd,68310,"Heritage Exchange, South Lane, Elland, HX5 0HG, United Kingdom",no
+14589350,LH FITNESS LTD,2023-01-12,active,ltd,93130,"First Floor 391-395 Hasland Road, Hasland, Chesterfield, Derbyshire, S41 0AQ, England",no
+14589051,THM ESTATES LIMITED,2023-01-12,active,ltd,68310,"5 Ivegate, Yeadon, Leeds, LS19 7RE, England",no
+14588628,ECLIPSE TANNING LTD,2023-01-12,active,ltd,93130,"C30 Aber Road, Flint, CH6 5YL, United Kingdom",no
+14587551,SNAPPY LETS LTD,2023-01-12,active,ltd,68310,"221 Nantwich Road Nantwich Road, Crewe, CW2 6DA, England",no
+14589340,ENFIELDS ILKLEY LIMITED,2023-01-12,active,ltd,68310,"47 Brook Street, Ilkley, LS29 8AG, England",no
+14587568,BCAFITNESS LIMITED,2023-01-12,active,ltd,93130,"72 Beacon Way, Rickmansworth, WD3 7PD, England",no
+14589455,MYGYM BIRKENHEAD LIMITED,2023-01-12,active,ltd,93130,"Tarn House, 77 High Street, Yeadon, Leeds, West Yorkshire, LS19 7SP, United Kingdom",no
 14586486,SHROPSHIRE PROPERTY AUCTIONS LTD,2023-01-11,active,ltd,68310,"6a Ashdown House Sitka Drive, Shrewsbury Business Park, Shrewsbury, Shropshire, SY2 6LG, United Kingdom",no
 14586353,SW GYMS LTD,2023-01-11,active,ltd,93130,"30 Crocus Road, Bristol, Gloucestershire, BS16 7NZ, England",no
+14584193,THE PROPERTY EXPERTS INTL LTD,2023-01-11,active,ltd,68310,"3 Regent Street, Rugby, Warwickshire, CV21 2PE, United Kingdom",no
+14586230,BPS INVESTED 2 LIMITED,2023-01-11,active,ltd,93130,"Unit 3 Crown House Queen Street, Bexleyheath, Kent, DA7 4BT, England",no
+14585660,H & M R S PROPERTIES LIMITED,2023-01-11,active,ltd,68310,"69 High Street, Deeside, CH5 4DD, United Kingdom",no
+14584556,BRIARSWOOD PROPERTY SALES AND LETTINGS LIMITED,2023-01-11,active,ltd,68310,"12 Tunstall Road, Biddulph, Stoke On Trent, Staffordshire, ST8 6HH, England",no
+14586962,YOGA MCR LTD,2023-01-11,active,ltd,93130;93199,"3 The Paddocks, Prestbury, Macclesfield, SK10 4DB, England",no
+14586433,ATD INVENTORY LTD,2023-01-11,active,ltd,68310,"9 Elizabeth Court, St Albans, Hertfordshire, AL4 9JB, England",no
+14585568,AQUA TURRIS LIMITED,2023-01-11,active,ltd,68310,"119 Herbert Jennings Avenue, Wrexham, LL12 7YT, United Kingdom",no
+14585294,GLOBE WORKS PT LIMITED,2023-01-11,active,ltd,93130,"31 Wellington Road, Nantwich, CW5 7ED, England",no
 14582068,SPARTANS ELITE BOXING LTD,2023-01-10,active,ltd,93130,"19 Riley Close, Abingdon, OX14 5RR, England",no
 14583188,ALIGN REAL ESTATE LTD,2023-01-10,active,ltd,68310,"6 Alma Lane, Wilmslow, SK9 5EY, England",no
 SC754871,EMPOWERED EMPLOYEE LTD,2023-01-10,active,ltd,93130,"91 Airbles Road, Motherwell, ML1 2TN, Scotland",no
 14583503,RNT CONSULTANCY LIMITED,2023-01-10,active,ltd,68310,"2 Reynolds Drive, Stockport, SK6 5QF, United Kingdom",no
+14583686,COLLINGWOODS ESTATE AGENTS LIMITED,2023-01-10,active,ltd,68310,"93 Aldwick Road, Bognor Regis, PO21 2NW, England",no
+14582558,ZL FITNESS COACHING LIMITED,2023-01-10,active,ltd,93130,"Afe Accountants Limited Building 4 North London Business Park, Oakleigh Road South, London, N11 1GN, England",no
+14581231,INTER-KURD SOLUTIONS LTD,2023-01-10,active,ltd,68310;80100,"100 Central Avenue, Hounslow, TW3 2QL, England",no
+14583208,FAST TIME LEISURE LIMITED,2023-01-10,active,ltd,93130,"17 Station Road, Sunbury-On-Thames, TW16 6SB, England",no
+14582193,GYMTYM LTD,2023-01-10,active,ltd,93130;93199,"69 Unity Road, Enfield, EN3 6PB, England",no
 14578268,BELLANOVA ESTATES LIMITED,2023-01-09,active,ltd,68310,"86-90 Paul Street, London, EC2A 4NE, England",yes
+14579947,HOMESALE ESTATE AGENTS LIMITED,2023-01-09,active,ltd,68310,"Portland House, 11-13 Station Road, Kettering, Northamptonshire, NN15 7HH, England",no
+14580832,ELEVATE FITNESS STUDIO HUB LIMITED,2023-01-09,active,ltd,93130,"Thornwood House Hollins Lane, Forton, Preston, PR3 0AA, England",no
+SC754733,KILGOUR PROPERTY LIMITED,2023-01-09,active,ltd,68310,"95 Clerk Street, Loanhead, EH20 9RE, Scotland",no
+14578010,MARKS GYM LTD,2023-01-09,active,ltd,93130,"Bedwells Yard, The Airfield, Winkleigh, Devon, EX19 8DW, United Kingdom",no
+14580540,QU FITNESS LTD,2023-01-09,active,ltd,93130,"82 Watling View, St. Albans, AL1 2PA, England",no
+14578506,GOLDEN FUTURE LIMITED,2023-01-09,active,ltd,68310;85600,"15 Chipstead Valley Road, Coulsdon, Surrey, CR5 2RB, England",no
+14578753,TURNERS ESTATE AGENTS LTD,2023-01-09,active,ltd,68310,"81 Shefford Road, Clifton, Bedfordshire, SG17 5RQ, England",no
+14578706,BODY TECH ELLESMERE PORT LTD,2023-01-09,active,ltd,93130,"Office 16 Egerton House, 2 Tower Road, Birkenhead, CH41 1FN, United Kingdom",no
+14577977,MOVE GYMS LTD,2023-01-09,active,ltd,93130,"100 Wandsworth Bridge Road 100 Wandsworth Bridge Road, London, SW6 2TF, England",no
 NI693518,RECON COMPLIANCE LIMITED,2023-01-06,active,ltd,68310,"36 Shanliss Road, Stewartstown, Dungannon, BT71 5PZ, Northern Ireland",no
 SC754486,LANDED REAL ESTATE LIMITED,2023-01-06,active,ltd,68310,"2 Queen's Road, Aberdeen, AB15 4ZT, Scotland",no
+14576710,ELITE FITNESS PROGRAMMES LIMITED,2023-01-06,active,ltd,93130,"6 Chennells, Hatfield, AL10 9HZ, England",no
+NI693500,EVOLVE FITNESS GYM LTD,2023-01-06,active,ltd,93130,"Unit 1 Cottagequinn Business Park, Old Eglish Road, Dungannon, BT71 7PG, Northern Ireland",no
+14574822,FRONTIER PROPERTY CO. LTD,2023-01-06,active,ltd,68310,"The Lodge, Meadow Lane, Stoke-On-Trent, ST11 9RZ, England",no
+14574472,SIMPSONS PROPERTY EXPERTS LIMITED,2023-01-06,active,ltd,68310,"43-45 High Street, Thrapston, Kettering, NN14 4JJ, England",no
+14574439,BOUNDARY WEST LTD,2023-01-06,active,ltd,68310,"84 Walm Lane, London, NW2 4QY, England",no
+14575190,DRAYTONS ESTATES LTD,2023-01-06,active,ltd,68310,"Ace Accountants & Tax Consultants, 127 Fencepiece Road, London, IG6 2LD, England",no
+14573624,OAKRIDGE CONSULTANTS LIMITED,2023-01-05,active,ltd,68310,"1 Regent Street, Clifton, Bristol, BS8 4HW, United Kingdom",no
+14573443,1NFINITY FITNESS LIMITED,2023-01-05,active,ltd,93130,"51 Attercliffe Common, Sheffield, S9 2AE, United Kingdom",no
+14572123,THE GYM DEN LTD,2023-01-05,active,ltd,93130,"8 Timmis Close, Gloucester, Gloucestershire, GL4 4FR",no
+14572120,CLUB WHITE LIMITED,2023-01-05,active,ltd,68310,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+14571970,INTO ESTATE AGENT LIMITED,2023-01-05,active,ltd,68310,"11 Beechwood Drive, Scotter, Gainsborough, DN21 3UL, England",no
+SC754429,EAST COAST PROPERTY SPECIALISTS LTD,2023-01-05,active,ltd,68310,"7 Tyrie Court, Kirkcaldy, KY1 1GE, Scotland",no
+14573791,1NFINITY LIMITED,2023-01-05,active,ltd,93130,"51 Attercliffe Common, Sheffield, S9 2AE, United Kingdom",no
+14569833,LBL REAL ESTATE LIMITED,2023-01-04,active,ltd,68310,"International House, 61 Mosely Street, Manchester, M2 3HZ",no
+14568983,GYM HQ LIMITED,2023-01-04,active,ltd,93130,"87 Teme Street, Tenbury Wells, Worcestershire, WR15 8AE, England",no
+14571013,NOVA ESTATES LTD,2023-01-04,active,ltd,68310,"193 Chesford Road, Luton, LU2 8DS, England",no
+14569712,EDINBURGH ESTATE AGENTS LTD,2023-01-04,active,ltd,68310,"167-169 Great Portland Street, London, W1W 5PF, England",yes
+14569944,ASTON SQUARE SALES LIMITED,2023-01-04,active,ltd,68310,"16 Bell Lane, London, NW4 2AD, England",no
+14570390,MUSE PROPERTY LTD,2023-01-04,active,ltd,68310,"71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",yes
+14565945,GENT PROPERTIES LIMITED,2023-01-03,active,ltd,68310,"7 Lawton Street, Hednesford, WS12 4WU, United Kingdom",no
+14566801,TEAM AGOGE LIMITED,2023-01-03,active,ltd,93130,"Unit A, 101 Bradford Road, Dewsbury, West Yorkshire, WF13 2EW",no
+14567327,PALACE AUCTIONS (LONDON) LTD,2023-01-03,active,ltd,68310,"11 Old Bond Street, London, W1S 4PN, England",no
+14568120,EVERSGATE LIMITED,2023-01-03,active,ltd,68310,"Annecy Court, Ferry Works, Summer Road, Thames Ditton, Surrey, KT7 0QJ, England",no
+14567144,PPM LONDON LIMITED,2023-01-03,active,ltd,68310,"Magnolia House, 11 Spring Villa Road, Edgware, HA8 7EB, England",no
+14566609,GLOW FITNESS LTD,2023-01-03,active,ltd,93130,"93 Moston Street, Stoke-On-Trent, ST1 2LX, England",no
+14566084,AZONE PROPERTIES LTD,2023-01-03,active,ltd,68310,"64 Eastcote Lane, Harrow, HA2 8DH, England",no
+14567908,MARTHA HOMES LIMITED,2023-01-03,active,ltd,68310,"4 The Mews, Clarence Row, Tunbridge Wells, Kent, TN1 1HN, England",no
+14565497,LIVFIT LONDON LTD,2023-01-02,active,ltd,93130,"36 Plymouth Road, Penarth, CF64 3DH, Wales",no
+14564877,THE FITNESS BLITZ LTD,2023-01-01,active,ltd,93130,"New Victoria House, Weston Park Road, Plymouth, PL3 4NU, England",no
+14564027,SAMANTHA CHILD PROPERTY SEARCH LTD,2022-12-30,active,ltd,68310,"Clockhouse, Dogflud Way, Farnham, Surrey, GU9 7UD, United Kingdom",no
+14562379,POPIAS LIMITED,2022-12-30,active,ltd,68310,"38 Frederick Square, London, SE16 5XR, England",no
+14563828,XTREME HEALTH LTD,2022-12-30,active,ltd,85510;93130,"164 West Hendon Broadway, London, NW9 7AA",no
+14562407,TURNKEY BUSINESS DEVELOPERS LTD,2022-12-30,active,ltd,68310,"The Bristol Office, 2nd Floor 5 High Street, Westbury-On-Trym, Bristol, BS9 3BY, England",no
+14561588,LETWORTH ESTATES LIMITED,2022-12-29,active,ltd,68310,"Office 2180 58 Peregrine Road, Ilford, IG6 3SZ, England",no
+14560638,BRIGHTIME REAL ESTATE LTD,2022-12-29,active,ltd,68310,"The Piccadilly Business Centre, Unit C, Manchester, M12 6AE, England",no
+14559361,KEDUR LTD,2022-12-28,active,ltd,33120;33190;46370;68310,"137 Perry's Lane, Wroughton, Swindon, SN4 9BA, England",no
+14559025,YOUR FITNESS NEEDS LIMITED,2022-12-28,active,ltd,93130,"5 Badger Court, Harmby Road, Leyburn, DL8 5BF, England",no
+14560179,VERITAS HOMES PROPERTY GROUP LTD,2022-12-28,active,ltd,68310,"29 Greenbank Road, Watford, Hertfordshire, WD17 4JJ, England",no
+14559985,LIMITLSS PHYSIQUES LTD,2022-12-28,active,ltd,93130,"11 The Horshams, Herne Bay, Kent, CT6 6PF, England",no
+14559065,LOIS JAMES WILSON PROPERTIES LTD,2022-12-28,active,ltd,68310,"39 Heol Fronfraith Fawr, Bridgend, Mid Glamorgan, CF31 5FR, Wales",no
+14559160,THE HERE TO GROUP LTD,2022-12-28,active,ltd,68310,"28 The Mall, London, N14 6LN, England",no
+SC753878,BULLETPROOF STUDIOS LTD,2022-12-28,active,ltd,93130,"Park Chruch, Parkhead Lane, Airdrie, North Lanarkshire, ML6 6NB, United Kingdom",no
+14557932,WESTON FITNESS STUDIO LTD,2022-12-27,active,ltd,93130,"11 Meadowsweet Road, Northampton, NN5 4AS, England",no
+14556282,JANINE HEGARTY BELL LIMITED,2022-12-23,active,ltd,68310,"Haroldville, Gillas Lane East, Houghton Le Spring, Tyne & Wear, DH5 8LB",no
+14556370,GYM NATION LONDON BRIDGE LTD,2022-12-23,active,ltd,93130,"26 Druid Street, London, SE1 2EY, England",no
+14557213,JAMZ PROPERTY GROUP LIMITED,2022-12-23,active,ltd,68310,"36 Chilton Street, London, E2 6DZ, England",no
+14556223,NEST GLOBAL LTD,2022-12-23,active,ltd,68310,"16 Upper Woburn Place, London, Greater London, WC1H 0AF, England",no
+14556505,EXTRA MILE ATHLETES LTD,2022-12-23,active,ltd,93130,"32 Mulberry Way, Armthorpe, Doncaster, DN3 3UE, England",no
+14555877,PRESTIGE PROPERTY INVESTING LTD,2022-12-23,active,ltd,68310,"16 Commerce Square, Nottingham, NG1 1HS, England",no
+14554122,OAKHEART LAND LTD,2022-12-22,active,ltd,68310,"Suite 501 Unit 2 94a Wycliffe Road, Northampton, NN1 5JF, England",no
+14555076,GYM 1 FITNESS LTD,2022-12-22,active,ltd,93130,"960 Capability Green C/O Mmk Accountants, Luton, LU1 3PE, England",no
+14554136,PHILLIP PROPERTIES LTD,2022-12-22,active,ltd,68310,"195-197 Suite Ra01, Wood Street, London, E17 3NU, England",no
+SC753715,M AND M ESTATE AGENTS LTD,2022-12-22,active,ltd,68310,"1 Burns Crescent, Newarthill, Motherwell, ML1 5WE, Scotland",no
+14553103,ANCA REAL ESTATE LTD,2022-12-21,active,ltd,68310,"152 -154 Coles Green Road, London, NW2 7HD, England",no
+14552831,DEBLANKSON CP UK II LIMITED,2022-12-21,active,ltd,93130,"Wsm, Connect House 133-137 Alexandra Road, Wimbledon, London, SW19 7JY, United Kingdom",no
+14553009,HAMSTER LIMITED,2022-12-21,active,ltd,68310,"Suites C,D,E,F, 14th Floor The Plaza, Old Hall Street, Liverpool, L3 9QJ, United Kingdom",no
+14552667,JAGGED HEM STUDIOS LTD,2022-12-21,active,ltd,68310,"81 Wendover Road, Manchester, M23 9EG, England",no
+14552832,CB FITNESS LIMITED,2022-12-21,active,ltd,93130,"31 Lilac Avenue, South Shields, Tyne & Wear, NE34 7PD, England",no
+14552471,CHRIS O'CONNELL REAL ESTATE LTD,2022-12-21,active,ltd,68310,"128 City Road, London, EC1V 2NX, United Kingdom",yes
+14550680,FITNESS WITH GRACE LIMITED,2022-12-20,active,ltd,93130,"53 Beck Square, London, E10 7FU, United Kingdom",no
+14551499,ACHIKAVA HEALTH CLUBS 2 LIMITED,2022-12-20,active,ltd,93130,"171 Old Oak Common Lane, London, W3 7DW, England",no
+14550573,NORTH EAST PROPERTY SURVEYORS LTD,2022-12-20,active,ltd,68310,"3 Birch Street, Fenwick Park, Bedlington, NE22 6FY, England",no
+14551496,MURSELLS ESTATE AGENTS LIMITED,2022-12-20,active,ltd,68310,"8a High Street, Lytchett Matravers, Poole, Dorset, BH16 6BQ, England",no
+14551633,ENNAS PROPERTY GROUP LTD,2022-12-20,active,ltd,68310,"70 Eastfield Road Waltham Cross, Cheshunt, EN8 7EX, England",no
