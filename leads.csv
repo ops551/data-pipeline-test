@@ -1,2 +1,1 @@
 company_number,company_name,date_of_creation,type,emails,phones,whatsapp_candidate,status,sources,website_url,website_context,person_name,job_title,contact_type,email_source_url,role_source_url,pattern_detected,pattern_sample_count,pattern_confidence,verification_status,fallback_used
-17001753,ARTNIFY LTD,2026-01-30,kitchen_interior,billing@artnify.com,+447861968048,yes,lead,officers_api; existing_website,https://artnify.com/about-us/,,Md. Sohag Hossin,director,person_fallback,,,,,,exact_match,yes
