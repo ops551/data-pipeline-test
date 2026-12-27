@@ -854,41 +854,41 @@ const SECTOR_CONFIGS = Object.freeze({
   car_showroom: {
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
-    problem: "missing late-night buyer enquiries on specs or part-exchange and spending hours turning forecourt photos into daily Reels",
-    exampleSolution: "a 24/7 WhatsApp assistant that qualifies buyers and books test-drives straight into your calendar, plus auto-turning showroom photos into walkaround Reels",
-    pitch: "We build a 24/7 WhatsApp assistant that qualifies buyers and books test-drives straight into your calendar, plus auto-turns car photos into walkaround Reels.",
+    problem: "missing late-night buyer enquiries on specs or part-exchange and having nobody around to turn forecourt photos into social videos",
+    exampleSolution: "a 24/7 WhatsApp assistant that books test-drives plus hands-off AI walkaround Reels auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We build a 24/7 WhatsApp assistant that books test-drives plus hands-off AI walkaround Reels auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "walkaround Reels and 24/7 WhatsApp test-drive booking",
+    focus: "AI car walkaround Reels auto-posted to IG/FB/TikTok and 24/7 WhatsApp booking",
     cta: "Want us to send over a quick example of how it looks?",
   },
   watch_showroom: {
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
-    problem: "losing collectors after hours when nobody can reply fast on WhatsApp or keep daily Reels going from stock photos",
-    exampleSolution: "a 24/7 WhatsApp assistant that answers timepiece enquiries and books private viewings while auto-turning stock photos into daily Reels",
-    pitch: "We set up a 24/7 WhatsApp assistant that answers collector questions and books private viewings while auto-turning stock photos into daily Reels.",
+    problem: "losing collectors after hours when nobody can reply fast on WhatsApp or consistently post stock videos",
+    exampleSolution: "a 24/7 WhatsApp assistant for timepiece enquiries and private viewings plus hands-off AI marketing Reels auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We set up a 24/7 WhatsApp assistant for timepiece enquiries and private viewings plus hands-off AI marketing Reels auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "stock Reels and VIP WhatsApp viewing booking",
+    focus: "AI stock marketing Reels auto-posted to IG/FB/TikTok and VIP WhatsApp viewing booking",
     cta: "Want us to send over a quick example of how it looks?",
   },
   bike_showroom: {
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
-    problem: "missing riders messaging after hours about specs or test-rides and not having time to edit walkaround Reels",
-    exampleSolution: "a 24/7 WhatsApp assistant that replies to rider questions and books test-rides into your calendar while turning bike photos into daily Reels",
-    pitch: "We build a 24/7 WhatsApp assistant that replies to rider enquiries and books test-rides while turning bike photos into daily Reels.",
+    problem: "missing riders messaging after hours about specs or test-rides and not having time to edit marketing videos",
+    exampleSolution: "a 24/7 WhatsApp test-ride assistant plus hands-off AI marketing videos of your bikes auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We build a 24/7 WhatsApp test-ride assistant plus hands-off AI marketing videos of your bikes auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "bike walkaround Reels and WhatsApp test-ride booking",
+    focus: "AI bike marketing videos auto-posted to IG/FB/TikTok and WhatsApp booking",
     cta: "Want us to send over a quick example of how it looks?",
   },
   detailing: {
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
-    problem: "missing detailing enquiries while busy in the bay and not having time to turn bay photos into daily Reels",
-    exampleSolution: "a 24/7 WhatsApp assistant that answers package questions and books bay slots while auto-turning job photos into before-and-after Reels",
-    pitch: "We set up a 24/7 WhatsApp assistant that replies to package enquiries and books detailing slots while auto-turning bay photos into Reels.",
+    problem: "missing detailing enquiries while busy in the bay and not having time to turn bay photos into social videos",
+    exampleSolution: "a 24/7 WhatsApp assistant that books detailing slots plus hands-off AI before-and-after Reels auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We set up a 24/7 WhatsApp assistant that books detailing slots plus hands-off AI before-and-after Reels auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "before-and-after Reels and 24/7 WhatsApp slot booking",
+    focus: "AI before-and-after Reels auto-posted to IG/FB/TikTok and 24/7 WhatsApp slot booking",
     cta: "Want us to send over a quick example of how it looks?",
   },
   aesthetics_clinic: {
@@ -915,10 +915,10 @@ const SECTOR_CONFIGS = Object.freeze({
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
     problem: "juggling design enquiries while on site and turning finished project photos into consistent social Reels",
-    exampleSolution: "a WhatsApp assistant that captures project measurements and books home visits alongside automated room-reveal Reels",
-    pitch: "We build a WhatsApp assistant that captures measurements and books design visits while turning project photos into room-reveal Reels.",
+    exampleSolution: "a WhatsApp assistant that books home visits alongside hands-off AI room-reveal Reels auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We build a WhatsApp assistant that books home visits alongside hands-off AI room-reveal Reels auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "room-reveal Reels and WhatsApp consultation booking",
+    focus: "AI room-reveal Reels auto-posted to IG/FB/TikTok and WhatsApp home-visit booking",
     cta: "Want us to send over a quick example of how it looks?",
   },
   estate_agent: {
@@ -964,11 +964,11 @@ const SECTOR_CONFIGS = Object.freeze({
   ecommerce: {
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
-    problem: "losing mobile buyers to missed WhatsApp product questions, slow pages, or inconsistent daily Reels",
-    exampleSolution: "a fast mobile storefront update plus a 24/7 WhatsApp assistant that answers buyer questions and recovers pending checkouts alongside daily product Reels",
-    pitch: "We speed up mobile storefronts and set up a 24/7 WhatsApp assistant for buyer questions and checkout recovery alongside daily product Reels.",
+    problem: "losing mobile buyers to missed WhatsApp product questions, slow pages, or inconsistent social videos",
+    exampleSolution: "fast mobile storefronts and a 24/7 WhatsApp assistant alongside hands-off AI marketing videos of your products auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We speed up mobile storefronts and add a 24/7 WhatsApp assistant alongside hands-off AI marketing videos of your products auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "product Reels, WhatsApp buyer support, and mobile speed",
+    focus: "hands-off AI product videos on IG/FB/TikTok, 24/7 WhatsApp support, and mobile speed",
     cta: "Want us to send over a quick example of how it looks?",
   },
   healthcare: {
@@ -995,10 +995,10 @@ const SECTOR_CONFIGS = Object.freeze({
     role: "DevCenter, a dev agency",
     subject: (name) => `${name} - quick idea`,
     problem: "missing table booking messages during busy dinner service",
-    exampleSolution: "a 24/7 WhatsApp assistant that answers menu questions and confirms table reservations straight into your calendar",
-    pitch: "We set up a 24/7 WhatsApp assistant that handles menu questions and confirms table reservations alongside daily dish Reels.",
+    exampleSolution: "a 24/7 WhatsApp assistant that confirms table reservations alongside hands-off AI dish videos auto-posted to Instagram, Facebook, and TikTok",
+    pitch: "We set up a 24/7 WhatsApp assistant that confirms table reservations alongside hands-off AI dish videos auto-posted to Instagram, Facebook, and TikTok.",
     question: "Would you like us to send over a quick example?",
-    focus: "dish Reels and 24/7 WhatsApp table reservations",
+    focus: "AI dish videos auto-posted to IG/FB/TikTok and 24/7 WhatsApp booking",
     cta: "Want us to send over a quick example of how it looks?",
   },
   b2b: {
@@ -1060,6 +1060,35 @@ function getSectorPillars(sector) {
   return { ...CANONICAL_DEFAULT_PILLARS };
 }
 
+const PRODUCT_BUSINESS_SECTORS = new Set([
+  'car_showroom',
+  'watch_showroom',
+  'bike_showroom',
+  'detailing',
+  'kitchen_interior',
+  'ecommerce',
+  'hospitality'
+]);
+
+const PRODUCT_BUSINESS_REGEX = /\b(?:shop|store|storefront|boutique|retail|products?|goods|merchandise|merch|apparel|clothing|fashion|footwear|shoes?|handbags?|jewel(?:lery|ry|s)?|watch(?:es)?|timepieces?|diamonds?|cars?|supercars?|vans?|vehicles?|motorcycles?|superbikes?|bikes?|cycling|yachts?|boats?|furniture|sofas?|beds?|mattresses?|carpets?|rugs?|lighting|homeware|decor|perfumes?|cosmetics?|skincare|tackle|golf|sports?|cricket|scuba|fabrics?|antiques?|auction(?:s|eers)?|gallery|audio|instruments?|cart is empty|add to cart|checkout|shop now)\b/i;
+
+function hasProductOffering(company = {}, explicitSector = null) {
+  if (!company || typeof company !== 'object') return false;
+  const sector = explicitSector || classifySector(company);
+  if (PRODUCT_BUSINESS_SECTORS.has(sector)) return true;
+  if (sector === 'tech' || sector === 'b2b' || sector === 'trades' || sector === 'healthcare') {
+    return false;
+  }
+  const textToScan = [
+    company.company_name,
+    company.type,
+    company.industry,
+    company.website_context,
+    company.description
+  ].filter(Boolean).join(' ');
+  return PRODUCT_BUSINESS_REGEX.test(textToScan);
+}
+
 function extractSiteSignals(company = {}) {
   const ctx = String(company?.website_context || '');
   const url = String(company?.website_url || '');
@@ -1069,6 +1098,7 @@ function extractSiteSignals(company = {}) {
   const isAuctionOrArt = /\b(?:auctioneers?|auction house|fine art|art gallery|art galleries|collectibles|antiques?)\b/i.test(combined);
   const hasWatchWords = /\b(?:watch(?:es)?|timepiece(?:s)?|horology|rolex|patek|audemars)\b/i.test(specificContent);
   const isFineJewellery = !hasWatchWords && /\b(?:jewel(?:ler|lery|ry|s)?|diamonds?|engagement rings?|bespoke rings?|hatton garden|goldsmiths?)\b/i.test(combined);
+  const isProductBusiness = hasProductOffering(company);
   const hasShopifyOrStorefront = /powered by shopify|cart is empty|add to cart|checkout/i.test(ctx);
   const hasAppointmentFlow = /\b(?:appointment|private view(?:ing)?|workshop|hatton garden|book a visit|consultation)\b/i.test(ctx);
   const hasZeroForms = /Homepage forms:\s*0\b/i.test(ctx);
@@ -1087,17 +1117,21 @@ function extractSiteSignals(company = {}) {
   } else if (lacksInstantChat) {
     observations.push('No live chat or WhatsApp quick-capture widget spotted on the homepage');
   }
+  if (isProductBusiness) {
+    observations.push('Product-based business: eligible for hands-off AI social automation creating marketing videos and auto-posting to Instagram, Facebook & TikTok');
+  }
 
   return {
     isAuctionOrArt,
     isFineJewellery,
+    isProductBusiness,
     hasShopifyOrStorefront,
     hasAppointmentFlow,
     hasZeroForms,
     hasUsLocaleOnUk,
     hasWebsiteSnapshot,
     lacksInstantChat,
-    observations: observations.slice(0, 2)
+    observations: observations.slice(0, 3)
   };
 }
 
@@ -1129,12 +1163,15 @@ function getMockEmail(company = {}, options = {}) {
 
   let problemLine = track.problem;
   let solutionLine = track.exampleSolution;
+  const isProductBusiness = hasProductOffering(company, sector);
   if (sector === "watch_showroom" && signals.isFineJewellery) {
-    problemLine = "missing bespoke jewellery enquiries after hours when clients are browsing rings or custom commissions online";
-    solutionLine = "a 24/7 WhatsApp & web enquiry assistant that answers bespoke commission questions and books workshop appointments directly into your calendar";
+    problemLine = "missing bespoke jewellery enquiries after hours when clients are browsing rings online";
+    solutionLine = "a 24/7 WhatsApp booking assistant alongside hands-off AI marketing videos of your jewellery auto-posted to Instagram, Facebook, and TikTok";
   } else if (signals.isAuctionOrArt && (sector === "ecommerce" || sector === "general")) {
     problemLine = "collectors waiting on condition reports, valuations, or viewing slots after hours without a quick reply";
-    solutionLine = "a fast mobile enquiry & WhatsApp assistant that handles lot/piece questions and books private viewings directly into your calendar";
+    solutionLine = "a 24/7 WhatsApp viewing assistant alongside hands-off AI marketing videos of your pieces auto-posted to Instagram, Facebook, and TikTok";
+  } else if (isProductBusiness && !/instagram/i.test(solutionLine)) {
+    solutionLine = `${solutionLine}, plus hands-off AI marketing videos of your products auto-posted to Instagram, Facebook, and TikTok`;
   }
 
   const sectorHookMap = {
@@ -1318,17 +1355,25 @@ function buildPrompt(company = {}, options = {}) {
     signals.observations.length > 0
       ? `- Observed Site Signals (use naturally if helpful): ${signals.observations.join('; ')}`
       : null,
+    signals.isProductBusiness
+      ? "- Product Business Flag: YES — NEVER OMIT our hands-off AI social media video automation in Paragraph 3."
+      : null,
     "",
     "Message Structure (WhatsApp-style, human, 45 to 75 words max before signature):",
     `1. Greeting: Start with "${greeting}"`,
     hasInspectedWebsite
       ? `2. Company-Specific Problem (1-2 short sentences): Casually mention one specific detail from ${emailCompanyName}'s homepage snapshot without sounding robotic, then call out one practical day-to-day problem a business like theirs faces (e.g. ${track.problem}).`
       : `2. Company-Specific Problem (1-2 short sentences): Casually mention ${emailCompanyName} and call out one practical day-to-day problem a business in their space faces (e.g. ${track.problem}). Do not claim to have reviewed a website.`,
-    `3. Agency Context + 1 Example Solution (1-2 short sentences): Briefly mention we're ${teamName} (a dev agency) and share ONE concrete example of what we build to solve that exact problem (for example: ${track.exampleSolution}).`,
+    signals.isProductBusiness
+      ? `3. Agency Context + Core Automation Pair (1-2 short sentences): Mention we're ${teamName} (a dev agency) and ALWAYS pitch BOTH: (a) fixing their web/WhatsApp booking bottleneck, AND (b) our hands-off social automation where AI creates marketing videos of their products with nobody manually managing it and auto-posts to Instagram, Facebook, and TikTok (example: ${track.exampleSolution}).`
+      : `3. Agency Context + 1 Example Solution (1-2 short sentences): Briefly mention we're ${teamName} (a dev agency) and share ONE concrete example of what we build to solve that exact problem (for example: ${track.exampleSolution}).`,
     `4. Soft Example Ask (1 short sentence): Ask casually if they would like us to send over a quick example (e.g. "${track.cta}").`,
     `5. Sign-off: Must end with:\n${signature}`,
     "",
     "Strict Tone & Style Rules:",
+    signals.isProductBusiness
+      ? "- MANDATORY FOR PRODUCT BUSINESSES (NEVER DROP THIS PITCH): Alongside the web/WhatsApp setup, explicitly mention hands-off AI product marketing videos auto-posted to Instagram, Facebook, and TikTok without anyone needing to manage it."
+      : null,
     "- Write like a real person sending a quick, friendly WhatsApp message — NOT an automated cold email or corporate brochure.",
     "- ALWAYS use \"we\" / \"us\" / \"our\" (we are DevCenter, a dev agency). NEVER write \"I'm\", \"I set up\", \"I can\", or \"I recently reviewed\".",
     "- BANNED ROBOTIC PHRASES: NEVER write \"Reviewing the ... homepage\", \"to help you engage more customers and capture more bookings\", \"tailored automation workflows\", \"around that\", \"delighted\", \"elevate\", \"streamline\", or \"in addition to this core setup, we can custom-build any workflow\".",
@@ -1941,4 +1986,5 @@ module.exports = {
   formatCleanCompanyName,
   getEmailCompanyName,
   extractSiteSignals,
+  hasProductOffering,
 };

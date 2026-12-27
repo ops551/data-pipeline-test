@@ -18,6 +18,7 @@ const {
   resolveRecipientGreetingName,
   isTechOrSoftwareCompany,
   classifySector,
+  hasProductOffering,
   getMockEmail
 } = require('./ai');
 const {
@@ -586,6 +587,7 @@ function generateFollowUpEmail(candidate, options = {}) {
 
   const sector = options.sector || (isTech ? 'tech' : classifySector(combinedContext));
   const sectorTemplate = FOLLOWUP_SECTOR_TEMPLATES[sector] || FOLLOWUP_SECTOR_TEMPLATES.general;
+  const isProductBusiness = hasProductOffering(combinedContext, sector);
 
   const touch = candidate.due_touch === 3 ? 3 : 2;
 
@@ -595,7 +597,10 @@ function generateFollowUpEmail(candidate, options = {}) {
       ? 'Quick follow-up on my note earlier—still buried under client deadlines? We are DevCenter, a dev agency.'
       : 'Quick follow-up on my note earlier—we are DevCenter, a dev agency.';
     const intro = sectorTemplate.touch2Intro || defaultIntro;
-    const hook = sectorTemplate.touch2Hook || sectorTemplate.hook;
+    const baseHook = sectorTemplate.touch2Hook || sectorTemplate.hook;
+    const hook = isProductBusiness && !/instagram|tiktok/i.test(baseHook)
+      ? `${baseHook}, plus hands-off AI product marketing videos auto-posted to Instagram, Facebook, and TikTok`
+      : baseHook;
     const qualifier = isTech ? 'if relevant' : 'if helpful';
 
     body = [
@@ -608,7 +613,10 @@ function generateFollowUpEmail(candidate, options = {}) {
     const defaultBreakup = isTech
       ? 'backend automation and API integrations'
       : 'custom web workflows and enquiry automation';
-    const breakupPhrase = sectorTemplate.breakupPhrase || sectorTemplate.touch3Phrase || defaultBreakup;
+    const baseBreakup = sectorTemplate.breakupPhrase || sectorTemplate.touch3Phrase || defaultBreakup;
+    const breakupPhrase = isProductBusiness && !/instagram|tiktok/i.test(baseBreakup)
+      ? `${baseBreakup} or hands-off AI product videos for Instagram, Facebook, and TikTok`
+      : baseBreakup;
 
     body = [
       'Quick final note from DevCenter before closing the loop—I know priorities fill up fast, so I will not follow up further.',
