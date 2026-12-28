@@ -34,7 +34,7 @@ test('Unit 5.62: buildPrompt forbids 3-pillar numbered lists and uses DevCenter 
   });
 
   assert.ok(prompt.includes('NO NUMBERED LISTS OR BULLETS'));
-  assert.ok(prompt.includes('DevCenter, a dev agency'));
+  assert.ok(prompt.includes('DevCenter a dev agency'));
   assert.ok(prompt.includes('45 and 80 words'));
 });
 
@@ -55,7 +55,7 @@ test('Unit 5.62: Sector-wide verification - all 18 sectors are concise, DevCente
       { sector }
     );
 
-    assert.ok(mock.body.includes('DevCenter, a dev agency'), `Sector ${sector} mock must include DevCenter`);
+    assert.ok(mock.body.includes('DevCenter'), `Sector ${sector} mock must include DevCenter`);
     assert.ok(!/(?:^|\n)\s*1\.\s/m.test(mock.body), `Sector ${sector} mock must not use numbered lists`);
 
     for (const spamWord of FORBIDDEN_SPAM_WORDS) {

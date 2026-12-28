@@ -424,7 +424,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. James Sterling',
           website_url: 'https://premiercars.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'test-drives']
+        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'test drives']
       },
       {
         sector: 'aesthetics_clinic',
@@ -850,13 +850,13 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
 
         // Touch 2 Intro
         assert.ok(
-          followUp.text.includes('Quick follow-up on my note earlier—we are DevCenter, a dev agency.'),
+          followUp.text.includes('Bumping my earlier note from DevCenter our dev agency'),
           'Must include DevCenter Touch 2 bump intro'
         );
 
         // Touch 2 Call to Action
         assert.ok(
-          followUp.text.includes('Worth sending that over?'),
+          followUp.text.includes('Should we send that across'),
           'Must include soft example CTA'
         );
 
@@ -875,12 +875,12 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
       // Specific Sub-Niche Touch 2 Hooks
       // Car showroom hook
       assert.ok(
-        generatedFollowUps[0].text.includes('automated buyer qualification and 24/7 test-drive booking flows'),
-        'Car showroom follow-up must contain buyer qualification & test-drive hook'
+        generatedFollowUps[0].text.includes('automated buyer qualification and round the clock test drive booking flows'),
+        'Car showroom follow-up must contain buyer qualification & test drive hook'
       );
       // Fine dining restaurant hook
       assert.ok(
-        generatedFollowUps[1].text.includes('automated private dining enquiries and 24/7 WhatsApp table bookings'),
+        generatedFollowUps[1].text.includes('automated private dining enquiries and round the clock WhatsApp table bookings'),
         'Restaurant follow-up must contain dining & table reservation hook'
       );
       // Watch atelier hook

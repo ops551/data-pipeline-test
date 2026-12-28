@@ -155,8 +155,8 @@ test('Unit 5.83 - getMockEmail and generateFollowUpEmail never address chris@nor
   };
 
   const mock = getMockEmail(company);
-  assert.ok(mock.body.includes('Hey Chris,'), 'Initial outreach must address recipient as Hey Chris,');
-  assert.ok(!mock.body.includes('Hey Mohammed,'), 'Initial outreach must NEVER address chris@ as Hey Mohammed,');
+  assert.ok(mock.body.includes('Hey Chris'), 'Initial outreach must address recipient as Hey Chris');
+  assert.ok(!mock.body.includes('Hey Mohammed'), 'Initial outreach must NEVER address chris@ as Hey Mohammed');
 
   const followUp = generateFollowUpEmail({
     company_name: 'North Line Motors Ltd',
@@ -165,6 +165,6 @@ test('Unit 5.83 - getMockEmail and generateFollowUpEmail never address chris@nor
     due_touch: 2,
     lead_record: company
   });
-  assert.ok(followUp.text.includes('Hey Chris,'), 'Follow-up touch 2 must address recipient as Hey Chris,');
-  assert.ok(!followUp.text.includes('Hey Mohammed,'), 'Follow-up touch 2 must NEVER address chris@ as Hey Mohammed,');
+  assert.ok(followUp.text.includes('Hey Chris'), 'Follow-up touch 2 must address recipient as Hey Chris');
+  assert.ok(!followUp.text.includes('Hey Mohammed'), 'Follow-up touch 2 must NEVER address chris@ as Hey Mohammed');
 });

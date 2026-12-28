@@ -62,7 +62,7 @@ test('Adversarial: generateFollowUpEmail handles malformed characters, quotes an
   assert.equal(email.isTech, true);
   assert.equal(email.due_touch, 2);
   // Escapes quotes and extracts clean John
-  assert.match(email.text, /^Hey John,/);
+  assert.match(email.text, /^Hey John\n/);
   assert.match(email.subject, /Re: Quick question - O'connor & Sons "global"/i);
   assert.equal(email.inReplyTo, '   <valid_msg_id_123@domain.com>   ');
 });
@@ -79,11 +79,11 @@ test('Adversarial: generateFollowUpEmail handles empty company, empty person and
   };
 
   const email = generateFollowUpEmail(candidate);
-  assert.match(email.text, /^Hey there,/);
+  assert.match(email.text, /^Hey there\n/);
   assert.equal(email.subject, 'Re: Quick question');
   assert.equal(email.inReplyTo, '');
   assert.equal(email.references, '');
-  assert.match(email.text, /closing the loop/);
+  assert.match(email.text, /Last quick note from DevCenter/);
 });
 
 // -----------------------------------------------------------------------------
@@ -676,7 +676,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'car_showroom',
       expectedIsTech: false,
-      expectedTouch2Text: /automated buyer qualification and 24\/7 test-drive booking flows/i
+      expectedTouch2Text: /automated buyer qualification and round the clock test drive booking flows/i
     },
     {
       candidate: {
@@ -690,7 +690,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'bike_showroom',
       expectedIsTech: false,
-      expectedTouch2Text: /automated rider enquiry capture and calendar test-ride bookings/i
+      expectedTouch2Text: /automated rider enquiry capture and calendar test ride bookings/i
     },
     {
       candidate: {
@@ -704,7 +704,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'dentistry',
       expectedIsTech: false,
-      expectedTouch2Text: /after-hours cosmetic enquiry capture and smile assessment booking/i
+      expectedTouch2Text: /after hours cosmetic enquiry capture and smile assessment booking/i
     },
     {
       candidate: {
@@ -718,7 +718,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'fitness',
       expectedIsTech: false,
-      expectedTouch2Text: /automated trial pass sign-ups and WhatsApp member onboarding/i
+      expectedTouch2Text: /automated trial pass sign ups and WhatsApp member onboarding/i
     },
     {
       candidate: {
@@ -732,7 +732,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
       },
       expectedSector: 'pet_grooming',
       expectedIsTech: false,
-      expectedTouch2Text: /automated breed sizing intake and 24\/7 WhatsApp appointment booking/i
+      expectedTouch2Text: /automated breed sizing intake and round the clock WhatsApp appointment booking/i
     },
     {
       candidate: {
@@ -755,7 +755,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
     assert.equal(email.sector, tc.expectedSector, `Expected sector ${tc.expectedSector} but got ${email.sector}`);
     assert.equal(email.isTech, tc.expectedIsTech, `Expected isTech ${tc.expectedIsTech} but got ${email.isTech}`);
     assert.match(email.text, tc.expectedTouch2Text);
-    assert.match(email.text, /Worth sending that over\?/);
+    assert.match(email.text, /Should we send that across/);
     // Strictly zero WhatsApp in signature
     assert.doesNotMatch(email.text, /WhatsApp:/i);
     assert.doesNotMatch(email.text, /\+880/);
@@ -775,8 +775,8 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
   assert.equal(emailTouch3.sector, 'watch_showroom');
   assert.equal(emailTouch3.due_touch, 3);
   assert.match(emailTouch3.text, /collector enquiry automation and private boutique viewing systems/i);
-  assert.match(emailTouch3.text, /closing the loop/i);
-  assert.match(emailTouch3.text, /will not follow up further/i);
+  assert.match(emailTouch3.text, /Last quick note from DevCenter/i);
+  assert.match(emailTouch3.text, /do not clutter your inbox/i);
   assert.doesNotMatch(emailTouch3.text, /WhatsApp:/i);
 });
 

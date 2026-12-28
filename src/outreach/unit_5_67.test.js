@@ -33,7 +33,7 @@ test('Unit 5.67 - By default cleanEmailContent does NOT rewrite casual drafts in
   });
 
   assert.ok(!cleaned.body.includes('3) Dynamic High-Speed Mobile Website'));
-  assert.ok(cleaned.body.includes('DevCenter, a dev agency'));
+  assert.ok(cleaned.body.includes('DevCenter a dev agency'));
 });
 
 test('Unit 5.67 - Length guidance in buildPrompt targets 45 to 80 words before signature', () => {

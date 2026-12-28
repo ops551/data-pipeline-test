@@ -137,8 +137,8 @@ test('Unit 5.57: All 18 sectors in SECTOR_CONFIGS define concise problem-example
     assert.ok(config.exampleSolution && config.exampleSolution.length > 10, `Sector ${sector} must define exampleSolution`);
     assert.match(
       config.cta,
-      /quick example/i,
-      `Sector ${sector} CTA must ask to send a quick example`
+      /quick (?:sample|walkthrough)/i,
+      `Sector ${sector} CTA must ask to send a quick sample or walkthrough`
     );
   }
 });
@@ -153,7 +153,7 @@ test('Unit 5.57: All 18 mock email bodies are concise WhatsApp-style DevCenter p
       website_url: 'https://acmetest.co.uk'
     }, { sector });
 
-    assert.ok(mock.body.includes('DevCenter, a dev agency'), `Sector ${sector} mock email must include DevCenter`);
+    assert.ok(mock.body.includes('DevCenter'), `Sector ${sector} mock email must include DevCenter`);
     assert.ok(!/(?:^|\n)\s*1\.\s/m.test(mock.body), `Sector ${sector} mock email must not use 3-pillar list`);
 
     // Verify zero forbidden spam words
