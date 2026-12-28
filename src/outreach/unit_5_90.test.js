@@ -23,17 +23,17 @@ test('Unit 5.90: Gurusamy Goldsmiths UK / Saravana scenario produces human Whats
   const prompt = buildPrompt(company);
   assert.ok(prompt.includes('DevCenter'), 'Prompt must specify DevCenter');
   assert.ok(prompt.includes('dev agency'), 'Prompt must specify dev agency context');
-  assert.ok(prompt.includes('always use "we", "us", "our"'), 'Prompt must enforce plural we voice');
-  assert.ok(prompt.includes('BANNED ROBOTIC PHRASES'), 'Prompt must explicitly ban robotic homepage opener');
+  assert.ok(prompt.includes('always use we us our'), 'Prompt must enforce plural we voice');
+  assert.ok(prompt.includes('BANNED CLICHES AND ROBOTIC PHRASES'), 'Prompt must explicitly ban robotic opener');
   assert.ok(prompt.includes('45 to 75 words max'), 'Prompt must enforce ultra-short length');
 
   const email = await generateEmail(company, { mock: true });
   const bodyWithoutSig = email.body.split('\n\nBest regards,')[0];
   const wordCount = bodyWithoutSig.trim().split(/\s+/).length;
 
-  assert.ok(email.body.startsWith('Hey Saravana,'), 'Must greet Saravana naturally');
-  assert.ok(email.body.includes("We're DevCenter, a dev agency"), 'Must introduce DevCenter as a dev agency using we');
-  assert.ok(email.body.includes('Want us to send over a quick example'), 'Must offer to send an example if interested');
+  assert.ok(email.body.startsWith('Hey Saravana'), 'Must greet Saravana naturally');
+  assert.ok(email.body.includes("We run a dev agency called DevCenter"), 'Must introduce DevCenter as a dev agency using we');
+  assert.ok(email.body.includes('Mind if we build a quick sample video'), 'Must offer to send a sample if interested');
   assert.ok(!email.body.includes('Reviewing the'), 'Must not contain robotic Reviewing opener');
   assert.ok(!email.body.includes('tailored automation workflows'), 'Must not contain robotic workflow buzzwords');
   assert.ok(!/\b(?:I|I'm|I've)\b/.test(bodyWithoutSig), `Must use we instead of I/I'm in body:\n${bodyWithoutSig}`);
@@ -51,7 +51,7 @@ test('Unit 5.90: All 18 sectors produce concise WhatsApp-style messages (<85 wor
     const words = bodyWithoutSig.trim().split(/\s+/).length;
 
     assert.ok(words <= 85, `Sector ${sector} body (${words} words) exceeds 85 words`);
-    assert.ok(email.body.includes('DevCenter, a dev agency'), `Sector ${sector} missing DevCenter agency context`);
+    assert.ok(email.body.includes('DevCenter'), `Sector ${sector} missing DevCenter agency context`);
     assert.ok(!/\b(?:I|I'm|I've)\b/.test(bodyWithoutSig), `Sector ${sector} uses singular I instead of we`);
     assert.ok(!/(?:^|\n)\s*[123][).]/m.test(bodyWithoutSig), `Sector ${sector} should not contain numbered pillar lists`);
 
@@ -75,7 +75,7 @@ test('Unit 5.90: cleanEmailContent preserves short AI drafts without injecting 3
     sector: 'watch_showroom'
   });
 
-  assert.equal(cleaned.subject, 'Gurusamy Goldsmiths - quick idea');
+  assert.equal(cleaned.subject, 'Gurusamy Goldsmiths quick idea');
   assert.ok(!cleaned.body.includes('3) Dynamic High-Speed Mobile Website'), 'Must never inject legacy Pillar 3 essay');
   assert.ok(!cleaned.body.includes('2) 24/7 WhatsApp Booking Assistant'), 'Must never inject legacy Pillar 2 essay');
   assert.ok(cleaned.body.includes('Best regards,\nNahid'), 'Must preserve signature');

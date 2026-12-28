@@ -16,7 +16,7 @@ test("Unit 5.64: All 18 sectors in SECTOR_CONFIGS define DevCenter agency role, 
     assert.ok(cfg.role.includes("DevCenter"), `Sector ${sector} role must reference DevCenter`);
     assert.ok(cfg.problem && cfg.problem.length > 10, `Sector ${sector} must define problem`);
     assert.ok(cfg.exampleSolution && cfg.exampleSolution.length > 10, `Sector ${sector} must define exampleSolution`);
-    assert.ok(cfg.cta.toLowerCase().includes("example"), `Sector ${sector} CTA must mention sending an example`);
+    assert.ok(/sample|walkthrough/i.test(cfg.cta), `Sector ${sector} CTA must mention sending a sample or walkthrough`);
   }
 });
 
@@ -27,8 +27,8 @@ test("Unit 5.64: buildPrompt instructs casual WhatsApp-style DevCenter agency pi
     officer_name: "Khalid Rahman",
   });
 
-  assert.ok(prompt.includes("DevCenter, a dev agency"));
-  assert.ok(prompt.includes('always use "we", "us", "our"'));
+  assert.ok(prompt.includes("DevCenter a dev agency"));
+  assert.ok(prompt.includes('always use we us our'));
   assert.ok(prompt.includes("WhatsApp message"));
   assert.ok(prompt.includes("45 and 80 words"));
   assert.ok(prompt.includes("NO NUMBERED LISTS OR BULLETS"));
@@ -46,8 +46,8 @@ test("Unit 5.64: getMockEmail provides concise DevCenter agency example pitch an
 
     assert.ok(mock.body, `Sector ${sector} mock must have body`);
     assert.ok(mock.subject, `Sector ${sector} mock must have subject`);
-    assert.ok(mock.body.includes("DevCenter, a dev agency"), `Sector ${sector} must include DevCenter agency context`);
-    assert.ok(mock.body.includes("example"), `Sector ${sector} must offer an example`);
+    assert.ok(mock.body.includes("DevCenter"), `Sector ${sector} must include DevCenter agency context`);
+    assert.ok(/sample|walkthrough/i.test(mock.body), `Sector ${sector} must offer a sample or walkthrough`);
 
     const beforeSig = mock.body.split("\n\nBest regards,")[0];
     const wordCount = beforeSig.trim().split(/\s+/).length;
@@ -72,8 +72,8 @@ test("Unit 5.64: Chrono Asset Management email scenario produces concise WhatsAp
     website: "https://chronoasset.co.uk",
   });
 
-  assert.ok(mock.body.includes("Hey Khalid,"));
+  assert.ok(mock.body.includes("Hey Khalid"));
   assert.ok(mock.body.includes("Chrono Asset Management"));
-  assert.ok(mock.body.includes("DevCenter, a dev agency"));
-  assert.ok(mock.body.includes("Want us to send over a quick example of how it looks?"));
+  assert.ok(mock.body.includes("DevCenter"));
+  assert.ok(mock.body.includes("Mind if we build a quick sample video from one of your listings and send it across"));
 });

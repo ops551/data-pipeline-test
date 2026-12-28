@@ -27,15 +27,15 @@ test('Unit 5.92: resolveRecipientGreetingName never turns shop@, cs@, or booking
     person_name: 'Stacey William Dawes',
     sent_to: 'shop@grovegallery.com'
   });
-  assert.ok(!withDirector.body.includes('Hey Shop,'), 'Must never greet shop@ as Hey Shop,');
-  assert.ok(withDirector.body.startsWith('Hey Stacey,'));
+  assert.ok(!withDirector.body.includes('Hey Shop'), 'Must never greet shop@ as Hey Shop');
+  assert.ok(withDirector.body.startsWith('Hey Stacey'));
 
   const noDirector = getMockEmail({
     company_name: 'GROVE GALLERY (SHOREDITCH) LTD',
     sent_to: 'shop@grovegallery.com'
   });
-  assert.ok(!noDirector.body.includes('Hey Shop,'));
-  assert.ok(noDirector.body.startsWith('Hey Grove Gallery (Shoreditch),'));
+  assert.ok(!noDirector.body.includes('Hey Shop'));
+  assert.ok(noDirector.body.startsWith('Hey Grove Gallery (Shoreditch)'));
 });
 
 test('Unit 5.92: formatCleanCompanyName preserves 2-letter consonant brand initials like JB', () => {
@@ -153,7 +153,7 @@ test('Unit 5.92: DevCenter 1-page PDF asset exists and attaches cleanly to Touch
     assert.equal(capturedMails.length, 1);
     assert.equal(capturedMails[0].attachments.length, 1);
     assert.equal(capturedMails[0].attachments[0].filename, 'devcenter-example.pdf');
-    assert.ok(capturedMails[0].text.includes('Quick follow-up on my note earlier—we are DevCenter, a dev agency.'));
+    assert.ok(capturedMails[0].text.includes('Bumping my earlier note from DevCenter our dev agency'));
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

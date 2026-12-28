@@ -67,13 +67,13 @@ test('Unit 5.79: generateFollowUpEmail includes quoted pitch in text and html fo
   assert.equal(email.inReplyTo, '<c1fdccaf-0718-c2ee-b3ce-a48da757936e@mail.usasocialhubofficial.com>');
 
   // 2. Fresh note at the top
-  assert.match(email.text, /^Hey Xhanluka,/);
-  assert.ok(email.text.includes('Quick follow-up on my note earlier—we are DevCenter, a dev agency.'));
+  assert.match(email.text, /^Hey Xhanluka\n/);
+  assert.ok(email.text.includes('Bumping my earlier note from DevCenter our dev agency'));
 
   // 3. Quoted text with "> " prefix
   assert.ok(email.text.includes('wrote:'));
-  assert.ok(email.text.includes('> Hey Xhanluka,'));
-  assert.ok(email.text.includes('> Saw Hubdub Camper'));
+  assert.ok(email.text.includes('> Hey Xhanluka'));
+  assert.ok(email.text.includes('> Who turns finished room photos'));
   assert.ok(email.quotedText.length > 0, 'quotedText field must be populated');
 
   // 4. HTML blockquote present
@@ -190,7 +190,7 @@ test('Unit 5.79: runFollowUpPipeline delivers html with blockquote to sendEmail'
   const sent = dispatchedEmails[0];
   assert.equal(sent.to, 'craft@kitchencraft.co.uk');
   assert.equal(sent.inReplyTo, '<touch1_99001122@domain.com>');
-  assert.ok(sent.text.includes('> Hey Robert,'));
+  assert.ok(sent.text.includes('> Hey Robert'));
   assert.ok(sent.html.includes('class="gmail_quote"'));
   assert.ok(sent.html.includes('<blockquote class="gmail_quote"'));
 

@@ -57,10 +57,10 @@ test('Unit 5.61: Short WhatsApp-style DevCenter agency prompt and plural we voic
     sic_codes: '45112',
   });
 
-  assert.ok(prompt.includes('DevCenter, a dev agency'), 'Prompt must identify DevCenter as a dev agency');
-  assert.ok(prompt.includes('always use "we", "us", "our"'), 'Prompt must mandate plural we voice');
+  assert.ok(prompt.includes('DevCenter a dev agency'), 'Prompt must identify DevCenter as a dev agency');
+  assert.ok(prompt.includes('always use we us our'), 'Prompt must mandate plural we voice');
   assert.ok(prompt.includes('WhatsApp message'), 'Prompt must ask for WhatsApp-style casual tone');
-  assert.ok(prompt.includes('BANNED ROBOTIC PHRASES'), 'Prompt must ban robotic templates');
+  assert.ok(prompt.includes('BANNED CLICHES AND ROBOTIC PHRASES'), 'Prompt must ban robotic templates');
 });
 
 // ---------------------------------------------------------------------------
@@ -85,7 +85,7 @@ test('Unit 5.61: Problem-Solution + Website Evidence Rules in buildPrompt and ge
   });
 
   assert.ok(
-    promptWithSnapshot.includes('Casually mention one specific detail from Sterling Watches'),
+    promptWithSnapshot.includes('referencing one specific detail from Sterling Watches'),
     'Prompt with snapshot must reference homepage casually',
   );
 });
@@ -97,8 +97,8 @@ test('Unit 5.61: Soft Example Offer in CTA across SECTOR_CONFIGS, buildPrompt, a
   assert.equal(Object.keys(SECTOR_CONFIGS).length, 18, 'SECTOR_CONFIGS must define exactly 18 sectors');
   for (const [sector, config] of Object.entries(SECTOR_CONFIGS)) {
     assert.ok(
-      config.cta.toLowerCase().includes('example'),
-      `Sector ${sector} cta must offer an example (found: "${config.cta}")`,
+      /sample|walkthrough/i.test(config.cta),
+      `Sector ${sector} cta must offer a sample or walkthrough (found: "${config.cta}")`,
     );
   }
 
@@ -107,8 +107,8 @@ test('Unit 5.61: Soft Example Offer in CTA across SECTOR_CONFIGS, buildPrompt, a
     sic_codes: '45200',
   });
   assert.ok(
-    prompt.includes('Want us to send over a quick example of how it looks?'),
-    'Step 4 in buildPrompt must specify soft example CTA',
+    prompt.includes('Mind if we build a quick sample video from one of your listings and send it across'),
+    'Step 4 in buildPrompt must specify soft sample CTA',
   );
 
   for (const sector of ALL_QUALIFIED_SECTORS) {
@@ -117,8 +117,8 @@ test('Unit 5.61: Soft Example Offer in CTA across SECTOR_CONFIGS, buildPrompt, a
       { sector },
     );
     assert.ok(
-      mock.body.toLowerCase().includes('example'),
-      `Sector ${sector} mock email must include example offer in CTA`,
+      /sample|walkthrough/i.test(mock.body),
+      `Sector ${sector} mock email must include sample or walkthrough CTA`,
     );
   }
 });
@@ -135,7 +135,7 @@ test('Unit 5.61: Parser & Legacy Auto-Healing Safety in cleanEmailContent', () =
     companyName: 'Horizon Ltd',
   });
   assert.ok(
-    cleanedBrackets.body.includes('24/7 WhatsApp Booking Assistant: answers buyer enquiries and books test-drives'),
+    cleanedBrackets.body.includes('round the clock WhatsApp Booking Assistant answers buyer enquiries and books test drives'),
     'Bracketed feature name and description must be unwrapped and preserved',
   );
   assert.ok(

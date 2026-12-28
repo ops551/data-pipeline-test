@@ -17,8 +17,8 @@ test('Unit 5.66 - Layer 1: buildPrompt enforces short WhatsApp-style DevCenter a
     );
 
     assert.ok(prompt.includes('WhatsApp message'));
-    assert.ok(prompt.includes('DevCenter, a dev agency'));
-    assert.ok(prompt.includes('always use "we", "us", "our"'));
+    assert.ok(prompt.includes('DevCenter a dev agency'));
+    assert.ok(prompt.includes('always use we us our'));
     assert.ok(prompt.includes('45 and 80 words'));
     assert.ok(prompt.includes('NO NUMBERED LISTS OR BULLETS'));
   }
@@ -32,7 +32,7 @@ test('Unit 5.66 - Layer 2: cleanEmailContent preserves short drafts cleanly acro
     });
 
     const cleaned = cleanEmailContent(draft, { companyName: 'Apex Test Ltd', sector });
-    assert.ok(cleaned.body.includes('DevCenter, a dev agency'));
+    assert.ok(cleaned.body.includes('DevCenter a dev agency'));
     assert.ok(!cleaned.body.includes('3) Dynamic High-Speed Mobile Website'));
     assert.ok(cleaned.body.includes('Best regards,\nNahid'));
   }
@@ -56,7 +56,7 @@ test('Unit 5.66 - End-to-End Simulation: Watch showroom generates short DevCente
     person_name: 'Akiva'
   }, { model: mockModel });
 
-  assert.ok(email.body.startsWith('Hey Akiva,'));
-  assert.ok(email.body.includes('DevCenter, a dev agency'));
+  assert.ok(email.body.startsWith('Hey Akiva'));
+  assert.ok(email.body.includes('DevCenter a dev agency'));
   assert.ok(!email.body.includes('3) Dynamic High-Speed Mobile Website'));
 });
