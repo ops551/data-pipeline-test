@@ -112,24 +112,37 @@ function filterCandidates(
     'agent_address'
   ];
 
-  // Prioritize recent active companies (<= 540 days old) ahead of stale >18m leftovers,
-  // then Tier 1 prime luxury physical product niches first (Rank 2 > Rank 1 > Rank 0), then freshest dates.
+  // Prioritize Tier 1 (100) ahead of Tier 2 (60), then recent active companies (<= 540 days old)
+  // ahead of stale >18m leftovers, then prime luxury physical product niches (Rank 2 > Rank 1 > Rank 0),
+  // deprioritizing catch-all 96090-only Tier 2 entries behind specific Tier 2 SICs, then freshest dates.
+  const isCatchAll96090 = (sicStr) => {
+    const codes = String(sicStr || '')
+      .split(/[;,]/)
+      .map(c => c.trim())
+      .filter(Boolean);
+    return codes.length > 0 && codes.every(c => c === '96090');
+  };
   const FRESH_CUTOFF_DAYS = 540;
   candidates.sort((a, b) => {
-    const freshA = (typeof a._daysOld === 'number' && a._daysOld <= FRESH_CUTOFF_DAYS) ? 1 : 0;
-    const freshB = (typeof b._daysOld === 'number' && b._daysOld <= FRESH_CUTOFF_DAYS) ? 1 : 0;
-    if (freshB !== freshA) {
-      return freshB - freshA;
-    }
     const scoreA = getSicPriority(a.sic_codes);
     const scoreB = getSicPriority(b.sic_codes);
     if (scoreB !== scoreA) {
       return scoreB - scoreA;
     }
+    const freshA = (typeof a._daysOld === 'number' && a._daysOld <= FRESH_CUTOFF_DAYS) ? 1 : 0;
+    const freshB = (typeof b._daysOld === 'number' && b._daysOld <= FRESH_CUTOFF_DAYS) ? 1 : 0;
+    if (freshB !== freshA) {
+      return freshB - freshA;
+    }
     const luxA = getLuxurySortRank(a.sic_codes);
     const luxB = getLuxurySortRank(b.sic_codes);
     if (luxB !== luxA) {
       return luxB - luxA;
+    }
+    const catchA = isCatchAll96090(a.sic_codes) ? 1 : 0;
+    const catchB = isCatchAll96090(b.sic_codes) ? 1 : 0;
+    if (catchA !== catchB) {
+      return catchA - catchB;
     }
     const dateA = a.date_of_creation || '';
     const dateB = b.date_of_creation || '';
