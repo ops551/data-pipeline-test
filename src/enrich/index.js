@@ -102,6 +102,8 @@ async function runEnrichment(options = {}) {
 
   try {
     const BATCH_SIZE = options.batchSize || process.env.ENRICH_BATCH_SIZE || 25;
+    const maxConsecutiveSearchBlocked = options.maxConsecutiveSearchBlocked ?? 8;
+    let consecutiveSearchBlocked = 0;
     const candidatesToProcess = candidates.slice(0, BATCH_SIZE);
     for (const [index, company] of candidatesToProcess.entries()) {
       console.log(`\nProcessing [${index + 1}/${candidatesToProcess.length}] (Total pending: ${count}): ${company.company_name} (${company.company_number})`);
@@ -130,9 +132,20 @@ async function runEnrichment(options = {}) {
       const searchRes = options.searchFn
         ? await options.searchFn(scraper, company.company_name, company)
         : (typeof scraper.search === 'function' ? await searchCompany(scraper, company) : { has_website: false, websiteUrl: '', socialUrls: [] });
+      if (searchRes && searchRes.searchBlocked) {
+        consecutiveSearchBlocked++;
+        console.warn(`  [SearchBlocked] Search engines unavailable/rate-limited for ${company.company_name} (${company.company_number}). Skipping without marking enriched.`);
+        if (consecutiveSearchBlocked >= maxConsecutiveSearchBlocked) {
+          console.warn(`\n[SearchCircuitBreaker] Search blocked for ${consecutiveSearchBlocked} consecutive companies. Halting batch to preserve un-enriched candidates.`);
+          break;
+        }
+        continue;
+      }
+      consecutiveSearchBlocked = 0;
       const resolvedWebsiteUrl = (searchRes && (searchRes.websiteUrl || searchRes.website)) || '';
       let website = { url: resolvedWebsiteUrl, context: '' };
       let peopleFromSite = [];
+      let aiAlreadyQualified = false;
       
       if (searchRes && searchRes.has_website && resolvedWebsiteUrl) {
         sources.push('existing_website');
@@ -164,6 +177,7 @@ async function runEnrichment(options = {}) {
                 recordEnriched(enrichedFile, company.company_number);
                 continue;
               }
+              aiAlreadyQualified = true;
               if (aiQual.category && aiQual.category !== 'None') {
                 company.type = aiQual.category;
               }
@@ -259,8 +273,13 @@ async function runEnrichment(options = {}) {
         sources.push('web_scrape');
       }
 
+      const hasOnlinePresence = Boolean(
+        (searchRes && searchRes.has_website) ||
+        (searchRes && Array.isArray(searchRes.socialUrls) && searchRes.socialUrls.length > 0) ||
+        websiteEmails.length > 0
+      );
       let leadershipRes = { html: '', links: [] };
-      if (typeof scraper?.search === 'function') {
+      if (typeof scraper?.search === 'function' && hasOnlinePresence) {
         leadershipRes = await searchCompanyLeadership(scraper, company.company_name);
       }
       if (leadershipRes.html) {
@@ -278,7 +297,7 @@ async function runEnrichment(options = {}) {
         recordEnriched(enrichedFile, company.company_number);
         continue;
       }
-      if (shouldRunAiQualifier && website.context) {
+      if (shouldRunAiQualifier && website.context && !aiAlreadyQualified) {
         const aiQual = await classifyLuxury(company, website.context, options);
         if (!aiQual.qualified) {
           console.log(`  [AI Qualifier] Disqualified ${company.company_name} (${company.company_number}): ${aiQual.reason}. Skipping lead generation.`);

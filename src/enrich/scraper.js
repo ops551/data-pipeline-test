@@ -92,6 +92,36 @@ function extractLinksFromHtml(html, baseUrl = 'https://uk.search.yahoo.com') {
   return [...new Set(links)];
 }
 
+const DEFAULT_SEARCH_ENGINES = Object.freeze([
+  {
+    name: 'yahoo',
+    buildUrl: (q) => `https://uk.search.yahoo.com/search?p=${encodeURIComponent(q)}`
+  },
+  {
+    name: 'duckduckgo',
+    buildUrl: (q) => `https://html.duckduckgo.com/html/?q=${encodeURIComponent(q)}`
+  }
+]);
+
+const SERP_MARKER_REGEX = /(?:gov\.uk|endole|pomanda|bizdb|companieshouse|comp-title|algo-sr|result__a|result__url|web-result)/i;
+
+function isSearchResponseBlocked(res) {
+  if (!res || typeof res !== 'object') return true;
+  const status = Number(res.statusCode);
+  if (status === 0 || status === 403 || status === 429 || status === 503) {
+    return true;
+  }
+  const html = String(res.html || '');
+  if (html.length < 300) {
+    return true;
+  }
+  const links = extractLinksFromHtml(html, res.finalUrl || 'https://uk.search.yahoo.com');
+  if (links.length > 0) {
+    return false;
+  }
+  return !SERP_MARKER_REGEX.test(html);
+}
+
 async function createScraper(options = {}) {
   const puppeteerInstance = options.puppeteer || puppeteerExtra;
   const launchArgs = Array.from(new Set([...DEFAULT_LAUNCH_ARGS, ...(options.args || [])]));
@@ -109,6 +139,11 @@ async function createScraper(options = {}) {
   const browser = await puppeteerInstance.launch(launchOptions);
   const defaultTimeout = options.defaultTimeout ?? 25000;
   const defaultUserAgent = options.userAgent || DEFAULT_USER_AGENT;
+  const searchEngines = Array.isArray(options.searchEngines) && options.searchEngines.length > 0
+    ? options.searchEngines
+    : DEFAULT_SEARCH_ENGINES;
+  const defaultSearchDelayMs = options.searchDelayMs !== undefined ? options.searchDelayMs : 350;
+  let lastSearchAt = 0;
   let isClosed = false;
 
   async function fetchHtml(url, fetchOptions = {}) {
@@ -197,43 +232,101 @@ async function createScraper(options = {}) {
       throw new Error('Search query must be a non-empty string');
     }
 
-    let searchUrl = searchOptions.searchUrl;
-    if (!searchUrl) {
-      searchUrl = `https://uk.search.yahoo.com/search?p=${encodeURIComponent(query.trim())}`;
+    const trimmedQuery = query.trim();
+    if (searchOptions.searchUrl) {
+      const res = await fetchHtml(searchOptions.searchUrl, {
+        throwOnError: false,
+        ...searchOptions
+      });
+      const links = extractLinksFromHtml(res.html, res.finalUrl || searchOptions.searchUrl);
+      return {
+        html: res.html,
+        links,
+        statusCode: res.statusCode,
+        engine: 'custom',
+        blocked: isSearchResponseBlocked(res)
+      };
     }
 
-    let res = await fetchHtml(searchUrl, {
-      throwOnError: false,
-      ...searchOptions
-    });
-    
-    // Handle Yahoo consent
-    if (res.html && res.html.includes('consent')) {
-       try {
-         const page = await browser.newPage();
-         await page.setUserAgent(defaultUserAgent);
-         await page.goto(searchUrl, { waitUntil: 'domcontentloaded', timeout: 15000 });
-         
-         const consentBtn = await page.$('button[name="agree"]');
-         if (consentBtn) {
+    const delayMs = searchOptions.searchDelayMs !== undefined
+      ? searchOptions.searchDelayMs
+      : defaultSearchDelayMs;
+    let lastRes = null;
+    let lastUnblocked = null;
+
+    for (let i = 0; i < searchEngines.length; i++) {
+      const engine = searchEngines[i];
+      const searchUrl = engine.buildUrl(trimmedQuery);
+
+      if (delayMs > 0 && lastSearchAt > 0) {
+        const elapsed = Date.now() - lastSearchAt;
+        if (elapsed < delayMs) {
+          await new Promise((resolve) => setTimeout(resolve, delayMs - elapsed));
+        }
+      }
+
+      const res = await fetchHtml(searchUrl, {
+        throwOnError: false,
+        ...searchOptions
+      });
+      lastSearchAt = Date.now();
+
+      // Handle Yahoo GDPR cookie consent banner
+      if (engine.name === 'yahoo' && res.html && res.html.includes('consent')) {
+        try {
+          const page = await browser.newPage();
+          await page.setUserAgent(defaultUserAgent);
+          await page.goto(searchUrl, { waitUntil: 'domcontentloaded', timeout: 15000 });
+
+          const consentBtn = await page.$('button[name="agree"]');
+          if (consentBtn) {
             await Promise.all([
-               page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 10000 }).catch(() => {}),
-               consentBtn.click()
+              page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 10000 }).catch(() => {}),
+              consentBtn.click()
             ]);
             res.html = await page.content();
             res.finalUrl = page.url();
-         }
-         await page.close().catch(() => {});
-       } catch (e) {
-         // ignore
-       }
+          }
+          await page.close().catch(() => {});
+        } catch (e) {
+          // ignore
+        }
+      }
+
+      const links = extractLinksFromHtml(res.html, res.finalUrl || searchUrl);
+      const blocked = isSearchResponseBlocked(res);
+      lastRes = res;
+
+      if (!blocked) {
+        lastUnblocked = {
+          html: res.html,
+          links,
+          statusCode: res.statusCode,
+          engine: engine.name,
+          blocked: false
+        };
+      }
+
+      const isLast = i === searchEngines.length - 1;
+      if (!blocked && (links.length > 0 || isLast)) {
+        return lastUnblocked;
+      }
+
+      if (!isLast) {
+        console.warn(`[Scraper] ${engine.name} search returned ${blocked ? 'blocked/empty' : '0 links'} (HTTP ${res.statusCode}); trying next search engine...`);
+      }
     }
 
-    const links = extractLinksFromHtml(res.html, res.finalUrl || searchUrl);
+    if (lastUnblocked) {
+      return lastUnblocked;
+    }
+
     return {
-      html: res.html,
-      links,
-      statusCode: res.statusCode
+      html: lastRes?.html || '',
+      links: [],
+      statusCode: lastRes?.statusCode || 0,
+      engine: 'none',
+      blocked: true
     };
   }
 
@@ -260,5 +353,6 @@ module.exports = {
   MAX_HTML_SIZE,
   resolveExecutablePath,
   decodeSearchUrl,
-  extractLinksFromHtml
+  extractLinksFromHtml,
+  isSearchResponseBlocked
 };

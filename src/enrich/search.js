@@ -356,12 +356,14 @@ async function searchCompany(scraper, company) {
   const socialUrls = [];
   
   const links = Array.isArray(res?.links) ? res.links : (Array.isArray(res) ? res : []);
+  const searchBlocked = Boolean(res?.blocked);
+  let rawLinkCount = links.length;
   let { websiteCandidates, socialUrls: firstSocials } = collectSearchLinks(links, company.company_name);
   socialUrls.push(...firstSocials);
 
   // Clean trading-name fallback when registered postcode/LTD search returns results/directories but no official website
   const hasSearchResultPayload = links.length > 0 || Boolean(res && typeof res.html === 'string' && res.html.length > 0);
-  if (websiteCandidates.length === 0 && hasSearchResultPayload && postCode) {
+  if (!searchBlocked && websiteCandidates.length === 0 && hasSearchResultPayload && postCode) {
     const cleanTradingName = String(company.company_name || '')
       .replace(/\b(ltd\.?|limited|plc\.?|llp\.?|cic\.?|inc\.?|corp\.?)\b/gi, '')
       .replace(/\s+/g, ' ')
@@ -371,6 +373,7 @@ async function searchCompany(scraper, company) {
       const fallbackRes = await scraper.search(fallbackQuery).catch(() => null);
       const fbLinks = Array.isArray(fallbackRes?.links) ? fallbackRes.links : (Array.isArray(fallbackRes) ? fallbackRes : []);
       if (fbLinks.length > 0) {
+        rawLinkCount += fbLinks.length;
         const fbMatches = collectSearchLinks(fbLinks, company.company_name);
         websiteCandidates = fbMatches.websiteCandidates;
         socialUrls.push(...fbMatches.socialUrls);
@@ -399,7 +402,9 @@ async function searchCompany(scraper, company) {
     has_website,
     websiteUrl,
     searchResHtml: res?.html,
-    socialUrls: [...new Set(socialUrls)]
+    socialUrls: [...new Set(socialUrls)],
+    searchBlocked,
+    rawLinkCount
   };
 }
 
