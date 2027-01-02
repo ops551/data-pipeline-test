@@ -57,9 +57,9 @@ test('Unit 5.61: Short WhatsApp-style DevCenter agency prompt and plural we voic
     sic_codes: '45112',
   });
 
-  assert.ok(prompt.includes('DevCenter a dev agency'), 'Prompt must identify DevCenter as a dev agency');
-  assert.ok(prompt.includes('always use we us our'), 'Prompt must mandate plural we voice');
-  assert.ok(prompt.includes('WhatsApp message'), 'Prompt must ask for WhatsApp-style casual tone');
+  assert.ok(prompt.includes('DevCenter, a custom software and AI automation engineering team'), 'Prompt must identify DevCenter engineering team');
+  assert.ok(prompt.includes('always use we, us, our'), 'Prompt must mandate plural we voice');
+  assert.ok(prompt.includes('CLEAN ENGLISH PUNCTUATION, ZERO AI SLOP'), 'Prompt must enforce clean punctuation without AI slop');
   assert.ok(prompt.includes('BANNED CLICHES AND ROBOTIC PHRASES'), 'Prompt must ban robotic templates');
 });
 
@@ -85,7 +85,7 @@ test('Unit 5.61: Problem-Solution + Website Evidence Rules in buildPrompt and ge
   });
 
   assert.ok(
-    promptWithSnapshot.includes('referencing one specific detail from Sterling Watches'),
+    promptWithSnapshot.includes("Reference one concrete detail from Sterling Watches's homepage snapshot"),
     'Prompt with snapshot must reference homepage casually',
   );
 });
@@ -107,7 +107,7 @@ test('Unit 5.61: Soft Example Offer in CTA across SECTOR_CONFIGS, buildPrompt, a
     sic_codes: '45200',
   });
   assert.ok(
-    prompt.includes('Mind if we build a quick sample video from one of your listings and send it across'),
+    prompt.includes('Want us to take one of your current listings and send over a finished sample video we generate from it, no call needed?'),
     'Step 4 in buildPrompt must specify soft sample CTA',
   );
 
@@ -135,7 +135,7 @@ test('Unit 5.61: Parser & Legacy Auto-Healing Safety in cleanEmailContent', () =
     companyName: 'Horizon Ltd',
   });
   assert.ok(
-    cleanedBrackets.body.includes('round the clock WhatsApp Booking Assistant answers buyer enquiries and books test drives'),
+    cleanedBrackets.body.includes('24/7 WhatsApp Booking Assistant answers buyer enquiries and books test drives'),
     'Bracketed feature name and description must be unwrapped and preserved',
   );
   assert.ok(

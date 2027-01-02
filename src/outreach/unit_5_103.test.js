@@ -37,9 +37,9 @@ test('Unit 5.103: buildPrompt mandates hands-off AI product video -> IG/FB/TikTo
 
   assert.ok(prompt.includes('Product Business Flag: YES'), 'Must flag product businesses');
   assert.match(prompt, /MANDATORY FOR PRODUCT BUSINESSES/i);
-  assert.match(prompt, /AI creates marketing videos/i);
-  assert.match(prompt, /Instagram Facebook and TikTok/i);
-  assert.ok(prompt.includes('45 to 75 words max'), 'Preserves prompt word-limit contract');
+  assert.match(prompt, /AI creates studio quality marketing videos/i);
+  assert.match(prompt, /Instagram, Facebook, and TikTok/i);
+  assert.ok(prompt.includes('65 to 105 words max'), 'Preserves prompt word-limit contract');
 });
 
 test('Unit 5.103: getMockEmail never drops Instagram, Facebook & TikTok AI video pitch for product niches and stays spam-clean', () => {
@@ -82,9 +82,9 @@ test('Unit 5.103: getMockEmail never drops Instagram, Facebook & TikTok AI video
     const wordCount = bodyWithoutSig.trim().split(/\s+/).length;
 
     assert.match(bodyWithoutSig, /AI\s+(?:marketing|walkaround|product)\s+(?:videos|Reels)/i, `${company.company_name} missing AI marketing video pitch`);
-    assert.match(bodyWithoutSig, /Instagram Facebook and TikTok/i, `${company.company_name} missing IG/FB/TikTok`);
+    assert.match(bodyWithoutSig, /Instagram, Facebook, and TikTok/i, `${company.company_name} missing IG/FB/TikTok`);
     assert.match(bodyWithoutSig, /WhatsApp/i, `${company.company_name} should keep WhatsApp alongside`);
-    assert.ok(wordCount <= 85, `${company.company_name} word count (${wordCount}) must stay <= 85 words`);
+    assert.ok(wordCount <= 125, `${company.company_name} word count (${wordCount}) must stay <= 125 words`);
 
     const fullText = `${email.subject} ${email.body}`.toLowerCase();
     for (const spamWord of FORBIDDEN_SPAM_WORDS) {
@@ -104,8 +104,8 @@ test('Unit 5.103: Follow-up Touch 2 & Touch 3 retain IG/FB/TikTok AI product vid
     in_reply_to: '<orig_asher>',
     lead_record: { sic_codes: '47710', website_context: 'Online apparel store selling hoodies and joggers' }
   });
-  assert.match(touch2.freshText, /Instagram Facebook and TikTok/i);
-  assert.match(touch2.freshText, /AI product marketing videos/i);
+  assert.match(touch2.freshText, /Instagram, Facebook, and TikTok/i);
+  assert.match(touch2.freshText, /AI product marketing video/i);
 
   const touch3 = generateFollowUpEmail({
     company_name: 'ASHER & ASHLEY APPAREL LTD',
@@ -116,7 +116,7 @@ test('Unit 5.103: Follow-up Touch 2 & Touch 3 retain IG/FB/TikTok AI product vid
     in_reply_to: '<fup1_asher>',
     lead_record: { sic_codes: '47710', website_context: 'Online apparel store selling hoodies and joggers' }
   });
-  assert.match(touch3.freshText, /Instagram Facebook and TikTok/i);
+  assert.match(touch3.freshText, /Instagram, Facebook, and TikTok/i);
 
   const pdfText = fs.readFileSync(path.join(process.cwd(), 'assets', 'devcenter-example.pdf'), 'utf8');
   assert.ok(pdfText.startsWith('%PDF-1.4'));

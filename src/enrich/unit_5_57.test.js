@@ -137,8 +137,8 @@ test('Unit 5.57: All 18 sectors in SECTOR_CONFIGS define concise problem-example
     assert.ok(config.exampleSolution && config.exampleSolution.length > 10, `Sector ${sector} must define exampleSolution`);
     assert.match(
       config.cta,
-      /quick (?:sample|walkthrough)/i,
-      `Sector ${sector} CTA must ask to send a quick sample or walkthrough`
+      /(?:sample|walkthrough)/i,
+      `Sector ${sector} CTA must ask to send a sample or walkthrough`
     );
   }
 });
@@ -178,9 +178,9 @@ test('Unit 5.57: buildPrompt enforces WhatsApp-style DevCenter directive in prom
   });
 
   assert.ok(prompt.includes('DevCenter'));
-  assert.ok(prompt.includes('dev agency'));
-  assert.ok(prompt.includes('WhatsApp message'));
-  assert.ok(prompt.includes('45 and 80 words'));
+  assert.ok(prompt.includes('engineering team'));
+  assert.ok(prompt.includes('CLEAN ENGLISH PUNCTUATION, ZERO AI SLOP'));
+  assert.ok(prompt.includes('60 and 105 words'));
 });
 
 test('Unit 5.57: FOLLOWUP_SECTOR_TEMPLATES covers all 18 sectors with 3-pillar alignment', () => {

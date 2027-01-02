@@ -611,7 +611,7 @@ function ensureSignature(content, options = {}) {
     (portfolioCandidate && text.includes(portfolioCandidate));
 
   const hasDevCenterRoleLine = new RegExp(
-    `best regards,[\\r\\n]+${escapedSender}[\\r\\n]+(?:Web Design & Business Automation|Backend & Automation Developer)`,
+    `best regards,[\\r\\n]+${escapedSender}[\\r\\n]+(?:Co-Founder,\\s*DevCenter\\s*\\|\\s*Software\\s*&\\s*AI\\s*Automation|Web Design & Business Automation|Backend & Automation Developer)`,
     'i'
   ).test(text);
 

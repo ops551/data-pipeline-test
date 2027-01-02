@@ -424,7 +424,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. James Sterling',
           website_url: 'https://premiercars.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'test drives']
+        expectedCopy: ['DevCenter', 'engineering team', 'Reels', 'WhatsApp', 'test drives']
       },
       {
         sector: 'aesthetics_clinic',
@@ -435,7 +435,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. Sarah Jenkins',
           website_url: 'https://glowaesthetics.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'consultations']
+        expectedCopy: ['DevCenter', 'engineering team', 'Reels', 'WhatsApp', 'consultations']
       },
       {
         sector: 'watch_showroom',
@@ -446,7 +446,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Alex Mercer',
           website_url: 'https://precisionwatches.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'timepiece', 'viewings']
+        expectedCopy: ['DevCenter', 'engineering team', 'Reels', 'timepiece', 'viewings']
       },
       {
         sector: 'kitchen_interior',
@@ -457,7 +457,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Marcus Vance',
           website_url: 'https://elitekitchens.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'home visits']
+        expectedCopy: ['DevCenter', 'engineering team', 'Reels', 'WhatsApp', 'home visits']
       },
       {
         sector: 'estate_agent',
@@ -468,7 +468,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'David Ross',
           website_url: 'https://vanguardlettings.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'viewings']
+        expectedCopy: ['DevCenter', 'engineering team', 'WhatsApp', 'viewings']
       },
       {
         sector: 'dentistry',
@@ -479,7 +479,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Dr. Claire Bennett',
           website_url: 'https://apexdental.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'WhatsApp', 'assessments']
+        expectedCopy: ['DevCenter', 'engineering team', 'WhatsApp', 'assessments']
       },
       {
         sector: 'wedding_events',
@@ -490,7 +490,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
           person_name: 'Tom Bradley',
           website_url: 'https://metroweddings.co.uk'
         },
-        expectedCopy: ['DevCenter', 'dev agency', 'Reels', 'WhatsApp', 'viewings']
+        expectedCopy: ['DevCenter', 'engineering team', 'WhatsApp', 'viewings']
       }
     ];
 
@@ -515,7 +515,7 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
       // 4. Verify clean anti-spam signature
       assert.ok(fullText.includes('Best regards,'), 'Must contain standard greeting in signature');
       assert.ok(fullText.includes('Nahid'), 'Must contain sender Nahid in signature');
-      assert.ok(fullText.includes('Web Design & Business Automation'), 'Must contain business title');
+      assert.ok(fullText.includes('Co-Founder, DevCenter | Software & AI Automation'), 'Must contain business title');
       assert.ok(fullText.includes('https://nahid-yf63.onrender.com/'), 'Must contain portfolio website');
       assert.equal(fullText.includes('GitHub:'), false, 'Must not contain GitHub coordinate');
 
@@ -850,19 +850,19 @@ test('Unit 5.56: End-to-End Pipeline Integrity & Production Readiness Verificati
 
         // Touch 2 Intro
         assert.ok(
-          followUp.text.includes('Bumping my earlier note from DevCenter our dev agency'),
+          followUp.text.includes('Quick follow up from DevCenter.'),
           'Must include DevCenter Touch 2 bump intro'
         );
 
         // Touch 2 Call to Action
         assert.ok(
-          followUp.text.includes('Should we send that across'),
+          followUp.text.includes('no call needed?'),
           'Must include soft example CTA'
         );
 
-        // Anti-spam signature: Nahid, Web Design & Business Automation, Website, GitHub, NO WhatsApp
+        // Anti-spam signature: Nahid, Co-Founder, DevCenter | Software & AI Automation, Website, NO GitHub, NO WhatsApp
         assert.ok(followUp.text.includes('Best regards,\nNahid'), 'Must have Nahid signature');
-        assert.ok(followUp.text.includes('Web Design & Business Automation'), 'Must have service title');
+        assert.ok(followUp.text.includes('Co-Founder, DevCenter | Software & AI Automation'), 'Must have service title');
         assert.ok(followUp.text.includes('Portfolio: https://nahid-yf63.onrender.com/'), 'Must have verified portfolio URL');
         assert.equal(followUp.text.includes('GitHub:'), false, 'Must not have GitHub in follow-up');
         assert.equal(

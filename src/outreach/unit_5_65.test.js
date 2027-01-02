@@ -42,9 +42,9 @@ test('Unit 5.65 - Requirement 3: buildPrompt enforces short WhatsApp-style DevCe
     { company_name: 'Apex Cleaners Ltd', website_url: 'https://apexcleaners.co.uk' },
     { sector: 'trades' }
   );
-  assert.ok(promptWithWeb.includes('DevCenter, a dev agency'));
-  assert.ok(promptWithWeb.includes('WhatsApp message'));
-  assert.ok(promptWithWeb.includes('45 and 80 words'));
+  assert.ok(promptWithWeb.includes('DevCenter, custom software and AI automation engineering team'));
+  assert.ok(promptWithWeb.includes('CLEAN ENGLISH PUNCTUATION, ZERO AI SLOP'));
+  assert.ok(promptWithWeb.includes('60 and 105 words'));
   assert.ok(promptWithWeb.includes('NO NUMBERED LISTS OR BULLETS'));
 
   const promptNoWeb = buildPrompt(
@@ -62,7 +62,7 @@ test('Unit 5.65 - Requirement 4: cleanEmailContent preserves short drafts and op
 
   const cleanShort = cleanEmailContent(shortJson, { companyName: 'Town & County Joinery Ltd' });
   assert.ok(!cleanShort.body.includes('3) Dynamic High-Speed Mobile Website'));
-  assert.ok(cleanShort.body.includes('DevCenter a dev agency'));
+  assert.ok(cleanShort.body.includes('DevCenter, a dev agency'));
 
   const legacyRaw = JSON.stringify({
     subject: 'Idea',
@@ -90,8 +90,8 @@ test('Unit 5.65 - Requirement 5: generateEmail forwards sector and company.type 
     person_name: 'Emma Miller'
   }, { model: mockModel });
 
-  assert.ok(email.body.includes('Hey Emma'));
-  assert.ok(email.body.includes("We are DevCenter a dev agency"));
+  assert.ok(email.body.includes('Hey Emma,'));
+  assert.ok(email.body.includes("We're DevCenter, a dev agency"));
 });
 
 test('Unit 5.65 - Zero Spam Words across all 18 SECTOR_CONFIGS', () => {

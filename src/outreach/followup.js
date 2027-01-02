@@ -580,7 +580,7 @@ function generateFollowUpEmail(candidate, options = {}) {
   const combinedContext = { ...leadRec, ...companyRec, ...candidate };
   const firstName = resolveRecipientGreetingName(combinedContext, options);
 
-  const greeting = firstName ? `Hey ${firstName}` : `Hey ${cleanCompany}`;
+  const greeting = firstName ? `Hey ${firstName},` : `Hey ${cleanCompany},`;
 
   const isTech = options.isTech !== undefined
     ? Boolean(options.isTech)
@@ -594,21 +594,30 @@ function generateFollowUpEmail(candidate, options = {}) {
 
   let body = '';
   if (touch === 2) {
-    const defaultIntro = isTech
-      ? 'Bumping my earlier note from DevCenter in case client deadlines have been hectic'
-      : 'Bumping my earlier note from DevCenter our dev agency';
-    const intro = sectorTemplate.touch2Intro || defaultIntro;
+    const intro = isTech
+      ? 'Quick follow up from DevCenter in case sprint deadlines have been hectic.'
+      : 'Quick follow up from DevCenter.';
     const baseHook = sectorTemplate.touch2Hook || sectorTemplate.hook;
-    const hook = isProductBusiness && !/instagram|tiktok/i.test(baseHook)
-      ? `${baseHook} plus zero staff AI product marketing videos posted automatically to Instagram Facebook and TikTok`
-      : baseHook;
-    const qualifier = isTech ? 'if relevant' : 'if helpful';
 
-    body = [
-      intro,
-      `Still happy to share a quick sample of how we build ${hook} ${qualifier}`,
-      'Should we send that across'
-    ].join('\n\n');
+    if (isProductBusiness) {
+      const productPitch = /instagram|tiktok/i.test(baseHook)
+        ? `Our engineering team can still generate a finished sample video from one of your live listings, showing how we run ${baseHook}.`
+        : `Our engineering team can still generate a finished AI product marketing video from one of your live listings, showing how we auto publish to Instagram, Facebook, and TikTok with zero staff time alongside ${baseHook}.`;
+      body = [
+        intro,
+        productPitch,
+        'Want us to send that sample across, no call needed?'
+      ].join('\n\n');
+    } else {
+      const servicePitch = isTech
+        ? `Our engineering team can still share a quick architecture preview of how we support ${baseHook}.`
+        : `Our engineering team can still share a 60 second working preview of how we wire ${baseHook} directly into your site and calendar.`;
+      body = [
+        intro,
+        servicePitch,
+        'Want us to send that link across, no call needed?'
+      ].join('\n\n');
+    }
   } else {
     // Touch 3: Breakup Note
     const defaultBreakup = isTech
@@ -616,17 +625,19 @@ function generateFollowUpEmail(candidate, options = {}) {
       : 'custom web workflows and enquiry automation';
     const baseBreakup = sectorTemplate.breakupPhrase || sectorTemplate.touch3Phrase || defaultBreakup;
     const breakupPhrase = isProductBusiness && !/instagram|tiktok/i.test(baseBreakup)
-      ? `${baseBreakup} or zero staff AI product videos for Instagram Facebook and TikTok`
+      ? `${baseBreakup} or autonomous AI product videos for Instagram, Facebook, and TikTok`
       : baseBreakup;
 
     body = [
-      'Last quick note from DevCenter so we do not clutter your inbox',
-      `If you ever want help with ${breakupPhrase} just reply anytime`
+      'Last quick note from DevCenter so we do not clutter your inbox.',
+      `If ${breakupPhrase} ever becomes a priority, just reply anytime and our engineering team can build a tailored sample first.`
     ].join('\n\n');
   }
 
   const senderName = options.senderName || 'Nahid';
-  const roleTitle = isTech ? 'Backend & Automation Developer' : 'Web Design & Business Automation';
+  const roleTitle = isTech
+    ? 'Backend & Automation Developer'
+    : (options.senderTitle || process.env.SENDER_TITLE || 'Co-Founder, DevCenter | Software & AI Automation');
   const portfolioUrl = options.website !== undefined
     ? options.website
     : (process.env.PORTFOLIO_URL !== undefined
