@@ -33,11 +33,11 @@ test('Unit 5.67 - By default cleanEmailContent does NOT rewrite casual drafts in
   });
 
   assert.ok(!cleaned.body.includes('3) Dynamic High-Speed Mobile Website'));
-  assert.ok(cleaned.body.includes('DevCenter a dev agency'));
+  assert.ok(cleaned.body.includes('DevCenter, a dev agency'));
 });
 
-test('Unit 5.67 - Length guidance in buildPrompt targets 45 to 80 words before signature', () => {
+test('Unit 5.67 - Length guidance in buildPrompt targets 60 to 105 words before signature', () => {
   const prompt = buildPrompt({ company_name: 'Auctentic Ltd' }, { sector: 'watch_showroom' });
-  assert.ok(prompt.includes('45 to 75 words max'));
-  assert.ok(prompt.includes('between 45 and 80 words'));
+  assert.ok(prompt.includes('65 to 105 words max'));
+  assert.ok(prompt.includes('between 60 and 105 words'));
 });

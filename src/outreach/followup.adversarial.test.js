@@ -62,7 +62,7 @@ test('Adversarial: generateFollowUpEmail handles malformed characters, quotes an
   assert.equal(email.isTech, true);
   assert.equal(email.due_touch, 2);
   // Escapes quotes and extracts clean John
-  assert.match(email.text, /^Hey John\n/);
+  assert.match(email.text, /^Hey John,\n/);
   assert.match(email.subject, /Re: Quick question - O'connor & Sons "global"/i);
   assert.equal(email.inReplyTo, '   <valid_msg_id_123@domain.com>   ');
 });
@@ -79,7 +79,7 @@ test('Adversarial: generateFollowUpEmail handles empty company, empty person and
   };
 
   const email = generateFollowUpEmail(candidate);
-  assert.match(email.text, /^Hey there\n/);
+  assert.match(email.text, /^Hey there,\n/);
   assert.equal(email.subject, 'Re: Quick question');
   assert.equal(email.inReplyTo, '');
   assert.equal(email.references, '');
@@ -755,7 +755,7 @@ test('Adversarial Unit 5.55: generateFollowUpEmail aligns copy and sector metada
     assert.equal(email.sector, tc.expectedSector, `Expected sector ${tc.expectedSector} but got ${email.sector}`);
     assert.equal(email.isTech, tc.expectedIsTech, `Expected isTech ${tc.expectedIsTech} but got ${email.isTech}`);
     assert.match(email.text, tc.expectedTouch2Text);
-    assert.match(email.text, /Should we send that across/);
+    assert.match(email.text, /no call needed\?/);
     // Strictly zero WhatsApp in signature
     assert.doesNotMatch(email.text, /WhatsApp:/i);
     assert.doesNotMatch(email.text, /\+880/);

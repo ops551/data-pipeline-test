@@ -26,7 +26,7 @@ test('Unit 5.75 - buildSignature() outputs Portfolio prefix and strictly omits G
 
   assert.equal(lines[0], 'Best regards,');
   assert.equal(lines[1], 'Nahid');
-  assert.equal(lines[2], 'Web Design & Business Automation');
+  assert.equal(lines[2], 'Co-Founder, DevCenter | Software & AI Automation');
   assert.equal(lines[3], 'Portfolio: https://nahid-yf63.onrender.com/');
   assert.equal(lines.length, 4, 'Default signature must have exactly 4 lines (no GitHub)');
 

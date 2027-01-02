@@ -34,8 +34,8 @@ test('Unit 5.62: buildPrompt forbids 3-pillar numbered lists and uses DevCenter 
   });
 
   assert.ok(prompt.includes('NO NUMBERED LISTS OR BULLETS'));
-  assert.ok(prompt.includes('DevCenter a dev agency'));
-  assert.ok(prompt.includes('45 and 80 words'));
+  assert.ok(prompt.includes('DevCenter, a custom software and AI automation engineering team'));
+  assert.ok(prompt.includes('60 and 105 words'));
 });
 
 test('Unit 5.62: Edge Case C - existing 3 pillars with enforceLegacyPillars does not duplicate Pillar 3', () => {

@@ -153,7 +153,7 @@ test('Unit 5.92: DevCenter 1-page PDF asset exists and attaches cleanly to Touch
     assert.equal(capturedMails.length, 1);
     assert.equal(capturedMails[0].attachments.length, 1);
     assert.equal(capturedMails[0].attachments[0].filename, 'devcenter-example.pdf');
-    assert.ok(capturedMails[0].text.includes('Bumping my earlier note from DevCenter our dev agency'));
+    assert.ok(capturedMails[0].text.includes('Quick follow up from DevCenter.'));
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

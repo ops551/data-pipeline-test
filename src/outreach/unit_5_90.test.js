@@ -22,25 +22,25 @@ test('Unit 5.90: Gurusamy Goldsmiths UK / Saravana scenario produces human Whats
 
   const prompt = buildPrompt(company);
   assert.ok(prompt.includes('DevCenter'), 'Prompt must specify DevCenter');
-  assert.ok(prompt.includes('dev agency'), 'Prompt must specify dev agency context');
-  assert.ok(prompt.includes('always use we us our'), 'Prompt must enforce plural we voice');
+  assert.ok(prompt.includes('engineering team'), 'Prompt must specify engineering team context');
+  assert.ok(prompt.includes('always use we, us, our'), 'Prompt must enforce plural we voice');
   assert.ok(prompt.includes('BANNED CLICHES AND ROBOTIC PHRASES'), 'Prompt must explicitly ban robotic opener');
-  assert.ok(prompt.includes('45 to 75 words max'), 'Prompt must enforce ultra-short length');
+  assert.ok(prompt.includes('65 to 105 words max'), 'Prompt must enforce concise executive length');
 
   const email = await generateEmail(company, { mock: true });
   const bodyWithoutSig = email.body.split('\n\nBest regards,')[0];
   const wordCount = bodyWithoutSig.trim().split(/\s+/).length;
 
-  assert.ok(email.body.startsWith('Hey Saravana'), 'Must greet Saravana naturally');
-  assert.ok(email.body.includes("We run a dev agency called DevCenter"), 'Must introduce DevCenter as a dev agency using we');
-  assert.ok(email.body.includes('Mind if we build a quick sample video'), 'Must offer to send a sample if interested');
+  assert.ok(email.body.startsWith('Hey Saravana,'), 'Must greet Saravana naturally');
+  assert.ok(email.body.includes('At DevCenter, our engineering team builds'), 'Must introduce DevCenter engineering authority using we');
+  assert.ok(email.body.includes('finished sample video'), 'Must offer to send a finished sample video');
   assert.ok(!email.body.includes('Reviewing the'), 'Must not contain robotic Reviewing opener');
   assert.ok(!email.body.includes('tailored automation workflows'), 'Must not contain robotic workflow buzzwords');
   assert.ok(!/\b(?:I|I'm|I've)\b/.test(bodyWithoutSig), `Must use we instead of I/I'm in body:\n${bodyWithoutSig}`);
-  assert.ok(wordCount >= 40 && wordCount <= 80, `Body before signature must be 40-80 words, got ${wordCount}`);
+  assert.ok(wordCount >= 50 && wordCount <= 125, `Body before signature must be 50-125 words, got ${wordCount}`);
 });
 
-test('Unit 5.90: All 18 sectors produce concise WhatsApp-style messages (<85 words, zero spam words, zero numbered lists)', () => {
+test('Unit 5.90: All 18 sectors produce concise executive messages (<=125 words, zero spam words, zero numbered lists)', () => {
   for (const sector of Object.keys(SECTOR_CONFIGS)) {
     const email = getMockEmail({
       company_name: 'Apex Luxury Group Ltd',
@@ -50,7 +50,7 @@ test('Unit 5.90: All 18 sectors produce concise WhatsApp-style messages (<85 wor
     const bodyWithoutSig = email.body.split('\n\nBest regards,')[0];
     const words = bodyWithoutSig.trim().split(/\s+/).length;
 
-    assert.ok(words <= 85, `Sector ${sector} body (${words} words) exceeds 85 words`);
+    assert.ok(words <= 125, `Sector ${sector} body (${words} words) exceeds 125 words`);
     assert.ok(email.body.includes('DevCenter'), `Sector ${sector} missing DevCenter agency context`);
     assert.ok(!/\b(?:I|I'm|I've)\b/.test(bodyWithoutSig), `Sector ${sector} uses singular I instead of we`);
     assert.ok(!/(?:^|\n)\s*[123][).]/m.test(bodyWithoutSig), `Sector ${sector} should not contain numbered pillar lists`);

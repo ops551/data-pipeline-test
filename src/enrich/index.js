@@ -103,9 +103,24 @@ async function runEnrichment(options = {}) {
   try {
     const BATCH_SIZE = options.batchSize || process.env.ENRICH_BATCH_SIZE || 25;
     const maxConsecutiveSearchBlocked = options.maxConsecutiveSearchBlocked ?? 8;
+    const rawMaxMinutes = options.maxRunMinutes !== undefined
+      ? Number(options.maxRunMinutes)
+      : (process.env.ENRICH_MAX_RUN_MINUTES !== undefined && process.env.ENRICH_MAX_RUN_MINUTES !== ''
+        ? Number(process.env.ENRICH_MAX_RUN_MINUTES)
+        : 18);
+    const maxRunMinutes = Number.isFinite(rawMaxMinutes) && rawMaxMinutes > 0 ? rawMaxMinutes : 0;
+    const nowFn = typeof options.nowFn === 'function' ? options.nowFn : Date.now;
+    const runStartedAt = nowFn();
     let consecutiveSearchBlocked = 0;
     const candidatesToProcess = candidates.slice(0, BATCH_SIZE);
     for (const [index, company] of candidatesToProcess.entries()) {
+      if (maxRunMinutes > 0) {
+        const elapsedMinutes = (nowFn() - runStartedAt) / 60000;
+        if (elapsedMinutes >= maxRunMinutes) {
+          console.log(`\n[TimeBudget] Reached ${elapsedMinutes.toFixed(1)}m / ${maxRunMinutes}m enrich time budget after processing ${index} candidates. Stopping gracefully so discovered leads commit cleanly.`);
+          break;
+        }
+      }
       console.log(`\nProcessing [${index + 1}/${candidatesToProcess.length}] (Total pending: ${count}): ${company.company_name} (${company.company_number})`);
       
       let sources = [];

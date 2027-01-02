@@ -27,10 +27,10 @@ test("Unit 5.64: buildPrompt instructs casual WhatsApp-style DevCenter agency pi
     officer_name: "Khalid Rahman",
   });
 
-  assert.ok(prompt.includes("DevCenter a dev agency"));
-  assert.ok(prompt.includes('always use we us our'));
-  assert.ok(prompt.includes("WhatsApp message"));
-  assert.ok(prompt.includes("45 and 80 words"));
+  assert.ok(prompt.includes("DevCenter, a custom software and AI automation engineering team"));
+  assert.ok(prompt.includes("always use we, us, our"));
+  assert.ok(prompt.includes("CLEAN ENGLISH PUNCTUATION, ZERO AI SLOP"));
+  assert.ok(prompt.includes("60 and 105 words"));
   assert.ok(prompt.includes("NO NUMBERED LISTS OR BULLETS"));
 });
 
@@ -51,7 +51,7 @@ test("Unit 5.64: getMockEmail provides concise DevCenter agency example pitch an
 
     const beforeSig = mock.body.split("\n\nBest regards,")[0];
     const wordCount = beforeSig.trim().split(/\s+/).length;
-    assert.ok(wordCount <= 85, `Sector ${sector} body before signature must be <= 85 words, got ${wordCount}`);
+    assert.ok(wordCount <= 125, `Sector ${sector} body before signature must be <= 125 words, got ${wordCount}`);
 
     const fullText = `${mock.subject} ${mock.body}`.toLowerCase();
     for (const word of FORBIDDEN_SPAM_WORDS) {
@@ -72,8 +72,8 @@ test("Unit 5.64: Chrono Asset Management email scenario produces concise WhatsAp
     website: "https://chronoasset.co.uk",
   });
 
-  assert.ok(mock.body.includes("Hey Khalid"));
+  assert.ok(mock.body.includes("Hey Khalid,"));
   assert.ok(mock.body.includes("Chrono Asset Management"));
   assert.ok(mock.body.includes("DevCenter"));
-  assert.ok(mock.body.includes("Mind if we build a quick sample video from one of your listings and send it across"));
+  assert.ok(mock.body.includes("Want us to take one of your current listings and send over a finished sample video we generate from it, no call needed?"));
 });

@@ -38,7 +38,7 @@ const { classifyLuxuryWebsiteWithAi: defaultClassifyLuxuryWebsiteWithAi } = requ
 const DEFAULT_SIGNATURE_STRING = [
   'Best regards,',
   'Nahid',
-  'Web Design & Business Automation',
+  'Co-Founder, DevCenter | Software & AI Automation',
   'Portfolio: https://nahid-yf63.onrender.com/'
 ].join('\n');
 

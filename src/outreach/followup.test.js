@@ -338,13 +338,13 @@ test('generateFollowUpEmail crafts Touch 2 (Quick Bump) for Non-Tech Persona', (
   assert.equal(email.isTech, false);
 
   // Content verification
-  assert.match(email.text, /^Hey Sarah\n/);
-  assert.match(email.text, /Bumping my earlier note from DevCenter our dev agency/);
+  assert.match(email.text, /^Hey Sarah,\n/);
+  assert.match(email.text, /Quick follow up from DevCenter\./);
   assert.match(email.text, /automated private dining enquiries and round the clock WhatsApp table bookings/);
-  assert.match(email.text, /Should we send that across/);
+  assert.match(email.text, /no call needed\?/);
 
   // Signature trust verification
-  assert.match(email.text, /Web Design & Business Automation/);
+  assert.match(email.text, /Co-Founder, DevCenter \| Software & AI Automation/);
   assert.match(email.text, /nahid-yf63\.onrender\.com/);
   assert.doesNotMatch(email.text, /github\.com\/Nahid625/);
   assert.doesNotMatch(email.text, /\+880/); // Strictly no WhatsApp
@@ -366,8 +366,8 @@ test('generateFollowUpEmail crafts Touch 2 (Quick Bump) for Tech Persona', () =>
 
   const email = generateFollowUpEmail(candidate);
   assert.equal(email.isTech, true);
-  assert.match(email.text, /^Hey Alex\n/);
-  assert.match(email.text, /client deadlines/);
+  assert.match(email.text, /^Hey Alex,\n/);
+  assert.match(email.text, /sprint deadlines/);
   assert.match(email.text, /handling backend API integrations and engineering overflow/);
   assert.match(email.text, /Backend & Automation Developer/);
 });
@@ -390,7 +390,7 @@ test('generateFollowUpEmail crafts Touch 3 (Breakup Note) with polite closure', 
   assert.equal(email.due_touch, 3);
   assert.equal(email.followup_number, 2);
   // Falls back cleanly to cleaned company name without role false greeting
-  assert.match(email.text, /^Hey Apex Architecture\n/);
+  assert.match(email.text, /^Hey Apex Architecture,\n/);
   assert.match(email.text, /Last quick note from DevCenter/);
   assert.match(email.text, /do not clutter your inbox/);
   assert.match(email.text, /just reply anytime/);
